@@ -1,0 +1,43 @@
+PASS saved actual camera dimensions Job0
+PASS saved actual camera dimensions Job1
+PASS original A frame reproduces caliper2 failure
+PASS original B frame reproduces missing edge1
+CALIBRATED Job0 边缘1=(-510.92,0.00)，边缘2=(701.50,-430.00)，长度=1212.42px，阈值=950.00px，OK
+PASS calibrated recorded camera frame Job0
+PMA结果数=1，位置=(2149.88,929.93)，角度=0.00°，得分=1.000；边缘1结果数=1，极性=LightToDark，区域中心=(-450.00,0.00)，区域角度=0.00°，坐标=(-510.92,0.00)；边缘2结果数=1，极性=DarkToLight，区域中心=(700.00,-430.00)，区域角度=0.00°，坐标=(701.50,-430.00)
+CALIBRATED Job1 边缘1=(-496.43,-380.00)，边缘2=(533.10,-39.70)，长度=1029.52px，阈值=950.00px，OK
+PASS calibrated recorded camera frame Job1
+PMA结果数=1，位置=(1027.89,969.22)，角度=0.19°，得分=0.601；边缘1结果数=1，极性=LightToDark，区域中心=(-556.68,-380.00)，区域角度=0.00°，坐标=(-496.43,-380.00)；边缘2结果数=1，极性=DarkToLight，区域中心=(495.03,-39.70)，区域角度=0.00°，坐标=(533.10,-39.70)
+PASS independent candidate saved; source never saved
+PASS edge1 test succeeds while edge2 has no result
+PASS edge1 test does not run edge2
+PASS edge test never writes length threshold
+PASS selected edge2 failure is reported
+PASS edge failure supplies short UI reason and full file exception
+PASS out of image reports actual frame and bounds
+PASS all job index rejected
+PASS reserved edge rejected
+PASS UI get reads settings without measuring
+PASS UI test never applies unsaved UI settings
+PASS UI test uses selected saved edge
+PASS UI test does not dirty parameters
+PASS UI test reports selected edge2
+PASS UI set explicitly applies and saves
+PASS UI saved value survives reload
+PASS UI parameter save retains permission check
+PASS UI read only edge test does not require edit permission
+PASS UI active tool editor blocks edge test
+DISPLAY Job0 native=3072x2048 control={Width=1262, Height=859} visible=True handle=True expected=0.410807291666667 withGraphics=0.10084
+PASS display old Fit(true) reproduces image shrink Job0
+PASS display length detection fits only raw image Job0
+PASS display defect and length mode keep same image zoom Job0
+PASS display display keeps native pixel dimensions Job0
+DISPLAY Job1 native=3072x2048 control={Width=1262, Height=859} visible=True handle=True expected=0.410807291666667 withGraphics=0.10084
+PASS display old Fit(true) reproduces image shrink Job1
+PASS display length detection fits only raw image Job1
+PASS display defect and length mode keep same image zoom Job1
+PASS display display keeps native pixel dimensions Job1
+PASS color camera training uses the exact production PMA input
+PASS extract training image does not require rerunning PMA
+PASS training keeps original frame dimensions
+CHECKS=36

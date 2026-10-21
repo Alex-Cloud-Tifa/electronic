@@ -1,0 +1,7 @@
+E:\jieyawenjian\VB_Det\bin\PipeChanel.dll
+E:\jieyawenjian\VB_Det\bin\PipeChanel.pdb
+E:\jieyawenjian\VB_Det\打包记录\20261021_相机长度校准与错误提示\obj-final\PipeChanel.csproj.AssemblyReference.cache
+E:\jieyawenjian\VB_Det\打包记录\20261021_相机长度校准与错误提示\obj-final\PipeChanel.csproj.CoreCompileInputs.cache
+E:\jieyawenjian\VB_Det\打包记录\20261021_相机长度校准与错误提示\obj-final\PipeChanel.csproj.Up2Date
+E:\jieyawenjian\VB_Det\打包记录\20261021_相机长度校准与错误提示\obj-final\PipeChanel.dll
+E:\jieyawenjian\VB_Det\打包记录\20261021_相机长度校准与错误提示\obj-final\PipeChanel.pdb

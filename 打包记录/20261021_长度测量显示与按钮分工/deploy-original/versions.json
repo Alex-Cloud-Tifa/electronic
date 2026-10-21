@@ -1,0 +1,64 @@
+{
+  "Managed": [
+    {
+      "Version": "1.0.0.0",
+      "Name": "CommonCls",
+      "File": "CommonCls.dll",
+      "References": []
+    },
+    {
+      "Version": "1.0.9790.35909",
+      "Name": "xbVP_Control",
+      "File": "xbVP_Control.dll",
+      "References": [
+        {
+          "Name": "CommonCls",
+          "Version": "1.0.0.0"
+        }
+      ]
+    },
+    {
+      "Version": "1.0.0.0",
+      "Name": "PipeChanel",
+      "File": "PipeChanel.dll",
+      "References": []
+    },
+    {
+      "Version": "1.0.0.0",
+      "Name": "电极帽缺陷检测",
+      "File": "电极帽缺陷检测.exe",
+      "References": [
+        {
+          "Name": "CommonCls",
+          "Version": "1.0.0.0"
+        },
+        {
+          "Name": "xbVP_Control",
+          "Version": "1.0.9790.35909"
+        },
+        {
+          "Name": "PipeChanel",
+          "Version": "1.0.0.0"
+        }
+      ]
+    }
+  ],
+  "Dependencies": [
+    {
+      "File": "System.Numerics.Vectors.dll",
+      "Version": "4.1.4.0"
+    },
+    {
+      "File": "System.Runtime.CompilerServices.Unsafe.dll",
+      "Version": "6.0.0.0"
+    },
+    {
+      "File": "System.Memory.dll",
+      "Version": "4.0.1.2"
+    },
+    {
+      "File": "System.Buffers.dll",
+      "Version": "4.0.3.0"
+    }
+  ]
+}

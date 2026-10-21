@@ -1,4 +1,4 @@
-﻿﻿﻿using Cognex.VisionPro.Blob;
+﻿﻿using Cognex.VisionPro.Blob;
 using Cognex.VisionPro.PMAlign;
 using Cognex.VisionPro.Caliper;
 using CommonCls;
@@ -4859,20 +4859,13 @@ namespace VisionApplication
             }
             UpdateCamParam2UI();
            
-            //精定位界面初始化。未选择有效单工位时不调用单工位工具接口。
-            if (IsValidSinglePMAJob(iJobIndex))
-            {
-                if (cup.p_VPPRTP.iXBType == 1)
-                {
-                    rdBT_Caliper.Checked = true;
-                    rdBT_FindLine_Click(null, null);
-                }
-                else
-                {
-                    rdBT_FindLine.Checked = true;
-                }
-                cmbCLPEdgeLeft.SelectedIndex = 0;
-            }
+            // 长度由边缘1、边缘2两侧卡尺的间距计算。
+            cup.p_VPPRTP.iXBType = 1;
+            rdBT_FindLine.Visible = false;
+            rdBT_Caliper.Checked = true;
+            CaliperControlVisSet(1);
+            cmbCLPEdgeLeft.SelectedIndex = 0;
+            if (IsValidSinglePMAJob(iJobIndex)) rdBT_FindLine_Click(null, null);
 
           //  menuWSJobS_Click(menuWS_Job1, null);
             ViewLayout();

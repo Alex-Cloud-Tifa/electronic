@@ -1,0 +1,43 @@
+PASS current image Job0 
+PASS both edges and length Job0
+PASS empty edge is measurement failure Job0
+PASS Accept does not mean edge found Job0
+PASS production shares empty-edge rejection Job0
+PASS recovery after missing edge Job0
+PASS production uses same valid result Job0
+PASS current image Job1 
+PASS both edges and length Job1
+PASS empty edge is measurement failure Job1
+PASS Accept does not mean edge found Job1
+PASS production shares empty-edge rejection Job1
+PASS recovery after missing edge Job1
+PASS production uses same valid result Job1
+PASS all-job parameter rejection
+PASS reserved-job rejection
+PASS missing image cannot reuse old VPP input
+PASS busy test rejected
+PASS busy rejection does not release another task
+PASS reversed image reports failure instead of zero-length success
+PASS read selected caliper settings
+PASS write and read back threshold
+PASS subscribed before save
+PASS read-only VPP explicitly rejected
+PASS read-only failure keeps subscription
+PASS real save 
+PASS save restores subscription and backup
+PASS disk reload retains threshold
+PASS save failure is reported
+PASS failed save restores subscription
+PASS retry save succeeds without losing subscription
+PASS UI get button logs both edges and length
+PASS UI set button confirms actual save
+PASS UI successful save clears dirty flag
+PASS UI set button value survives disk reload
+PASS UI save permission failure is logged
+PASS UI editing session cannot run measurement
+PASS begin after saved subscription 0
+PASS real result and Stopped events after save 0
+PASS begin after saved subscription 1
+PASS real result and Stopped events after save 1
+PASS log retains newest result after 60 entries
+CHECKS=42

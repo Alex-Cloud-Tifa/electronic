@@ -1,0 +1,519 @@
+--- before/VisionApplication/FrmMainUIExtention.cs
++++ VisionApplication/FrmMainUIExtention.cs
+@@ -1713,7 +1713,7 @@
+                 AddLog();
+                 return false;
+             }
+-            if (IsLivePreviewRunning())
++            if ((saving || acquireImage) && IsLivePreviewRunning())
+             {
+                 if (!StopLivePreviewForTrigger(operation)) return false;
+             }
+@@ -1731,34 +1731,23 @@
+             return true;
+         }
+ 
+-        private void LogCurrentLengthMeasurement(int jobIndex, string operation)
+-        {
+-            VisionControl.VisionControl.LengthMeasurementResult measurement;
+-            string error;
+-            bool valid = vpWin.TryMeasureCurrentLength(jobIndex, out measurement, out error);
+-            vpWin.ShowCurrentLengthMeasurement(jobIndex, measurement);
+-            OperLog record = new OperLog();
+-            record.strOperEvent = operation;
+-            record.iEventStatus = valid ? (measurement.IsOk ? 2 : -2) : -1;
+-            record.strFailReason = $"{(jobIndex == 0 ? "A面" : "B面")} jobIndex={jobIndex} " +
+-                (valid ? measurement.ToString() : error) + "；" + vpWin.GetLengthCalibrationDetails(jobIndex);
+-            AddLog(record, valid ? null : vpWin.GetLengthFailureSummary(jobIndex));
+-        }
+-
+         private void btGetCalipFLParam_Click(object sender, EventArgs e)
+         {
+             try
+             {
+                 int jobIndex;
+-                if (!PrepareLengthParameterOperation("获取边缘对参数与长度", out jobIndex, acquireImage: true)) return;
++                if (!PrepareLengthParameterOperation("获取边缘定位参数", out jobIndex)) return;
+                 calipFindLineParam parameters = new calipFindLineParam();
+                 if (!vpWin.GetCLPParam(ref parameters, jobIndex, 1, cmbCLPEdgeLeft.SelectedIndex == 0) ||
+                     !UpdateUIFromCLPParam(parameters)) return;
+-                LogCurrentLengthMeasurement(jobIndex, "获取边缘对参数与长度");
++                operLog.strOperEvent = "获取边缘定位参数";
++                operLog.iEventStatus = 0;
++                operLog.strFailReason = $"jobIndex={jobIndex} 已读取边缘{cmbCLPEdgeLeft.SelectedIndex + 1}参数";
++                AddLog();
+             }
+             catch (Exception ex)
+             {
+-                operLog.strOperEvent = "获取边缘对参数与长度";
++                operLog.strOperEvent = "获取边缘定位参数";
+                 operLog.iEventStatus = -1;
+                 operLog.strFailReason = $"jobIndex={iJobIndex} {ex}";
+                 AddLog();
+@@ -1809,20 +1798,21 @@
+                 AddLog();
+                 return;
+             }
+-            vpWin.SetFindLineSearchRegion(jobIndex, edge, 1);
+-            bVPPParamChanged = true;
++            if (vpWin.SetFindLineSearchRegion(jobIndex, edge, 1)) bVPPParamChanged = true;
+         }
+ 
+         private void btLocateEdge2_Click(object sender, EventArgs e)
+         {
+             int jobIndex;
+-            if (!PrepareLengthParameterOperation("定位边缘对测试", out jobIndex, true, true)) return;
+-            // 测试必须先应用界面上刚调整的极性/阈值；仅写内存，保存仍由“设置参数”执行。
+-            calipFindLineParam parameters = new calipFindLineParam();
+-            if (!UpdateCLPParamFromUI(ref parameters) ||
+-                !vpWin.SetCLPParam(parameters, jobIndex, 1, cmbCLPEdgeLeft.SelectedIndex == 0)) return;
+-            bVPPParamChanged = true;
+-            LogCurrentLengthMeasurement(jobIndex, "定位边缘对测试");
++            if (!PrepareLengthParameterOperation("定位边缘测试", out jobIndex, acquireImage: true)) return;
++            int edge = cmbCLPEdgeLeft.SelectedIndex + 1;
++            string detail, error;
++            bool valid = vpWin.TryTestCurrentLengthEdge(jobIndex, edge, out detail, out error);
++            OperLog record = new OperLog();
++            record.strOperEvent = "定位边缘测试";
++            record.iEventStatus = valid ? 0 : -1;
++            record.strFailReason = $"{(jobIndex == 0 ? "A面" : "B面")} jobIndex={jobIndex} 边缘{edge} " + (valid ? detail : error);
++            AddLog(record, valid ? null : $"{(jobIndex == 0 ? "A面" : "B面")} {detail}");
+         }
+          
+         /// <summary>
+--- before/VisionControl/VisionControlExtention.cs
++++ VisionControl/VisionControlExtention.cs
+@@ -1545,6 +1545,24 @@
+ 
+             try
+             {
++                // 新训练图必须与生产检测使用相同的彩色/灰度输入和前处理链。
++                // 不运行PMA即可取训练图，避免“未训练所以无法重新训练”。
++                if (bFrmCam || !bLock)
++                {
++                    if (bFrmCam && !PreViewOneImage(jobIndex)) return;
++                    bool reserved = false;
++                    try
++                    {
++                        BeginLengthParameterOperation();
++                        reserved = true;
++                        RefreshCurrentLengthInput(jobIndex, false);
++                        pma[jobIndex] = pmaTool;
++                        pmaTool.Pattern.TrainImage = pmaTool.InputImage;
++                        ShowPMATrainImage(pmaTool, jobIndex);
++                    }
++                    finally { if (reserved) EndLengthParameterOperation(); }
++                    return;
++                }
+                 nPointTool[jobIndex] = ((mJM.Job(jobIndex).VisionTool as CogToolGroup).Tools["CogCalibNPointToNPointTool1"] as CogCalibNPointToNPointTool);
+ 
+                 //实采图像
+@@ -1598,13 +1616,13 @@
+                     {
+                         cogRDMainUser.Record = pma.CreateCurrentRecord().SubRecords["InputImage"];
+                         cogRDMainUser.BackColor= Color.Black;
+-                        cogRDMainUser.Fit(true);
++                        cogRDMainUser.Fit(false);
+                     }
+                     break;
+                 case 1:
+                     cogRDSub1.Record = pma.CreateCurrentRecord().SubRecords["InputImage"];
+                     //  cogRDSub1.Image = ci8gAcq[iCamIndex];
+-                    cogRDSub1.Fit(true);
++                    cogRDSub1.Fit(false);
+                     break;
+             }
+             bRecordWithInteractiveGraphics[jobIndex] = true;
+@@ -1618,13 +1636,13 @@
+                 case 0: 
+                     {                       
+                         cogRDMainUser.Record = pma.CreateCurrentRecord().SubRecords["TrainImage"]; ;
+-                        cogRDMainUser.Fit(true);
++                        cogRDMainUser.Fit(false);
+                     }
+                     break;
+                 case 1:
+                     cogRDSub1.Record = pma.CreateCurrentRecord().SubRecords["TrainImage"]; 
+                     //  cogRDSub1.Image = ci8gAcq[iCamIndex];
+-                    cogRDSub1.Fit(true);
++                    cogRDSub1.Fit(false);
+                     break;
+             }
+             bRecordWithInteractiveGraphics[jobIndex] = true;
+@@ -1824,7 +1842,7 @@
+                 for (int i = 0; i < maxJobNum; i++) jobBusy[i] = false;
+         }
+ 
+-        private CogToolGroup RefreshCurrentLengthInput(int jobIndex)
++        private CogToolGroup RefreshCurrentLengthInput(int jobIndex, bool locate = true)
+         {
+             if (jobIndex >= 0 && jobIndex < maxJobNum) lengthCalibrationInputReady[jobIndex] = false;
+             CogToolGroup group;
+@@ -1834,6 +1852,7 @@
+             SetVPPImage(jobIndex);
+             foreach (string name in new[] { "CogIPOneImageToolInfo", "CogImageConvertTool1", "CogPMAlignTool1", "CogFixtureTool1" })
+             {
++                if (!locate && name == "CogPMAlignTool1") return group;
+                 ICogTool tool = group.Tools[name];
+                 if (tool == null || group.DisabledTools.Contains(tool))
+                     throw new InvalidOperationException($"测量前置工具{name}不存在或已禁用");
+@@ -1909,12 +1928,12 @@
+                 display.StaticGraphics.Add(pmaLabel, "LengthPMA");
+             }
+             var status = new CogGraphicLabel();
+-            status.SelectedSpaceName = "@";
++            status.SelectedSpaceName = "#";
+             status.SetXYText(20, 50, measurement == null ? GetLengthFailureSummary(jobIndex) : measurement.ToString());
+             status.Color = measurement != null && measurement.IsOk ? CogColorConstants.Green : CogColorConstants.Red;
+             status.Font = new Font("Microsoft YaHei", 18);
+             display.StaticGraphics.Add(status, "LengthResult");
+-            if (!lengthCalibrationInputReady[jobIndex]) { display.Fit(true); return; }
++            if (!lengthCalibrationInputReady[jobIndex]) { display.Fit(false); return; }
+             for (int edge = 0; edge < 2; edge++)
+             {
+                 var tool = (CogCaliperTool)group.Tools["CogCaliperTool" + (edge + 1)];
+@@ -1932,16 +1951,18 @@
+                 label.Color = CogColorConstants.Green;
+                 display.StaticGraphics.Add(label, "LengthEdges");
+             }
+-            display.Fit(true);
+-        }
+-
+-        public void SetFindLineSearchRegion(int jobIndex, int iLineIndex,int iTuneType)
++            display.Fit(false);
++        }
++
++        public bool SetFindLineSearchRegion(int jobIndex, int iLineIndex,int iTuneType)
+         {
+             bool reserved = false;
+             try
+             {
+                 BeginLengthParameterOperation();
+                 reserved = true;
++                if (iLineIndex < 1 || iLineIndex > 2)
++                    throw new ArgumentOutOfRangeException(nameof(iLineIndex), "请选择边缘1或边缘2");
+                 RefreshCurrentLengthInput(jobIndex);
+                 if (iTuneType == 0)
+                 {
+@@ -1953,10 +1974,109 @@
+                     CogCaliperTool cc = ((mJM.Job(jobIndex).VisionTool as CogToolGroup).Tools["CogCaliperTool" + iLineIndex.ToString()] as CogCaliperTool);
+                     ShowCCCurrentInputImage(cc, jobIndex);
+                 }
++                else throw new ArgumentOutOfRangeException(nameof(iTuneType));
++                return true;
+             }
+             catch (Exception ex)
+-            { OnVisionError(jobIndex, $"定位边缘设置失败：jobIndex={jobIndex}, {ex}"); }
++            {
++                OnVisionError(jobIndex, $"定位边缘设置失败：jobIndex={jobIndex}, {ex}");
++                return false;
++            }
+             finally { if (reserved) EndLengthParameterOperation(); }
++        }
++
++        // 测试只运行所选卡尺，不写参数、不运行另一侧、不结算长度/统计/IO。
++        public bool TryTestCurrentLengthEdge(int jobIndex, int edge, out string detail, out string error)
++        {
++            detail = null;
++            error = null;
++            bool reserved = false;
++            CogCaliperTool tool = null;
++            try
++            {
++                BeginLengthParameterOperation();
++                reserved = true;
++                if (edge < 1 || edge > 2) throw new ArgumentOutOfRangeException(nameof(edge));
++                var group = RefreshCurrentLengthInput(jobIndex);
++                tool = (CogCaliperTool)group.Tools["CogCaliperTool" + edge];
++                ValidateLengthSearchRegion(tool, edge);
++                tool.Run();
++                if (tool.RunStatus.Result != CogToolResultConstants.Accept)
++                    throw new InvalidOperationException($"边缘{edge}运行失败：{tool.RunStatus.Message}", tool.RunStatus.Exception);
++                if (tool.Results == null || tool.Results.Count == 0 || tool.Results[0].Edge0 == null)
++                    throw new InvalidOperationException($"边缘{edge}未找到，结果数={tool.Results?.Count ?? 0}；请检查搜索区域、对比度阈值与极性");
++                var found = tool.Results[0].Edge0;
++                detail = $"找到边缘，坐标=({found.PositionX:F2},{found.PositionY:F2})，极性={tool.RunParams.Edge0Polarity}，对比度阈值={tool.RunParams.ContrastThreshold:F2}；参数修改请使用设置参数，完整长度请使用单次运行";
++                ShowLengthEdge(tool, jobIndex, edge, false, $"边缘{edge} 找到边缘", true);
++                return true;
++            }
++            catch (Exception ex)
++            {
++                error = $"jobIndex={jobIndex} {ex}";
++                detail = $"边缘{edge} 测试失败：{ex.GetBaseException().Message}";
++                if (tool != null) ShowLengthEdge(tool, jobIndex, edge, false, detail, false);
++                return false;
++            }
++            finally { if (reserved) EndLengthParameterOperation(); }
++        }
++
++        private void ValidateLengthSearchRegion(CogCaliperTool tool, int edge)
++        {
++            var image = tool.InputImage;
++            if (image == null) throw new InvalidOperationException($"边缘{edge}没有本轮输入图像");
++            var region = tool.Region;
++            var pixelFromRegion = image.GetTransform("#", region.SelectedSpaceName);
++            double minX = double.PositiveInfinity, minY = double.PositiveInfinity;
++            double maxX = double.NegativeInfinity, maxY = double.NegativeInfinity;
++            double[,] corners = { { region.CornerOriginX, region.CornerOriginY }, { region.CornerXX, region.CornerXY },
++                { region.CornerYX, region.CornerYY }, { region.CornerOppositeX, region.CornerOppositeY } };
++            for (int i = 0; i < 4; i++)
++            {
++                double x, y;
++                pixelFromRegion.MapPoint(corners[i, 0], corners[i, 1], out x, out y);
++                minX = Math.Min(minX, x); maxX = Math.Max(maxX, x);
++                minY = Math.Min(minY, y); maxY = Math.Max(maxY, y);
++            }
++            if (double.IsNaN(minX) || double.IsNaN(minY) || double.IsInfinity(maxX) || double.IsInfinity(maxY) ||
++                minX < 0 || minY < 0 || maxX > image.Width || maxY > image.Height)
++                throw new InvalidOperationException($"边缘{edge}搜索区域超出本帧{image.Width}×{image.Height}原图：X={minX:F1}～{maxX:F1}，Y={minY:F1}～{maxY:F1}；请先核对定位，再用定位边缘设置调整区域");
++        }
++
++        private void ShowLengthEdge(CogCaliperTool tool, int jobIndex, int edge, bool editing, string status, bool found)
++        {
++            var display = jobIndex == 0 ? (iModelRole == 10 ? cogRDMain.Display : cogRDMainUser) : cogRDSub1;
++            ClearRawImageDisplayGraphicsByJobIndex(jobIndex);
++            if (display is CogRecordDisplay recordDisplay) recordDisplay.Record = null;
++            display.Image = tool.InputImage;
++            if (editing)
++            {
++                display.InteractiveGraphics.Add(tool.Region, "LengthSearchRegion", false);
++            }
++            else
++            {
++                var region = (CogRectangleAffine)tool.Region.CopyBase(CogCopyShapeConstants.All);
++                region.Interactive = false;
++                region.Color = found ? CogColorConstants.Green : CogColorConstants.Red;
++                display.StaticGraphics.Add(region, "LengthSearchRegion");
++                if (found)
++                {
++                    double x, y;
++                    tool.InputImage.GetTransform("#", tool.Region.SelectedSpaceName).MapPoint(
++                        tool.Results[0].Edge0.PositionX, tool.Results[0].Edge0.PositionY, out x, out y);
++                    var mark = new CogPointMarker();
++                    mark.SelectedSpaceName = "#";
++                    mark.SetCenterRotationSize(x, y, 0, 30);
++                    mark.Color = CogColorConstants.Green;
++                    display.StaticGraphics.Add(mark, "LengthEdge");
++                }
++            }
++            var label = new CogGraphicLabel();
++            label.SelectedSpaceName = "#";
++            label.SetXYText(20, 50, status);
++            label.Color = editing || found ? CogColorConstants.Green : CogColorConstants.Red;
++            display.StaticGraphics.Add(label, "LengthEdgeStatus");
++            bRecordWithInteractiveGraphics[jobIndex] = editing;
++            display.Fit(false);
+         }
+ 
+         //显示边缘定位工具的输入图像，可编辑边缘搜索区域
+@@ -1983,52 +2103,15 @@
+ 
+         private void ShowCCCurrentInputImage(CogCaliperTool cc, int jobIndex)
+         {
+-             
+-            switch (jobIndex)
+-            {
+-                case 0:
+-                    {
+-                        
+-                        cogRDMainUser.Record = cc.CreateCurrentRecord().SubRecords["InputImage"];
+-                        cogRDMainUser.BackColor = Color.Black;
+-                        cogRDMainUser.Fit(true);
+-                    }
+-                    break;
+-                case 1:
+-                    cogRDSub1.Record = cc.CreateCurrentRecord().SubRecords["InputImage"];
+-                    cogRDSub1.BackColor = Color.Black;
+-                    cogRDSub1.Fit(true);
+-                    break;
+-            }
+-            bRecordWithInteractiveGraphics[jobIndex] = true;
++            int edge = ReferenceEquals(cc, ((CogToolGroup)mJM.Job(jobIndex).VisionTool).Tools["CogCaliperTool1"]) ? 1 : 2;
++            ShowLengthEdge(cc, jobIndex, edge, true, $"边缘{edge} 区域设置：拖动搜索框，完成后使用设置参数保存", false);
+         }
+         //显示边缘定位工具的输出图像
+         public void GetFindLineSearchRes(int jobIndex, int iLineIndex,int iTuneType)
+         {
+-            LengthMeasurementResult measurement;
+-            string error;
+-            if (!TryMeasureCurrentLength(jobIndex, out measurement, out error))
+-            {
++            string detail, error;
++            if (!TryTestCurrentLengthEdge(jobIndex, iLineIndex, out detail, out error))
+                 OnVisionError(jobIndex, error);
+-                return;
+-            }
+-            try
+-            {
+-                if (iTuneType == 0)
+-                {
+-                    CogFindLineTool cfl = ((mJM.Job(jobIndex).VisionTool as CogToolGroup).Tools["CogFindLineTool" + iLineIndex.ToString()] as CogFindLineTool);
+-                    cfl.Run();
+-                    ShowCFLCurrentOutputImage(cfl, jobIndex);
+-                }
+-                else if (iTuneType == 1)
+-                {
+-                    CogCaliperTool cc = ((mJM.Job(jobIndex).VisionTool as CogToolGroup).Tools["CogCaliperTool" + iLineIndex.ToString()] as CogCaliperTool);
+-                    cc.Run();
+-                    ShowCCCurrentOutputImage(cc, jobIndex);
+-                }
+-            }
+-            catch (Exception ex)
+-            { OnVisionError(jobIndex, $"边缘图像显示: {ex.Message}"); }
+         }
+ 
+         //  显示边缘定位工具的输出图像 
+@@ -3825,16 +3908,10 @@
+             switch (jobIndex)
+             {
+                 case 0:
+-                    if (iModelRole == 10)
+-                    {
+-                        cogRDMain.Display.StaticGraphics.Clear();
+-                        cogRDMain.Display.InteractiveGraphics.Clear();
+-                    }
+-                    else
+-                    {
+-                        cogRDMainUser.StaticGraphics.Clear();
+-                        cogRDMainUser.InteractiveGraphics.Clear();
+-                    }
++                    cogRDMain.Display.StaticGraphics.Clear();
++                    cogRDMain.Display.InteractiveGraphics.Clear();
++                    cogRDMainUser.StaticGraphics.Clear();
++                    cogRDMainUser.InteractiveGraphics.Clear();
+                     break;
+                 case 1:
+                     cogRDSub1.StaticGraphics.Clear();
+@@ -3874,33 +3951,35 @@
+                     if (iModelRole == 10)
+                     {
+                         cogRDMain.Display.Image = image;
+-                        cogRDMain.Display.Fit(true);
++                        cogRDMain.Display.Fit(false);
+                     }
+                     else
+                     {
++                        cogRDMainUser.Record = null;
+                         cogRDMainUser.Image = image;
+-                        cogRDMainUser.Fit(true);
++                        cogRDMainUser.Fit(false);
+                     }
+                     break;
+ 
+                 case 1:  // B面 - 子显示区1
++                    cogRDSub1.Record = null;
+                     cogRDSub1.Image = image;
+-                    cogRDSub1.Fit(true);
++                    cogRDSub1.Fit(false);
+                     break;
+ 
+                 case 2:  // 其他 - 子显示区2
+                     cogRDSub2.Image = image;
+-                    cogRDSub2.Fit(true);
++                    cogRDSub2.Fit(false);
+                     break;
+ 
+                     // 如果需要更多工位，取消注释
+                     // case 3:
+                     //     cogRDSub3.Image = image;
+-                    //     cogRDSub3.Fit(true);
++                    //     cogRDSub3.Fit(false);
+                     //     break;
+                     // case 4:
+                     //     cogRDSub4.Image = image;
+-                    //     cogRDSub4.Fit(true);
++                    //     cogRDSub4.Fit(false);
+                     //     break;
+             }
+         }
+@@ -4738,6 +4817,7 @@
+             else if(acqFIFO.ci24ColorAcq[iCamIndex] != null)
+                 cogImg = acqFIFO.ci24ColorAcq[iCamIndex];
+ 
++            if (cogImg == null) return;
+             {
+                  
+                 if (cup.p_CD.bListProcess[jobIndex] )  //启用的检测面才做采集
+@@ -4752,38 +4832,40 @@
+                                 if (cup.p_VPPRTP.bVisionInfer) AddLengthStatus(cogRDMain.Display, jobIndex);
+                                 else AddGrapOkNg(cogRDMain, pmaRes[jobIndex].bOk);
+ 
+-                                cogRDMain.Display.Fit(true);
++                                cogRDMain.Display.Fit(false);
+                             }
+                             else
+                             {
++                                cogRDMainUser.Record = null;
+                                 cogRDMainUser.Image = cogImg;
+                                 if (cup.p_VPPRTP.bDeepInfer) AddGrap(cogRDMainUser, DL_result[jobIndex]);
+                                if (cup.p_VPPRTP.bVisionInfer) AddLengthStatus(cogRDMainUser, jobIndex);
+                                 else AddGrapOkNg(cogRDMainUser, pmaRes[jobIndex].bOk);
+-                                cogRDMainUser.Fit(true);
++                                cogRDMainUser.Fit(false);
+                             }
+                             break;
+                         case 1:
++                            cogRDSub1.Record = null;
+                             cogRDSub1.Image = cogImg;
+                             if (cup.p_VPPRTP.bDeepInfer) AddGrap(cogRDSub1, DL_result[jobIndex]);
+                             if (cup.p_VPPRTP.bVisionInfer) AddLengthStatus(cogRDSub1, jobIndex);
+                                 else AddGrapOkNg(cogRDSub1, pmaRes[jobIndex].bOk);
+-                            cogRDSub1.Fit(true);
++                            cogRDSub1.Fit(false);
+                             break;
+                         case 2:
+                             cogRDSub2.Image = cogImg;
+                             if (cup.p_VPPRTP.bDeepInfer) AddGrap(cogRDSub2, DL_result[jobIndex]);
+                             if (cup.p_VPPRTP.bVisionInfer) AddLengthStatus(cogRDSub2, jobIndex);
+                                 else AddGrapOkNg(cogRDSub2, pmaRes[jobIndex].bOk);
+-                            cogRDSub2.Fit(true);
++                            cogRDSub2.Fit(false);
+                             break;
+                             /* case 3:
+                                  cogRDSub3.Image = cogImg;
+-                                 cogRDSub3.Fit(true);
++                                 cogRDSub3.Fit(false);
+                                  break;
+                              case 4:
+                                  cogRDSub4.Image = cogImg;
+-                                 cogRDSub4.Fit(true);
++                                 cogRDSub4.Fit(false);
+                                  break;*/
+                     }
+                 }
+@@ -4804,29 +4886,29 @@
+                             if (iModelRole == 10)
+                             {
+                                 cogRDMain.Display.Image = ci8gAcq[iCamIndex];
+-                                cogRDMain.Display.Fit(true);
++                                cogRDMain.Display.Fit(false);
+                             }
+                             else
+                             {
+                                 cogRDMainUser.Image = ci8gAcq[iCamIndex];
+-                                cogRDMainUser.Fit(true);
++                                cogRDMainUser.Fit(false);
+                             }
+                             break;
+                         case 1:
+                             cogRDSub1.Image = ci8gAcq[iCamIndex];
+-                            cogRDSub1.Fit(true);
++                            cogRDSub1.Fit(false);
+                             break;
+                        /*  case 2:
+                             cogRDSub2.Image = ci8gAcq[iCamIndex];
+-                            cogRDSub2.Fit(true);
++                            cogRDSub2.Fit(false);
+                             break;
+                             case 3:
+                                  cogRDSub3.Image = ci8gAcq[i];
+-                                 cogRDSub3.Fit(true);
++                                 cogRDSub3.Fit(false);
+                                  break;
+                              case 4:
+                                  cogRDSub4.Image = ci8gAcq[i];
+-                                 cogRDSub4.Fit(true);
++                                 cogRDSub4.Fit(false);
+                                  break;*/
+                     }
+                 }

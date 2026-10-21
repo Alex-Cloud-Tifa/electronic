@@ -713,6 +713,7 @@ namespace VisionControl
                 vppJobStopped[jobIndex] = false;
                 vppJobCompletionPending[jobIndex] = true;
                 vppJobResultValid[jobIndex] = false;
+                lengthFailureReasons[jobIndex] = null;
                 pmaRes[jobIndex].bOk = false;
                 pmaRes[jobIndex].dPMAScore = 0;
                 bRunOneTimeFinished[jobIndex] = 0;
@@ -1240,43 +1241,147 @@ namespace VisionControl
             } 
         }*/
 
+        public sealed class LengthMeasurementResult
+        {
+            public double Edge1X, Edge1Y, Edge2X, Edge2Y, Length, Threshold;
+            public bool IsOk;
+            public override string ToString()
+            {
+                return $"边缘1=({Edge1X:F2},{Edge1Y:F2})，边缘2=({Edge2X:F2},{Edge2Y:F2})，长度={Length:F2}px，阈值={Threshold:F2}px，{(IsOk ? "OK" : "NG")}";
+            }
+        }
+
+        private readonly LengthMeasurementResult[] lengthMeasurements = new LengthMeasurementResult[maxJobNum];
+        private readonly string[] lengthFailureReasons = new string[maxJobNum];
+        private readonly bool[] lengthCalibrationInputReady = new bool[maxJobNum];
+
+        private void SetLengthFailure(int jobIndex, Exception error)
+        {
+            if (jobIndex < 0 || jobIndex >= maxJobNum) return;
+            string reason = error.GetBaseException().Message;
+            if (string.IsNullOrWhiteSpace(reason)) reason = "本轮未取得有效长度";
+            int lineEnd = reason.IndexOfAny(new[] { '\r', '\n' });
+            if (lineEnd >= 0) reason = reason.Substring(0, lineEnd);
+            lengthFailureReasons[jobIndex] = reason.Length > 100 ? reason.Substring(0, 100) + "…" : reason;
+        }
+
+        public string GetLengthFailureSummary(int jobIndex)
+        {
+            if (jobIndex < 0 || jobIndex >= maxJobNum) return "测量失败：无效工位";
+            return $"{(jobIndex == 0 ? "A面" : "B面")}测量失败：{lengthFailureReasons[jobIndex] ?? "本轮未取得有效长度"}";
+        }
+
+        public string GetLengthCalibrationDetails(int jobIndex)
+        {
+            if (mJM == null || jobIndex < 0 || jobIndex >= mJM.JobCount) return "当前工位测量工程未就绪";
+            var group = mJM.Job(jobIndex).VisionTool as CogToolGroup;
+            var pmaTool = group?.Tools["CogPMAlignTool1"] as CogPMAlignTool;
+            string detail = $"PMA结果数={pmaTool?.Results?.Count ?? 0}";
+            if (pmaTool?.Results != null && pmaTool.Results.Count > 0)
+            {
+                var pose = pmaTool.Results[0].GetPose();
+                detail += $"，位置=({pose.TranslationX:F2},{pose.TranslationY:F2})，角度={pose.Rotation * 180 / Math.PI:F2}°，得分={pmaTool.Results[0].Score:F3}";
+            }
+            if (!lengthCalibrationInputReady[jobIndex]) return detail + "；本轮PMA/Fixture未完成，卡尺未执行";
+            for (int edge = 1; edge <= 2; edge++)
+            {
+                var tool = group?.Tools["CogCaliperTool" + edge] as CogCaliperTool;
+                if (tool == null) continue;
+                detail += $"；边缘{edge}结果数={tool.Results?.Count ?? 0}，极性={tool.RunParams.Edge0Polarity}，区域中心=({tool.Region.CenterX:F2},{tool.Region.CenterY:F2})，区域角度={tool.Region.Rotation * 180 / Math.PI:F2}°";
+                if (tool.Results != null && tool.Results.Count > 0 && tool.Results[0].Edge0 != null)
+                    detail += $"，坐标=({tool.Results[0].Edge0.PositionX:F2},{tool.Results[0].Edge0.PositionY:F2})";
+            }
+            return detail;
+        }
+
+        public string GetLengthMeasurementDetails(int jobIndex)
+        {
+            return IsVppJobResultValid(jobIndex) && lengthMeasurements[jobIndex] != null
+                ? lengthMeasurements[jobIndex].ToString() : "本轮未取得有效长度";
+        }
+
+        private void ConfigureLengthEdgePair(CogToolGroup group)
+        {
+            for (int edge = 1; edge <= 2; edge++)
+            {
+                var caliper = group.Tools["CogCaliperTool" + edge] as CogCaliperTool;
+                if (caliper == null)
+                    throw new InvalidOperationException($"缺少边缘{edge}卡尺工具");
+                if (caliper.RunParams.EdgeMode != CogCaliperEdgeModeConstants.SingleEdge)
+                    throw new InvalidOperationException($"边缘{edge}须使用单边缘卡尺；长度由边缘1、边缘2的间距计算");
+                if (group.DisabledTools.Contains(caliper)) group.DisabledTools.Remove(caliper);
+                var line = group.Tools["CogFindLineTool" + edge];
+                if (line != null && !group.DisabledTools.Contains(line)) group.DisabledTools.Add(line);
+            }
+            group.SetScriptTerminalData("tuneType", 1);
+        }
+
+        // 参数测试和生产完成共用本轮结果校验；Accept不代表找到了边缘。
+        private LengthMeasurementResult ReadLengthMeasurement(int jobIndex)
+        {
+            var group = mJM.Job(jobIndex).VisionTool as CogToolGroup;
+            if (group == null) throw new InvalidOperationException("视觉工具组未初始化");
+            if (group.RunStatus.Result != CogToolResultConstants.Accept)
+                throw new InvalidOperationException($"视觉工具组运行失败：{group.RunStatus.Message}", group.RunStatus.Exception);
+            var pmaTool = group.Tools["CogPMAlignTool1"] as CogPMAlignTool;
+            var fixture = group.Tools["CogFixtureTool1"] as CogFixtureTool;
+            if (pmaTool == null || fixture == null || group.DisabledTools.Contains(pmaTool) || group.DisabledTools.Contains(fixture) ||
+                pmaTool.RunStatus.Result != CogToolResultConstants.Accept || fixture.RunStatus.Result != CogToolResultConstants.Accept ||
+                pmaTool.Results == null || pmaTool.Results.Count == 0)
+                throw new InvalidOperationException("本轮PMA/Fixture定位无效，请检查图像方向、模板和搜索区域");
+            var positions = new double[4];
+            for (int edge = 1; edge <= 2; edge++)
+            {
+                var tool = group.Tools["CogCaliperTool" + edge] as CogCaliperTool;
+                if (tool == null || group.DisabledTools.Contains(tool))
+                    throw new InvalidOperationException($"边缘{edge}卡尺不存在或未启用");
+                if (tool.RunStatus.Result != CogToolResultConstants.Accept)
+                    throw new InvalidOperationException($"边缘{edge}运行失败：{tool.RunStatus.Message}", tool.RunStatus.Exception);
+                if (tool.Results == null || tool.Results.Count == 0 || tool.Results[0].Edge0 == null)
+                    throw new InvalidOperationException($"边缘{edge}未找到，结果数={tool.Results?.Count ?? 0}；请检查定位、搜索区域与极性");
+                positions[(edge - 1) * 2] = tool.Results[0].Edge0.PositionX;
+                positions[(edge - 1) * 2 + 1] = tool.Results[0].Edge0.PositionY;
+            }
+            foreach (double position in positions)
+                if (double.IsNaN(position) || double.IsInfinity(position))
+                    throw new InvalidOperationException("边缘坐标无效");
+            object resultValue = group.GetScriptTerminalData("Result");
+            object lengthValue = group.GetScriptTerminalData("length");
+            string result = resultValue as string;
+            if ((result != "OK" && result != "NG") || !(lengthValue is double))
+                throw new InvalidOperationException("本轮Result/length输出类型或内容无效");
+            double length = (double)lengthValue;
+            double threshold = Convert.ToDouble(group.GetScriptTerminalData("lenTh"));
+            double measured = Math.Abs(positions[0] - positions[2]);
+            if (double.IsNaN(length) || double.IsInfinity(length) || length <= 0 ||
+                double.IsNaN(threshold) || double.IsInfinity(threshold) || threshold <= 0 ||
+                Math.Abs(length - measured) > Math.Max(0.000001, measured * 0.000001) ||
+                (result == "OK") != (length >= threshold))
+                throw new InvalidOperationException($"本轮测量输出无效：Result={result}, length={length}, 两侧间距={measured}, lenTh={threshold}");
+            return new LengthMeasurementResult { Edge1X = positions[0], Edge1Y = positions[1],
+                Edge2X = positions[2], Edge2Y = positions[3], Length = length,
+                Threshold = threshold, IsOk = result == "OK" };
+        }
+
         private void RunOneTimeFinished(int jobIndex)
         {
             try
             {
 
-                CogToolGroup group = mJM.Job(jobIndex).VisionTool as CogToolGroup;
-                if (group == null || group.RunStatus.Result != CogToolResultConstants.Accept)
-                    throw new InvalidOperationException("本轮视觉工具组运行失败");
-                int tuneType = Convert.ToInt32(group.GetScriptTerminalData("tuneType"));
-                for (int edge = 1; edge <= 2; edge++)
-                {
-                    ICogTool tool = group.Tools[(tuneType == 1 ? "CogCaliperTool" : "CogFindLineTool") + edge];
-                    if (tool == null || group.DisabledTools.Contains(tool) ||
-                        tool.RunStatus.Result != CogToolResultConstants.Accept)
-                        throw new InvalidOperationException($"本轮边缘工具{edge}运行失败");
-                }
-                object resultValue = group.GetScriptTerminalData("Result");
-                object lengthValue = group.GetScriptTerminalData("length");
-                string result = resultValue as string;
-                if ((result != "OK" && result != "NG") || !(lengthValue is double))
-                    throw new InvalidOperationException("本轮Result/length输出类型或内容无效");
-                double length = (double)lengthValue;
-                double threshold = Convert.ToDouble(group.GetScriptTerminalData("lenTh"));
-                if (double.IsNaN(length) || double.IsInfinity(length) || length < 0 ||
-                    double.IsNaN(threshold) || double.IsInfinity(threshold) || threshold <= 0 ||
-                    (result == "OK") != (length >= threshold))
-                    throw new InvalidOperationException($"本轮测量输出无效: Result={result}, length={length}, lenTh={threshold}");
-                bool bOk = result == "OK";
-                pmaRes[jobIndex].bOk = bOk;             //复用模板匹配结果
-                pmaRes[jobIndex].dPMAScore = length;
+                var measurement = ReadLengthMeasurement(jobIndex);
+                lengthFailureReasons[jobIndex] = null;
+                lengthMeasurements[jobIndex] = measurement;
+                pmaRes[jobIndex].bOk = measurement.IsOk;
+                pmaRes[jobIndex].dPMAScore = measurement.Length;
                 // 触发等待事件
               //  jobCompletedEvents[iJobIndex]?.Set();
                 vppJobResultValid[jobIndex] = true;
             }
             catch (Exception ex)
             {
+                SetLengthFailure(jobIndex, ex);
                 vppJobResultValid[jobIndex] = false;
+                lengthMeasurements[jobIndex] = null;
                 pmaRes[jobIndex].bOk = false;
                 pmaRes[jobIndex].dPMAScore = 0;
                 pmaRes[jobIndex].bLocated = false;

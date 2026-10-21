@@ -1,0 +1,42 @@
+[
+  {
+    "Path": "C:\\ProgramData\\ElectrodeDet\\UserData\\serUserParam.json",
+    "Hash": "C701CFB7F1A12C39F840ED5ED30FB081528A89722E90C4F68DAF8877206F832A"
+  },
+  {
+    "Path": "E:\\VB_Det_PACK\\20261021_LengthMeasure_RC01\\05_Workspace\\LD.vpp",
+    "Hash": "97E757B4337F2AF3CAA2B177C42DFD885B1F71AF2577684A31391DEF19A063FB"
+  },
+  {
+    "Path": "D:\\data\\LD.vpp",
+    "Hash": "84B0B16D5AA2587581BA1464709086C1541F1549B655A3EA949D87EA8A90FC86"
+  },
+  {
+    "Path": "D:\\data\\inference_model\\.success",
+    "Hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "Path": "D:\\data\\inference_model\\model.pdiparams",
+    "Hash": "A012FAE75AD79DDF7C767165D763CB4E36FD71D5CBADF7D17ED59A2DDB923702"
+  },
+  {
+    "Path": "D:\\data\\inference_model\\model.pdiparams.info",
+    "Hash": "7499ED1A1DC5E078DFB3B5920163A422A55AC27F9929DFF681F38931F672B71B"
+  },
+  {
+    "Path": "D:\\data\\inference_model\\model.pdmodel",
+    "Hash": "E3BC644969601710F01D089B52E354B10FEDC7FB084804D41073ADF7EAB84BB2"
+  },
+  {
+    "Path": "D:\\data\\inference_model\\model.yml",
+    "Hash": "B6B09825311109D5E9369051E50B8238F16C3983B238390218D989FEFA080B97"
+  },
+  {
+    "Path": "D:\\data\\inference_model\\pipeline.yml",
+    "Hash": "88C7FC9029C353B935041D661CE3623DD85A814B60883752F3BD16A5CEB299E1"
+  },
+  {
+    "Path": "D:\\data\\inference_model\\predefined_classes.txt",
+    "Hash": "98F61F4A2CF2144EA5A602772C29EE35E661F228DCDB09E450A00FE3970EFF8B"
+  }
+]

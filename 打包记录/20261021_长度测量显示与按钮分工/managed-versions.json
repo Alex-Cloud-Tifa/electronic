@@ -1,0 +1,44 @@
+[
+  {
+    "File": "CommonCls.dll",
+    "Name": "CommonCls",
+    "Version": "1.0.0.0",
+    "References": []
+  },
+  {
+    "File": "xbVP_Control.dll",
+    "Name": "xbVP_Control",
+    "Version": "1.0.9790.35306",
+    "References": [
+      {
+        "Version": "1.0.0.0",
+        "Name": "CommonCls"
+      }
+    ]
+  },
+  {
+    "File": "PipeChanel.dll",
+    "Name": "PipeChanel",
+    "Version": "1.0.0.0",
+    "References": []
+  },
+  {
+    "File": "电极帽缺陷检测.exe",
+    "Name": "电极帽缺陷检测",
+    "Version": "1.0.0.0",
+    "References": [
+      {
+        "Version": "1.0.0.0",
+        "Name": "CommonCls"
+      },
+      {
+        "Version": "1.0.9790.35306",
+        "Name": "xbVP_Control"
+      },
+      {
+        "Version": "1.0.0.0",
+        "Name": "PipeChanel"
+      }
+    ]
+  }
+]

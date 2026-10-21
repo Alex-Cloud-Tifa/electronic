@@ -1,0 +1,60 @@
+{
+  "Solution": "VisionDection.sln",
+  "Configuration": "Debug/x64",
+  "CompiledProjects": [
+    "E:\\jieyawenjian\\VB_Det\\打包记录\\20261021_相机长度校准与错误提示\\obj-final\\PipeChanel.dll",
+    "E:\\jieyawenjian\\VB_Det\\打包记录\\20261021_相机长度校准与错误提示\\obj-final\\CommonCls.dll",
+    "E:\\jieyawenjian\\VB_Det\\打包记录\\20261021_相机长度校准与错误提示\\obj-final\\xbVP_Control.dll",
+    "E:\\jieyawenjian\\VB_Det\\打包记录\\20261021_相机长度校准与错误提示\\obj-final\\电极帽缺陷检测.exe",
+    "E:\\jieyawenjian\\VB_Det\\打包记录\\20261021_相机长度校准与错误提示\\obj-final\\ParamSet.exe",
+    "E:\\jieyawenjian\\VB_Det\\打包记录\\20261021_相机长度校准与错误提示\\obj-final\\LS_UartAssist.exe",
+    "E:\\jieyawenjian\\VB_Det\\打包记录\\20261021_相机长度校准与错误提示\\obj-final\\PerMang.exe",
+    "E:\\jieyawenjian\\VB_Det\\打包记录\\20261021_相机长度校准与错误提示\\obj-final\\CamDebug.exe",
+    "E:\\jieyawenjian\\VB_Det\\打包记录\\20261021_相机长度校准与错误提示\\obj-final\\BJJCZ_Server.exe",
+    "E:\\jieyawenjian\\VB_Det\\打包记录\\20261021_相机长度校准与错误提示\\obj-final\\xbDet.exe",
+    "E:\\jieyawenjian\\VB_Det\\打包记录\\20261021_相机长度校准与错误提示\\obj-final\\MarkManager.exe"
+  ],
+  "ProjectReferences": [
+    "E:\\jieyawenjian\\VB_Det\\bin\\CommonCls.dll",
+    "E:\\jieyawenjian\\VB_Det\\bin\\PipeChanel.dll",
+    "E:\\jieyawenjian\\VB_Det\\bin\\xbVP_Control.dll"
+  ],
+  "Errors": 0,
+  "Warnings": "81",
+  "BindingRedirects": {
+    "System.Memory": "4.0.1.2",
+    "System.Buffers": "4.0.3.0",
+    "System.Numerics.Vectors": "4.1.4.0",
+    "System.Runtime.CompilerServices.Unsafe": "6.0.0.0"
+  },
+  "ChangedBinFiles": [
+    "E:\\jieyawenjian\\VB_Det\\bin\\电极帽缺陷检测.application",
+    "E:\\jieyawenjian\\VB_Det\\bin\\电极帽缺陷检测.exe",
+    "E:\\jieyawenjian\\VB_Det\\bin\\电极帽缺陷检测.exe.manifest",
+    "E:\\jieyawenjian\\VB_Det\\bin\\电极帽缺陷检测.pdb",
+    "E:\\jieyawenjian\\VB_Det\\bin\\BJJCZ_Server.exe.config",
+    "E:\\jieyawenjian\\VB_Det\\bin\\CamDebug.exe",
+    "E:\\jieyawenjian\\VB_Det\\bin\\CamDebug.exe.config",
+    "E:\\jieyawenjian\\VB_Det\\bin\\CamDebug.pdb",
+    "E:\\jieyawenjian\\VB_Det\\bin\\CommonCls.dll",
+    "E:\\jieyawenjian\\VB_Det\\bin\\CommonCls.pdb",
+    "E:\\jieyawenjian\\VB_Det\\bin\\LS_UartAssist.exe",
+    "E:\\jieyawenjian\\VB_Det\\bin\\LS_UartAssist.exe.config",
+    "E:\\jieyawenjian\\VB_Det\\bin\\LS_UartAssist.pdb",
+    "E:\\jieyawenjian\\VB_Det\\bin\\PerMang.exe",
+    "E:\\jieyawenjian\\VB_Det\\bin\\PerMang.pdb",
+    "E:\\jieyawenjian\\VB_Det\\bin\\PipeChanel.dll",
+    "E:\\jieyawenjian\\VB_Det\\bin\\PipeChanel.pdb",
+    "E:\\jieyawenjian\\VB_Det\\bin\\xbVP_Control.dll",
+    "E:\\jieyawenjian\\VB_Det\\bin\\xbVP_Control.pdb",
+    "E:\\jieyawenjian\\VB_Det\\bin\\app.publish\\电极帽缺陷检测.exe"
+  ],
+  "BuildGeneratedToolConfigs": [
+    "E:\\jieyawenjian\\VB_Det\\bin\\BJJCZ_Server.exe.config",
+    "E:\\jieyawenjian\\VB_Det\\bin\\CamDebug.exe.config",
+    "E:\\jieyawenjian\\VB_Det\\bin\\LS_UartAssist.exe.config"
+  ],
+  "ProtectedFilesChecked": 100,
+  "ProtectedChanges": 0,
+  "NewReleaseBatchCreated": false
+}

@@ -1,0 +1,7 @@
+E:\jieyawenjian\VB_Det\bin\PipeChanel.dll
+E:\jieyawenjian\VB_Det\bin\PipeChanel.pdb
+E:\jieyawenjian\VB_Det\打包记录\20261021_长度测量显示与按钮分工\deploy-original\obj-solution\PipeChanel.csproj.AssemblyReference.cache
+E:\jieyawenjian\VB_Det\打包记录\20261021_长度测量显示与按钮分工\deploy-original\obj-solution\PipeChanel.csproj.CoreCompileInputs.cache
+E:\jieyawenjian\VB_Det\打包记录\20261021_长度测量显示与按钮分工\deploy-original\obj-solution\PipeChanel.csproj.Up2Date
+E:\jieyawenjian\VB_Det\打包记录\20261021_长度测量显示与按钮分工\deploy-original\obj-solution\PipeChanel.dll
+E:\jieyawenjian\VB_Det\打包记录\20261021_长度测量显示与按钮分工\deploy-original\obj-solution\PipeChanel.pdb

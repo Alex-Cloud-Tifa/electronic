@@ -1,0 +1,4 @@
+适用于 .NET Framework MSBuild 版本 18.6.3+84d3e95b4
+
+  CommonCls -> E:\jieyawenjian\VB_Det\打包记录\20261021_长度测量显示与按钮分工\build\CommonCls.dll
+  VisionControl -> E:\jieyawenjian\VB_Det\打包记录\20261021_长度测量显示与按钮分工\build\xbVP_Control.dll

@@ -1,0 +1,13 @@
+E:\jieyawenjian\VB_Det\打包记录\20261021_长度测量显示与按钮分工\build\BJJCZ_Server.exe.config
+E:\jieyawenjian\VB_Det\打包记录\20261021_长度测量显示与按钮分工\build\BJJCZ_Server.exe
+E:\jieyawenjian\VB_Det\打包记录\20261021_长度测量显示与按钮分工\build\BJJCZ_Server.pdb
+E:\jieyawenjian\VB_Det\打包记录\20261021_长度测量显示与按钮分工\obj-final-verified\BJJCZ.csproj.AssemblyReference.cache
+E:\jieyawenjian\VB_Det\打包记录\20261021_长度测量显示与按钮分工\obj-final-verified\BJJCZ_BaseDevelop.FrmHatch.resources
+E:\jieyawenjian\VB_Det\打包记录\20261021_长度测量显示与按钮分工\obj-final-verified\BJJCZ_BaseDevelop.FrmLaserPen.resources
+E:\jieyawenjian\VB_Det\打包记录\20261021_长度测量显示与按钮分工\obj-final-verified\BJJCZ_BaseDevelop.JCZServer.resources
+E:\jieyawenjian\VB_Det\打包记录\20261021_长度测量显示与按钮分工\obj-final-verified\BJJCZ_BaseDevelop.Properties.Resources.resources
+E:\jieyawenjian\VB_Det\打包记录\20261021_长度测量显示与按钮分工\obj-final-verified\BJJCZ.csproj.GenerateResource.cache
+E:\jieyawenjian\VB_Det\打包记录\20261021_长度测量显示与按钮分工\obj-final-verified\BJJCZ.csproj.CoreCompileInputs.cache
+E:\jieyawenjian\VB_Det\打包记录\20261021_长度测量显示与按钮分工\obj-final-verified\BJJCZ.csproj.Up2Date
+E:\jieyawenjian\VB_Det\打包记录\20261021_长度测量显示与按钮分工\obj-final-verified\BJJCZ_Server.exe
+E:\jieyawenjian\VB_Det\打包记录\20261021_长度测量显示与按钮分工\obj-final-verified\BJJCZ_Server.pdb

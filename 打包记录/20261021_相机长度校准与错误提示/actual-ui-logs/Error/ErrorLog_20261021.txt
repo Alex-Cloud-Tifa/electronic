@@ -1,0 +1,124 @@
+2026-10-21 13:11:24.567 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-0
+ at RunOneTimeFinished
+2026-10-21 13:11:24.567 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-0
+ at RunOneTimeFinished
+2026-10-21 13:16:30.722 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-0
+ at RunOneTimeFinished
+2026-10-21 13:16:30.722 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-0
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-1
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-2
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-3
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-4
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-5
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-6
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-7
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-8
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-9
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-10
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-11
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-12
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-13
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-14
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-15
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-16
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-17
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-18
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-1
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-19
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-20
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-2
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-3
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-21
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-4
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-22
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-5
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-23
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-24
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-6
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-25
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-7
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-8
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-9
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-10
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-11
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-12
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-13
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-14
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-15
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-16
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-17
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-18
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-19
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-26
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-20
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-21
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-27
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-28
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-22
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: trace-0-29
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-23
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-24
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-25
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-26
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-27
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-28
+ at RunOneTimeFinished
+2026-10-21 13:16:30.724 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: trace-1-29
+ at RunOneTimeFinished

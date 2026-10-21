@@ -1,0 +1,45 @@
+{
+  "Solution": "VisionDection.sln",
+  "Configuration": "Debug/x64",
+  "CompiledProjects": 11,
+  "Errors": 0,
+  "Warnings": 81,
+  "ProjectReferences": [
+    "E:\\jieyawenjian\\VB_Det\\打包记录\\20261021_长度测量显示与按钮分工\\build\\CommonCls.dll",
+    "E:\\jieyawenjian\\VB_Det\\打包记录\\20261021_长度测量显示与按钮分工\\build\\PipeChanel.dll",
+    "E:\\jieyawenjian\\VB_Det\\打包记录\\20261021_长度测量显示与按钮分工\\build\\xbVP_Control.dll"
+  ],
+  "ManagedVersions": {
+    "CommonCls": "1.0.0.0",
+    "xbVP_Control": "1.0.9790.35306",
+    "PipeChanel": "1.0.0.0",
+    "电极帽缺陷检测": "1.0.0.0"
+  },
+  "Dependencies": {
+    "System.Memory": "4.0.1.2",
+    "System.Buffers": "4.0.3.0",
+    "System.Numerics.Vectors": "4.1.4.0",
+    "System.Runtime.CompilerServices.Unsafe": "6.0.0.0"
+  },
+  "SoftwareChecks": 36,
+  "ProtectedFilesChecked": 111,
+  "PublicBinFilesChecked": 193,
+  "ProtectedChanges": 0,
+  "PublicBinChanges": 0,
+  "PublicBinDeployment": "blocked by automatic approval review; explicit permission required",
+  "CandidateVpp": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261021_长度测量显示与按钮分工\\LD_现场帧校准候选.vpp",
+  "CandidateVppSha256": "E9D6F3BC977DD1FA8498CE0BA10035347324C6E37C816C3284389767EBFD0C1C",
+  "CalibrationReplay": {
+    "A": {
+      "LengthPx": 1212.42,
+      "PmaScore": 1.0
+    },
+    "B": {
+      "LengthPx": 1029.52,
+      "PmaScore": 0.601
+    }
+  },
+  "RealCameraRecapture": false,
+  "AccuracyAcceptance": false,
+  "IoAcceptance": false
+}

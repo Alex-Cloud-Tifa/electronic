@@ -1,4 +1,4 @@
-﻿using Cognex.VisionPro.Blob;
+using Cognex.VisionPro.Blob;
 using Cognex.VisionPro.Caliper;
 //using PipeChanel;
 using Cognex.VisionPro.PMAlign;
@@ -1701,27 +1701,55 @@ namespace VisionApplication
             }
         }
 
+        private bool PrepareLengthParameterOperation(string operation, out int jobIndex, bool saving = false, bool acquireImage = false)
+        {
+            jobIndex = -1;
+            if (!TryGetSelectedPMAJob(operation, out jobIndex)) return false;
+            if (saving && rts.iModelRole < 3)
+            {
+                operLog.strOperEvent = operation;
+                operLog.iEventStatus = -1;
+                operLog.strFailReason = $"jobIndex={jobIndex} 用户权限不够";
+                AddLog();
+                return false;
+            }
+            if ((saving || acquireImage) && IsLivePreviewRunning())
+            {
+                if (!StopLivePreviewForTrigger(operation)) return false;
+            }
+            if (bFindEdgeEdit || !vpWin.bMainTaskFinished || vpWin._bContRun)
+            {
+                operLog.strOperEvent = operation;
+                operLog.iEventStatus = -1;
+                operLog.strFailReason = $"jobIndex={jobIndex} 请先结束当前检测或找边工具编辑";
+                AddLog();
+                return false;
+            }
+            // 相机校准必须取当前工位的新原图，不能沿用切换来源前留在缓冲中的回放图。
+            if (acquireImage && cup.p_VPPRTP.bAcqFromCam && !vpWin.PreViewOneImage(jobIndex)) return false;
+            cup.p_VPPRTP.iXBType = 1;
+            return true;
+        }
+
         private void btGetCalipFLParam_Click(object sender, EventArgs e)
         {
             try
             {
-                int tuneJobIndex;
-                if (!TryGetSelectedPMAJob("获取边缘定位参数", out tuneJobIndex))
-                    return;
-                calipFindLineParam cflParam = new calipFindLineParam();
-                if (!vpWin.GetCLPParam(ref cflParam, tuneJobIndex, cup.p_VPPRTP.iXBType, cmbCLPEdgeLeft.SelectedIndex == 0) ||
-                    !UpdateUIFromCLPParam(cflParam))
-                    return;
+                int jobIndex;
+                if (!PrepareLengthParameterOperation("获取边缘定位参数", out jobIndex)) return;
+                calipFindLineParam parameters = new calipFindLineParam();
+                if (!vpWin.GetCLPParam(ref parameters, jobIndex, 1, cmbCLPEdgeLeft.SelectedIndex == 0) ||
+                    !UpdateUIFromCLPParam(parameters)) return;
                 operLog.strOperEvent = "获取边缘定位参数";
                 operLog.iEventStatus = 0;
-                
+                operLog.strFailReason = $"jobIndex={jobIndex} 已读取边缘{cmbCLPEdgeLeft.SelectedIndex + 1}参数";
                 AddLog();
             }
             catch (Exception ex)
             {
                 operLog.strOperEvent = "获取边缘定位参数";
                 operLog.iEventStatus = -1;
-                operLog.strFailReason = ex.ToString();
+                operLog.strFailReason = $"jobIndex={iJobIndex} {ex}";
                 AddLog();
             }
         }
@@ -1733,66 +1761,58 @@ namespace VisionApplication
         {
             try
             {
-                int tuneJobIndex;
-                if (!TryGetSelectedPMAJob("设置边缘定位参数", out tuneJobIndex))
-                    return;
-                calipFindLineParam cflParam = new calipFindLineParam();
-
-                if (!UpdateCLPParamFromUI(ref cflParam))
-                    return;
-
-                if (!vpWin.SetCLPParam(cflParam, tuneJobIndex,cup.p_VPPRTP.iXBType, cmbCLPEdgeLeft.SelectedIndex == 0))
-                    return;
-                operLog.strOperEvent = "设置边缘定位参数";
-                operLog.iEventStatus = 0;
-
+                int jobIndex;
+                if (!PrepareLengthParameterOperation("保存边缘对参数", out jobIndex, true)) return;
+                calipFindLineParam parameters = new calipFindLineParam();
+                if (!UpdateCLPParamFromUI(ref parameters)) return;
+                bVPPParamChanged = true;
+                if (!vpWin.SetCLPParam(parameters, jobIndex, 1, cmbCLPEdgeLeft.SelectedIndex == 0)) return;
+                int status = vpWin.SaveVPP();
+                if (status == 0) bVPPParamChanged = false;
+                operLog.strOperEvent = "保存边缘对参数";
+                operLog.iEventStatus = status == 0 ? 0 : -1;
+                operLog.strFailReason = status == 0
+                    ? $"{(jobIndex == 0 ? "A面" : "B面")} jobIndex={jobIndex} 边缘{cmbCLPEdgeLeft.SelectedIndex + 1} 参数保存成功，长度阈值={parameters.dRes1:F2}px，路径={vpWin.LoadedVppFilename}"
+                    : $"jobIndex={jobIndex} 参数已应用到内存，保存失败：{vpWin.LastVppSaveError}";
                 AddLog();
             }
             catch (Exception ex)
             {
-                operLog.strOperEvent = "设置边缘定位参数";
+                operLog.strOperEvent = "保存边缘对参数";
                 operLog.iEventStatus = -1;
-                operLog.strFailReason = ex.ToString();
+                operLog.strFailReason = $"jobIndex={iJobIndex} {ex}";
                 AddLog();
             }
         }
 
         private void btLocateEdge1_Click(object sender, EventArgs e)
         {
-            try
+            int jobIndex;
+            if (!PrepareLengthParameterOperation("设置定位搜索区域", out jobIndex, true, true)) return;
+            int edge = cmbCLPEdgeLeft.SelectedIndex + 1;
+            if (edge < 1 || edge > 2)
             {
-                int tuneJobIndex;
-                if (!TryGetSelectedPMAJob("设置定位搜索区域", out tuneJobIndex))
-                    return;
-                int index = cmbCLPEdgeLeft.SelectedIndex + 1;
-                if (index < 1 || index > 2)
-                {
-                    MessageBox.Show("请选择定位边缘");
-                    return;
-                }
-                vpWin.SetFindLineSearchRegion(tuneJobIndex, index, cup.p_VPPRTP.iXBType);
-                bVPPParamChanged = true;
+                operLog.strOperEvent = "设置定位搜索区域";
+                operLog.iEventStatus = -1;
+                operLog.strFailReason = "请选择边缘1或边缘2";
+                AddLog();
+                return;
             }
-            catch { }
+            if (vpWin.SetFindLineSearchRegion(jobIndex, edge, 1)) bVPPParamChanged = true;
         }
 
         private void btLocateEdge2_Click(object sender, EventArgs e)
         {
-            try
-            {
-                int tuneJobIndex;
-                if (!TryGetSelectedPMAJob("获取定位搜索结果", out tuneJobIndex))
-                    return;
-                int index = cmbCLPEdgeLeft.SelectedIndex + 1;
-                if (index < 1 || index > 2)
-                {
-                    MessageBox.Show("请选择定位边缘");
-                    return;
-                }
-                vpWin.GetFindLineSearchRes(tuneJobIndex, index, cup.p_VPPRTP.iXBType);
-                bVPPParamChanged = true;
-            }
-            catch { }
+            int jobIndex;
+            if (!PrepareLengthParameterOperation("定位边缘测试", out jobIndex, acquireImage: true)) return;
+            int edge = cmbCLPEdgeLeft.SelectedIndex + 1;
+            string detail, error;
+            bool valid = vpWin.TryTestCurrentLengthEdge(jobIndex, edge, out detail, out error);
+            OperLog record = new OperLog();
+            record.strOperEvent = "定位边缘测试";
+            record.iEventStatus = valid ? 0 : -1;
+            record.strFailReason = $"{(jobIndex == 0 ? "A面" : "B面")} jobIndex={jobIndex} 边缘{edge} " + (valid ? detail : error);
+            AddLog(record, valid ? null : $"{(jobIndex == 0 ? "A面" : "B面")} {detail}");
         }
          
         /// <summary>
@@ -1848,24 +1868,16 @@ namespace VisionApplication
         
         private void rdBT_FindLine_Click(object sender, EventArgs e)
         {
-            int tuneJobIndex;
-            if (!TryGetSelectedPMAJob("设置精定位", out tuneJobIndex))
-                return;
-            if (rdBT_FindLine.Checked)
-            { 
-                cup.p_VPPRTP.iXBType=0;
-                
-            }
-            if (rdBT_Caliper.Checked)
-            {
-                cup.p_VPPRTP.iXBType = 1;
-            }
-            CaliperControlVisSet(cup.p_VPPRTP.iXBType);
-             calipFindLineParam cflParam = new calipFindLineParam();
-            if (!vpWin.GetCLPParam(ref cflParam, tuneJobIndex, cup.p_VPPRTP.iXBType, cmbCLPEdgeLeft.SelectedIndex == 0))
-                return;
-            UpdateUIFromCLPParam(cflParam); 
-            vpWin.SetUseTuneLocation(tuneJobIndex, true, cup.p_VPPRTP.iXBType);
+            cup.p_VPPRTP.iXBType = 1;
+            rdBT_FindLine.Visible = false;
+            rdBT_Caliper.Checked = true;
+            CaliperControlVisSet(1);
+            int jobIndex;
+            if (!TryGetSelectedPMAJob("设置边缘对", out jobIndex)) return;
+            calipFindLineParam parameters = new calipFindLineParam();
+            if (!vpWin.GetCLPParam(ref parameters, jobIndex, 1, cmbCLPEdgeLeft.SelectedIndex == 0)) return;
+            UpdateUIFromCLPParam(parameters);
+            vpWin.SetUseTuneLocation(jobIndex, true, 1);
         }
         private void cmbCLPEdgeLeft_SelectedIndexChanged(object sender, EventArgs e)
         {
@@ -1979,8 +1991,8 @@ namespace VisionApplication
                 nudCLPRemovePoint.Visible = false;
                 label62.Visible = false;
                 nudCLPCaliperNum.Visible = false;
-                label70.Visible = true; 
-                cmbCLPPol2.Visible = true;
+                label70.Visible = false;
+                cmbCLPPol2.Visible = false;
 
             }
         }

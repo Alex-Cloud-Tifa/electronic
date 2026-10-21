@@ -1,0 +1,34 @@
+[
+  {
+    "Version": "4.0.3.0",
+    "Path": "bin\\System.Buffers.dll"
+  },
+  {
+    "Version": "4.0.3.0",
+    "Path": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261021_长度测量显示与按钮分工\\build\\System.Buffers.dll"
+  },
+  {
+    "Version": "4.0.1.2",
+    "Path": "bin\\System.Memory.dll"
+  },
+  {
+    "Version": "4.0.1.2",
+    "Path": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261021_长度测量显示与按钮分工\\build\\System.Memory.dll"
+  },
+  {
+    "Version": "4.1.4.0",
+    "Path": "bin\\System.Numerics.Vectors.dll"
+  },
+  {
+    "Version": "4.1.4.0",
+    "Path": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261021_长度测量显示与按钮分工\\build\\System.Numerics.Vectors.dll"
+  },
+  {
+    "Version": "6.0.0.0",
+    "Path": "bin\\System.Runtime.CompilerServices.Unsafe.dll"
+  },
+  {
+    "Version": "6.0.0.0",
+    "Path": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261021_长度测量显示与按钮分工\\build\\System.Runtime.CompilerServices.Unsafe.dll"
+  }
+]

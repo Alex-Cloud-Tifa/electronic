@@ -490,13 +490,16 @@ namespace VisionApplication
         // 事件处理方法（直接打日志）
         private void OnVisionErrorFromVP(int jobIndex, string errorMessage)
         {
-            // AddLog 内部已处理跨线程 Invoke，可直接调用
-            operLog.iEventStatus = -1;
-            operLog.strOperEvent = jobIndex >= 0 && jobIndex < maxJobNum
+            // 回调可能来自两工位线程；本条记录不经过共享operLog，避免相互覆盖。
+            OperLog record = new OperLog();
+            record.iEventStatus = -1;
+            record.strOperEvent = jobIndex >= 0 && jobIndex < maxJobNum
                 ? $"视觉工位{jobIndex + 1}异常"
                 : "视觉操作异常";
-            operLog.strFailReason = errorMessage;
-            AddLog();
+            record.strFailReason = errorMessage;
+            string summary = errorMessage != null && errorMessage.StartsWith($"jobIndex={jobIndex} 本轮长度测量失败:")
+                ? vpWin.GetLengthFailureSummary(jobIndex) : null;
+            AddLog(record, summary);
         }
 
         private void OnPreviewStatusFromVP(int jobIndex, int cameraIndex, int status, string message)
@@ -2549,7 +2552,7 @@ namespace VisionApplication
 
                 operLog.strOperEvent = $"{faceName} 长度测量完成";
                 operLog.iEventStatus = bOk ? 2 : -2;
-                operLog.strFailReason = bOk ? $"OK，长度: {length:F2}" : $"NG，长度: {length:F2}";
+                operLog.strFailReason = vpWin.GetLengthMeasurementDetails(jobIndex);
             }
             else
             {
@@ -3075,6 +3078,11 @@ namespace VisionApplication
         {
             OperLog record = operLog;
             operLog.strFailReason = null; // Do not carry the previous operation's detail into the next record.
+            AddLog(record);
+        }
+
+        private void AddLog(OperLog record, string uiDetail = null)
+        {
             record.dtOperTime = DateTime.Now;
             record.strUserName = Volatile.Read(ref logUserName);
             RuntimeLog.Operation(record);
@@ -3087,6 +3095,8 @@ namespace VisionApplication
                     if (_recentErrorLogs.Count > 20) _recentErrorLogs.RemoveAt(0);
                 }
             }
+            // 文件和错误历史保留完整堆栈，界面只使用本条记录的简短说明。
+            if (uiDetail != null) record.strFailReason = uiDetail;
             // Bounded UI queue; neither disk latency nor a busy UI can hold the producer.
             if (Interlocked.Increment(ref pendingUiLogCount) > 128)
             {

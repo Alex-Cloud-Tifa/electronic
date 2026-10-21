@@ -1,0 +1,83 @@
+--- before/VisionApplication/FrmMainUIExtention.cs
++++ VisionApplication/FrmMainUIExtention.cs
+@@ -1713,7 +1713,7 @@
+                 AddLog();
+                 return false;
+             }
+-            if (IsLivePreviewRunning())
++            if ((saving || acquireImage) && IsLivePreviewRunning())
+             {
+                 if (!StopLivePreviewForTrigger(operation)) return false;
+             }
+@@ -1731,34 +1731,23 @@
+             return true;
+         }
+ 
+-        private void LogCurrentLengthMeasurement(int jobIndex, string operation)
+-        {
+-            VisionControl.VisionControl.LengthMeasurementResult measurement;
+-            string error;
+-            bool valid = vpWin.TryMeasureCurrentLength(jobIndex, out measurement, out error);
+-            vpWin.ShowCurrentLengthMeasurement(jobIndex, measurement);
+-            OperLog record = new OperLog();
+-            record.strOperEvent = operation;
+-            record.iEventStatus = valid ? (measurement.IsOk ? 2 : -2) : -1;
+-            record.strFailReason = $"{(jobIndex == 0 ? "A面" : "B面")} jobIndex={jobIndex} " +
+-                (valid ? measurement.ToString() : error) + "；" + vpWin.GetLengthCalibrationDetails(jobIndex);
+-            AddLog(record, valid ? null : vpWin.GetLengthFailureSummary(jobIndex));
+-        }
+-
+         private void btGetCalipFLParam_Click(object sender, EventArgs e)
+         {
+             try
+             {
+                 int jobIndex;
+-                if (!PrepareLengthParameterOperation("获取边缘对参数与长度", out jobIndex, acquireImage: true)) return;
++                if (!PrepareLengthParameterOperation("获取边缘定位参数", out jobIndex)) return;
+                 calipFindLineParam parameters = new calipFindLineParam();
+                 if (!vpWin.GetCLPParam(ref parameters, jobIndex, 1, cmbCLPEdgeLeft.SelectedIndex == 0) ||
+                     !UpdateUIFromCLPParam(parameters)) return;
+-                LogCurrentLengthMeasurement(jobIndex, "获取边缘对参数与长度");
++                operLog.strOperEvent = "获取边缘定位参数";
++                operLog.iEventStatus = 0;
++                operLog.strFailReason = $"jobIndex={jobIndex} 已读取边缘{cmbCLPEdgeLeft.SelectedIndex + 1}参数";
++                AddLog();
+             }
+             catch (Exception ex)
+             {
+-                operLog.strOperEvent = "获取边缘对参数与长度";
++                operLog.strOperEvent = "获取边缘定位参数";
+                 operLog.iEventStatus = -1;
+                 operLog.strFailReason = $"jobIndex={iJobIndex} {ex}";
+                 AddLog();
+@@ -1809,20 +1798,21 @@
+                 AddLog();
+                 return;
+             }
+-            vpWin.SetFindLineSearchRegion(jobIndex, edge, 1);
+-            bVPPParamChanged = true;
++            if (vpWin.SetFindLineSearchRegion(jobIndex, edge, 1)) bVPPParamChanged = true;
+         }
+ 
+         private void btLocateEdge2_Click(object sender, EventArgs e)
+         {
+             int jobIndex;
+-            if (!PrepareLengthParameterOperation("定位边缘对测试", out jobIndex, true, true)) return;
+-            // 测试必须先应用界面上刚调整的极性/阈值；仅写内存，保存仍由“设置参数”执行。
+-            calipFindLineParam parameters = new calipFindLineParam();
+-            if (!UpdateCLPParamFromUI(ref parameters) ||
+-                !vpWin.SetCLPParam(parameters, jobIndex, 1, cmbCLPEdgeLeft.SelectedIndex == 0)) return;
+-            bVPPParamChanged = true;
+-            LogCurrentLengthMeasurement(jobIndex, "定位边缘对测试");
++            if (!PrepareLengthParameterOperation("定位边缘测试", out jobIndex, acquireImage: true)) return;
++            int edge = cmbCLPEdgeLeft.SelectedIndex + 1;
++            string detail, error;
++            bool valid = vpWin.TryTestCurrentLengthEdge(jobIndex, edge, out detail, out error);
++            OperLog record = new OperLog();
++            record.strOperEvent = "定位边缘测试";
++            record.iEventStatus = valid ? 0 : -1;
++            record.strFailReason = $"{(jobIndex == 0 ? "A面" : "B面")} jobIndex={jobIndex} 边缘{edge} " + (valid ? detail : error);
++            AddLog(record);
+         }
+          
+         /// <summary>

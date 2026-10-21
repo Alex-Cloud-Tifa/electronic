@@ -1,0 +1,70 @@
+﻿{
+    "Assemblies":  [
+                       {
+                           "File":  "CommonCls.dll",
+                           "Name":  "CommonCls",
+                           "Version":  "1.0.0.0",
+                           "References":  [
+
+                                          ]
+                       },
+                       {
+                           "File":  "xbVP_Control.dll",
+                           "Name":  "xbVP_Control",
+                           "Version":  "1.0.9790.23730",
+                           "References":  [
+                                              {
+                                                  "Name":  "CommonCls",
+                                                  "Version":  "1.0.0.0"
+                                              }
+                                          ]
+                       },
+                       {
+                           "File":  "PipeChanel.dll",
+                           "Name":  "PipeChanel",
+                           "Version":  "1.0.0.0",
+                           "References":  [
+
+                                          ]
+                       },
+                       {
+                           "File":  "电极帽缺陷检测.exe",
+                           "Name":  "电极帽缺陷检测",
+                           "Version":  "1.0.0.0",
+                           "References":  [
+                                              {
+                                                  "Name":  "CommonCls",
+                                                  "Version":  "1.0.0.0"
+                                              },
+                                              {
+                                                  "Name":  "xbVP_Control",
+                                                  "Version":  "1.0.9790.23730"
+                                              },
+                                              {
+                                                  "Name":  "PipeChanel",
+                                                  "Version":  "1.0.0.0"
+                                              }
+                                          ]
+                       }
+                   ],
+    "Dependencies":  [
+                         {
+                             "File":  "System.Memory.dll",
+                             "Version":  "4.0.1.2"
+                         },
+                         {
+                             "File":  "System.Runtime.CompilerServices.Unsafe.dll",
+                             "Version":  "6.0.0.0"
+                         },
+                         {
+                             "File":  "System.Numerics.Vectors.dll",
+                             "Version":  "4.1.4.0"
+                         },
+                         {
+                             "File":  "System.Buffers.dll",
+                             "Version":  "4.0.3.0"
+                         }
+                     ],
+    "LogFixInOriginalExecutable":  true,
+    "ProjectReferencesMatch":  true
+}

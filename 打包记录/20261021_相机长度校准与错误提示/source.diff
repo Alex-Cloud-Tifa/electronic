@@ -1,0 +1,307 @@
+--- before/VisionApplication/FrmMainUI.cs
++++ VisionApplication/FrmMainUI.cs
+@@ -490,13 +490,16 @@
+         // 事件处理方法（直接打日志）
+         private void OnVisionErrorFromVP(int jobIndex, string errorMessage)
+         {
+-            // AddLog 内部已处理跨线程 Invoke，可直接调用
+-            operLog.iEventStatus = -1;
+-            operLog.strOperEvent = jobIndex >= 0 && jobIndex < maxJobNum
++            // 回调可能来自两工位线程；本条记录不经过共享operLog，避免相互覆盖。
++            OperLog record = new OperLog();
++            record.iEventStatus = -1;
++            record.strOperEvent = jobIndex >= 0 && jobIndex < maxJobNum
+                 ? $"视觉工位{jobIndex + 1}异常"
+                 : "视觉操作异常";
+-            operLog.strFailReason = errorMessage;
+-            AddLog();
++            record.strFailReason = errorMessage;
++            string summary = errorMessage != null && errorMessage.StartsWith($"jobIndex={jobIndex} 本轮长度测量失败:")
++                ? vpWin.GetLengthFailureSummary(jobIndex) : null;
++            AddLog(record, summary);
+         }
+ 
+         private void OnPreviewStatusFromVP(int jobIndex, int cameraIndex, int status, string message)
+@@ -3075,6 +3078,11 @@
+         {
+             OperLog record = operLog;
+             operLog.strFailReason = null; // Do not carry the previous operation's detail into the next record.
++            AddLog(record);
++        }
++
++        private void AddLog(OperLog record, string uiDetail = null)
++        {
+             record.dtOperTime = DateTime.Now;
+             record.strUserName = Volatile.Read(ref logUserName);
+             RuntimeLog.Operation(record);
+@@ -3087,6 +3095,8 @@
+                     if (_recentErrorLogs.Count > 20) _recentErrorLogs.RemoveAt(0);
+                 }
+             }
++            // 文件和错误历史保留完整堆栈，界面只使用本条记录的简短说明。
++            if (uiDetail != null) record.strFailReason = uiDetail;
+             // Bounded UI queue; neither disk latency nor a busy UI can hold the producer.
+             if (Interlocked.Increment(ref pendingUiLogCount) > 128)
+             {
+--- before/VisionApplication/FrmMainUIExtention.cs
++++ VisionApplication/FrmMainUIExtention.cs
+@@ -1701,7 +1701,7 @@
+             }
+         }
+ 
+-        private bool PrepareLengthParameterOperation(string operation, out int jobIndex, bool saving = false)
++        private bool PrepareLengthParameterOperation(string operation, out int jobIndex, bool saving = false, bool acquireImage = false)
+         {
+             jobIndex = -1;
+             if (!TryGetSelectedPMAJob(operation, out jobIndex)) return false;
+@@ -1716,8 +1716,6 @@
+             if (IsLivePreviewRunning())
+             {
+                 if (!StopLivePreviewForTrigger(operation)) return false;
+-                // 预览显示不写入检测缓冲；退出预览后取得一张属于本工位的新原图。
+-                if (cup.p_VPPRTP.bAcqFromCam && !vpWin.PreViewOneImage(jobIndex)) return false;
+             }
+             if (bFindEdgeEdit || !vpWin.bMainTaskFinished || vpWin._bContRun)
+             {
+@@ -1727,6 +1725,8 @@
+                 AddLog();
+                 return false;
+             }
++            // 相机校准必须取当前工位的新原图，不能沿用切换来源前留在缓冲中的回放图。
++            if (acquireImage && cup.p_VPPRTP.bAcqFromCam && !vpWin.PreViewOneImage(jobIndex)) return false;
+             cup.p_VPPRTP.iXBType = 1;
+             return true;
+         }
+@@ -1736,12 +1736,13 @@
+             VisionControl.VisionControl.LengthMeasurementResult measurement;
+             string error;
+             bool valid = vpWin.TryMeasureCurrentLength(jobIndex, out measurement, out error);
+-            if (valid) vpWin.ShowCurrentLengthMeasurement(jobIndex, measurement);
+-            operLog.strOperEvent = operation;
+-            operLog.iEventStatus = valid ? (measurement.IsOk ? 2 : -2) : -1;
+-            operLog.strFailReason = $"{(jobIndex == 0 ? "A面" : "B面")} jobIndex={jobIndex} " +
+-                (valid ? measurement.ToString() : error);
+-            AddLog();
++            vpWin.ShowCurrentLengthMeasurement(jobIndex, measurement);
++            OperLog record = new OperLog();
++            record.strOperEvent = operation;
++            record.iEventStatus = valid ? (measurement.IsOk ? 2 : -2) : -1;
++            record.strFailReason = $"{(jobIndex == 0 ? "A面" : "B面")} jobIndex={jobIndex} " +
++                (valid ? measurement.ToString() : error) + "；" + vpWin.GetLengthCalibrationDetails(jobIndex);
++            AddLog(record, valid ? null : vpWin.GetLengthFailureSummary(jobIndex));
+         }
+ 
+         private void btGetCalipFLParam_Click(object sender, EventArgs e)
+@@ -1749,7 +1750,7 @@
+             try
+             {
+                 int jobIndex;
+-                if (!PrepareLengthParameterOperation("获取边缘对参数与长度", out jobIndex)) return;
++                if (!PrepareLengthParameterOperation("获取边缘对参数与长度", out jobIndex, acquireImage: true)) return;
+                 calipFindLineParam parameters = new calipFindLineParam();
+                 if (!vpWin.GetCLPParam(ref parameters, jobIndex, 1, cmbCLPEdgeLeft.SelectedIndex == 0) ||
+                     !UpdateUIFromCLPParam(parameters)) return;
+@@ -1798,7 +1799,7 @@
+         private void btLocateEdge1_Click(object sender, EventArgs e)
+         {
+             int jobIndex;
+-            if (!PrepareLengthParameterOperation("设置定位搜索区域", out jobIndex, true)) return;
++            if (!PrepareLengthParameterOperation("设置定位搜索区域", out jobIndex, true, true)) return;
+             int edge = cmbCLPEdgeLeft.SelectedIndex + 1;
+             if (edge < 1 || edge > 2)
+             {
+@@ -1815,7 +1816,12 @@
+         private void btLocateEdge2_Click(object sender, EventArgs e)
+         {
+             int jobIndex;
+-            if (!PrepareLengthParameterOperation("定位边缘对测试", out jobIndex)) return;
++            if (!PrepareLengthParameterOperation("定位边缘对测试", out jobIndex, true, true)) return;
++            // 测试必须先应用界面上刚调整的极性/阈值；仅写内存，保存仍由“设置参数”执行。
++            calipFindLineParam parameters = new calipFindLineParam();
++            if (!UpdateCLPParamFromUI(ref parameters) ||
++                !vpWin.SetCLPParam(parameters, jobIndex, 1, cmbCLPEdgeLeft.SelectedIndex == 0)) return;
++            bVPPParamChanged = true;
+             LogCurrentLengthMeasurement(jobIndex, "定位边缘对测试");
+         }
+          
+--- before/VisionControl/VisionControl.cs
++++ VisionControl/VisionControl.cs
+@@ -713,6 +713,7 @@
+                 vppJobStopped[jobIndex] = false;
+                 vppJobCompletionPending[jobIndex] = true;
+                 vppJobResultValid[jobIndex] = false;
++                lengthFailureReasons[jobIndex] = null;
+                 pmaRes[jobIndex].bOk = false;
+                 pmaRes[jobIndex].dPMAScore = 0;
+                 bRunOneTimeFinished[jobIndex] = 0;
+@@ -1251,6 +1252,47 @@
+         }
+ 
+         private readonly LengthMeasurementResult[] lengthMeasurements = new LengthMeasurementResult[maxJobNum];
++        private readonly string[] lengthFailureReasons = new string[maxJobNum];
++        private readonly bool[] lengthCalibrationInputReady = new bool[maxJobNum];
++
++        private void SetLengthFailure(int jobIndex, Exception error)
++        {
++            if (jobIndex < 0 || jobIndex >= maxJobNum) return;
++            string reason = error.GetBaseException().Message;
++            if (string.IsNullOrWhiteSpace(reason)) reason = "本轮未取得有效长度";
++            int lineEnd = reason.IndexOfAny(new[] { '\r', '\n' });
++            if (lineEnd >= 0) reason = reason.Substring(0, lineEnd);
++            lengthFailureReasons[jobIndex] = reason.Length > 100 ? reason.Substring(0, 100) + "…" : reason;
++        }
++
++        public string GetLengthFailureSummary(int jobIndex)
++        {
++            if (jobIndex < 0 || jobIndex >= maxJobNum) return "测量失败：无效工位";
++            return $"{(jobIndex == 0 ? "A面" : "B面")}测量失败：{lengthFailureReasons[jobIndex] ?? "本轮未取得有效长度"}";
++        }
++
++        public string GetLengthCalibrationDetails(int jobIndex)
++        {
++            if (mJM == null || jobIndex < 0 || jobIndex >= mJM.JobCount) return "当前工位测量工程未就绪";
++            var group = mJM.Job(jobIndex).VisionTool as CogToolGroup;
++            var pmaTool = group?.Tools["CogPMAlignTool1"] as CogPMAlignTool;
++            string detail = $"PMA结果数={pmaTool?.Results?.Count ?? 0}";
++            if (pmaTool?.Results != null && pmaTool.Results.Count > 0)
++            {
++                var pose = pmaTool.Results[0].GetPose();
++                detail += $"，位置=({pose.TranslationX:F2},{pose.TranslationY:F2})，角度={pose.Rotation * 180 / Math.PI:F2}°，得分={pmaTool.Results[0].Score:F3}";
++            }
++            if (!lengthCalibrationInputReady[jobIndex]) return detail + "；本轮PMA/Fixture未完成，卡尺未执行";
++            for (int edge = 1; edge <= 2; edge++)
++            {
++                var tool = group?.Tools["CogCaliperTool" + edge] as CogCaliperTool;
++                if (tool == null) continue;
++                detail += $"；边缘{edge}结果数={tool.Results?.Count ?? 0}，极性={tool.RunParams.Edge0Polarity}，区域中心=({tool.Region.CenterX:F2},{tool.Region.CenterY:F2})，区域角度={tool.Region.Rotation * 180 / Math.PI:F2}°";
++                if (tool.Results != null && tool.Results.Count > 0 && tool.Results[0].Edge0 != null)
++                    detail += $"，坐标=({tool.Results[0].Edge0.PositionX:F2},{tool.Results[0].Edge0.PositionY:F2})";
++            }
++            return detail;
++        }
+ 
+         public string GetLengthMeasurementDetails(int jobIndex)
+         {
+@@ -1327,6 +1369,7 @@
+             {
+ 
+                 var measurement = ReadLengthMeasurement(jobIndex);
++                lengthFailureReasons[jobIndex] = null;
+                 lengthMeasurements[jobIndex] = measurement;
+                 pmaRes[jobIndex].bOk = measurement.IsOk;
+                 pmaRes[jobIndex].dPMAScore = measurement.Length;
+@@ -1336,6 +1379,7 @@
+             }
+             catch (Exception ex)
+             {
++                SetLengthFailure(jobIndex, ex);
+                 vppJobResultValid[jobIndex] = false;
+                 lengthMeasurements[jobIndex] = null;
+                 pmaRes[jobIndex].bOk = false;
+--- before/VisionControl/VisionControlExtention.cs
++++ VisionControl/VisionControlExtention.cs
+@@ -1826,6 +1826,7 @@
+ 
+         private CogToolGroup RefreshCurrentLengthInput(int jobIndex)
+         {
++            if (jobIndex >= 0 && jobIndex < maxJobNum) lengthCalibrationInputReady[jobIndex] = false;
+             CogToolGroup group;
+             string error;
+             if (!TryGetJobToolGroup(jobIndex, "更新长度测量图像", out group, out error))
+@@ -1842,6 +1843,7 @@
+                 if (tool is CogPMAlignTool pmaTool && (pmaTool.Results == null || pmaTool.Results.Count == 0))
+                     throw new InvalidOperationException("PMA未找到定位模板，请检查图像方向、模板和搜索区域");
+             }
++            lengthCalibrationInputReady[jobIndex] = true;
+             return group;
+         }
+ 
+@@ -1857,9 +1859,15 @@
+                 var group = RefreshCurrentLengthInput(jobIndex);
+                 group.Run();
+                 measurement = ReadLengthMeasurement(jobIndex);
++                lengthFailureReasons[jobIndex] = null;
+                 return true;
+             }
+-            catch (Exception ex) { error = $"jobIndex={jobIndex} 当前图像测量失败：{ex}"; return false; }
++            catch (Exception ex)
++            {
++                SetLengthFailure(jobIndex, ex);
++                error = $"jobIndex={jobIndex} 当前图像测量失败：{ex}";
++                return false;
++            }
+             finally { if (reserved) EndLengthParameterOperation(); }
+         }
+ 
+@@ -1867,18 +1875,59 @@
+         {
+             var display = jobIndex == 0 ? (iModelRole == 10 ? cogRDMain.Display : cogRDMainUser) : cogRDSub1;
+             var group = (CogToolGroup)mJM.Job(jobIndex).VisionTool;
+-            display.Image = ((CogFixtureTool)group.Tools["CogFixtureTool1"]).OutputImage;
++            if (lengthCalibrationInputReady[jobIndex])
++                display.Image = ((CogFixtureTool)group.Tools["CogFixtureTool1"]).OutputImage;
+             display.StaticGraphics.Clear();
+             display.InteractiveGraphics.Clear();
++            if (lengthCalibrationInputReady[jobIndex])
++            {
++                for (int edge = 1; edge <= 2; edge++)
++                {
++                    var tool = (CogCaliperTool)group.Tools["CogCaliperTool" + edge];
++                    var region = (CogRectangleAffine)tool.Region.CopyBase(CogCopyShapeConstants.All);
++                    region.Color = tool.Results != null && tool.Results.Count > 0 ? CogColorConstants.Green : CogColorConstants.Red;
++                    display.StaticGraphics.Add(region, "LengthRegions");
++                    var name = new CogGraphicLabel();
++                    name.SelectedSpaceName = region.SelectedSpaceName;
++                    name.SetXYText(region.CenterX, region.CenterY - region.SideYLength / 2 - 30,
++                        $"边缘{edge} {tool.RunParams.Edge0Polarity}");
++                    name.Color = region.Color;
++                    display.StaticGraphics.Add(name, "LengthRegions");
++                }
++                var pmaTool = (CogPMAlignTool)group.Tools["CogPMAlignTool1"];
++                var pose = pmaTool.Results[0].GetPose();
++                var origin = new CogPointMarker();
++                origin.SelectedSpaceName = "@";
++                origin.SetCenterRotationSize(pose.TranslationX, pose.TranslationY, pose.Rotation, 30);
++                origin.Color = CogColorConstants.Green;
++                display.StaticGraphics.Add(origin, "LengthPMA");
++                var pmaLabel = new CogGraphicLabel();
++                pmaLabel.SelectedSpaceName = "@";
++                pmaLabel.SetXYText(pose.TranslationX + 30, pose.TranslationY - 30,
++                    $"PMA {pmaTool.Results[0].Score:F3} / {pose.Rotation * 180 / Math.PI:F1}°");
++                pmaLabel.Color = CogColorConstants.Green;
++                display.StaticGraphics.Add(pmaLabel, "LengthPMA");
++            }
++            var status = new CogGraphicLabel();
++            status.SelectedSpaceName = "@";
++            status.SetXYText(20, 50, measurement == null ? GetLengthFailureSummary(jobIndex) : measurement.ToString());
++            status.Color = measurement != null && measurement.IsOk ? CogColorConstants.Green : CogColorConstants.Red;
++            status.Font = new Font("Microsoft YaHei", 18);
++            display.StaticGraphics.Add(status, "LengthResult");
++            if (!lengthCalibrationInputReady[jobIndex]) { display.Fit(true); return; }
+             for (int edge = 0; edge < 2; edge++)
+             {
+-                double x = edge == 0 ? measurement.Edge1X : measurement.Edge2X;
+-                double y = edge == 0 ? measurement.Edge1Y : measurement.Edge2Y;
++                var tool = (CogCaliperTool)group.Tools["CogCaliperTool" + (edge + 1)];
++                if (tool.Results == null || tool.Results.Count == 0 || tool.Results[0].Edge0 == null) continue;
++                double x = tool.Results[0].Edge0.PositionX;
++                double y = tool.Results[0].Edge0.PositionY;
+                 var line = new CogLineSegment();
++                line.SelectedSpaceName = tool.Region.SelectedSpaceName;
+                 line.SetStartEnd(x, y - 80, x, y + 80);
+                 line.Color = CogColorConstants.Green;
+                 display.StaticGraphics.Add(line, "LengthEdges");
+                 var label = new CogGraphicLabel();
++                label.SelectedSpaceName = line.SelectedSpaceName;
+                 label.SetXYText(x, y - 110, $"边缘{edge + 1}");
+                 label.Color = CogColorConstants.Green;
+                 display.StaticGraphics.Add(label, "LengthEdges");
+@@ -4674,7 +4723,7 @@
+             bool valid = IsVppJobResultValid(jobIndex);
+             label.SetXYText(300, 190, valid
+                 ? $"{(pmaRes[jobIndex].bOk ? "OK" : "NG")} 长度={pmaRes[jobIndex].dPMAScore:F2}px"
+-                : "测量失败，请查看状态日志");
++                : GetLengthFailureSummary(jobIndex));
+             label.Color = valid && pmaRes[jobIndex].bOk ? CogColorConstants.Green : CogColorConstants.Red;
+             label.Font = new Font("Microsoft YaHei", 18);
+             display.InteractiveGraphics.Add(label, "LengthResult", false);
