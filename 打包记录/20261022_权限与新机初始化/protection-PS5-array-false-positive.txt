@@ -1,0 +1,1 @@
+This was a script-only false positive caused by Windows PowerShell 5.1 JSON array wrapping. After fixing the script, all 620 protected files and the public bin set passed. See verification.json.

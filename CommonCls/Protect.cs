@@ -41,8 +41,28 @@ namespace CommonCls
 
         public static Protect LoadOrCreate(string path)
         {
+            return LoadOrCreateCore(path, string.Equals(Path.GetFullPath(path),
+                Path.GetFullPath(ApplicationPaths.AuthorizationFile), StringComparison.OrdinalIgnoreCase)
+                ? ApplicationPaths.LegacyAuthorizationFile : null);
+        }
+
+        private static Protect LoadOrCreateCore(string path, string legacyPath)
+        {
             var file = new Protect(path);
             if (File.Exists(path)) return file;
+            if (!string.IsNullOrEmpty(legacyPath))
+            {
+                var legacy = new Protect(legacyPath);
+                if (legacy.IsBoundToThisMachine && (legacy.IsPermanentlyAuthorized ||
+                    (DateTime.Now >= legacy.GetDate(DateType.LastLog) && DateTime.Now <= legacy.GetDate(DateType.DeadLine))))
+                {
+                    // Import only this user's valid machine license. Keep the legacy file intact.
+                    file.mLoadedPasswords = legacy.mLoadedPasswords;
+                    try { file.WritePasswordFile(false); }
+                    catch (IOException) { if (!File.Exists(path)) throw; }
+                    return new Protect(path);
+                }
+            }
             // No machine binding, valid term or preset login passwords are copied from another PC.
             file.SetCID("");
             file.SetDate(DateType.DeadLine, new DateTime(2000, 1, 1));
@@ -52,8 +72,27 @@ namespace CommonCls
             return new Protect(path);
         }
 
-        public bool HasConfiguredPasswords => Enum.GetValues(typeof(AccessLevel)).Cast<AccessLevel>()
+        public bool HasConfiguredPasswords => new[] { AccessLevel.Operator, AccessLevel.Administrator }
             .All(level => !string.IsNullOrWhiteSpace(GetPasswordForAccessLevel(level)));
+        private bool IsBoundToThisMachine => PasswordFileValid && IsValidMachineCode(GetCID()) &&
+            string.Equals(GetCID(), GetMacAddress(), StringComparison.OrdinalIgnoreCase);
+        public bool IsPermanentlyAuthorized => IsBoundToThisMachine && mLoadedPasswords["PermanentAuthorization"] == "1";
+        public bool RememberAdministrator => IsPermanentlyAuthorized && mLoadedPasswords["RememberAdministrator"] == "1";
+
+        public void SetRememberAdministrator(bool remember)
+        {
+            if (!IsPermanentlyAuthorized || !HasConfiguredPasswords)
+                throw new InvalidOperationException("本机授权和首次密码设置尚未完成");
+            string previous = mLoadedPasswords["RememberAdministrator"];
+            mLoadedPasswords["RememberAdministrator"] = remember ? "1" : "0";
+            try { WritePasswordFile(); }
+            catch
+            {
+                if (previous == null) mLoadedPasswords.Remove("RememberAdministrator");
+                else mLoadedPasswords["RememberAdministrator"] = previous;
+                throw;
+            }
+        }
         public string RegistrationError { get; private set; }
         public static bool IsValidMachineCode(string code)
         {
@@ -416,8 +455,11 @@ namespace CommonCls
             foreach (DictionaryEntry entry in mLoadedPasswords) previous.Add((string)entry.Key, (string)entry.Value);
             try
             {
+                bool keepAdministrator = RememberAdministrator;
                 SetCID(machine.ToUpperInvariant());
                 SetDate(DateType.DeadLine, deadline);
+                mLoadedPasswords["PermanentAuthorization"] = "1";
+                mLoadedPasswords["RememberAdministrator"] = keepAdministrator ? "1" : "0";
                 WritePasswordFile();
                 dt = deadline;
                 RegistrationError = "";
@@ -469,11 +511,10 @@ namespace CommonCls
         DateTime dtLast;
         public int DateVerify(int iModelRole)
         {
+            if (IsPermanentlyAuthorized) return 0;
             dtLast = GetDate(DateType.LastLog);
             DateTime dtDeadLine = GetDate(DateType.DeadLine);
             DateTime dtNow = DateTime.Now;
-            SetDate(DateType.LastLog, dtNow);
-            WritePasswordFile();
             if (iModelRole == 9)
                 return 0;
             if (dtNow < dtLast)
@@ -482,7 +523,19 @@ namespace CommonCls
                 return 2;   //权限过期
             else
             {
-                
+                string previous = mLoadedPasswords["PermanentAuthorization"];
+                string previousLog = mLoadedPasswords[DateType.LastLog.ToString()];
+                if (IsBoundToThisMachine) mLoadedPasswords["PermanentAuthorization"] = "1";
+                SetDate(DateType.LastLog, dtNow);
+                try { WritePasswordFile(); }
+                catch
+                {
+                    if (previous == null) mLoadedPasswords.Remove("PermanentAuthorization");
+                    else mLoadedPasswords["PermanentAuthorization"] = previous;
+                    if (previousLog == null) mLoadedPasswords.Remove(DateType.LastLog.ToString());
+                    else mLoadedPasswords[DateType.LastLog.ToString()] = previousLog;
+                    throw;
+                }
                 return 0;
             }
 

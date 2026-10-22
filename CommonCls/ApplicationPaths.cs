@@ -15,7 +15,8 @@ namespace CommonCls
         public static string WorkspaceDirectory => Path.Combine(DataDirectory, "Workspaces", "Default");
         public static string DefaultVppPath => Path.Combine(WorkspaceDirectory, "VPP", "LD.vpp");
         public static string DefaultModelDirectory => Resource("Assets", "Models", "Default", "inference_model");
-        public static string AuthorizationFile => Path.Combine(
+        public static string AuthorizationFile => Data("Authorization", "authentication.txt");
+        public static string LegacyAuthorizationFile => Path.Combine(
             Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "GearDet", "authentication.txt");
 
         public static string Resource(params string[] parts)

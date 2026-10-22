@@ -49,6 +49,7 @@ namespace VisionApplication
         //修改曝光参数
         private void nudExposure_ValueChanged(object sender, EventArgs e)
         {
+            if (!_isUpdatingUI && !EnsureAdministrator("修改相机曝光参数")) return;
             if (_isUpdatingUI) return;  // 如果是程序更新，直接返回
 
             if (icamSelectInd < 0)
@@ -75,6 +76,7 @@ namespace VisionApplication
         //修改曝光参数
         private void tbExposure_ValueChanged(object sender, EventArgs e)
         {
+            if (!_isUpdatingUI && !EnsureAdministrator("修改相机曝光参数")) return;
             if (_isUpdatingUI) return;  // 如果是程序更新，直接返回
             if (icamSelectInd < 0)
                 return;
@@ -99,6 +101,7 @@ namespace VisionApplication
         //修改曝光参数
         private void chkAutoExposure_Click(object sender, EventArgs e)
         {
+            if (!_isUpdatingUI && !EnsureAdministrator("修改自动曝光")) return;
             if (_isUpdatingUI) return;  // 如果是程序更新，直接返回
 
             if (icamSelectInd < 0)
@@ -136,6 +139,7 @@ namespace VisionApplication
         //修改增益参数
         private void tbGain_ValueChanged(object sender, EventArgs e)
         {
+            if (!_isUpdatingUI && !EnsureAdministrator("修改相机增益")) return;
             if (_isUpdatingUI) return;  // 如果是程序更新，直接返回
             if (icamSelectInd < 0)
                 return;
@@ -160,6 +164,7 @@ namespace VisionApplication
         //修改增益参数
         private void nudGain_ValueChanged(object sender, EventArgs e)
         {
+            if (!_isUpdatingUI && !EnsureAdministrator("修改相机增益")) return;
             if (_isUpdatingUI) return;  // 如果是程序更新，直接返回
             if (icamSelectInd < 0)
                 return;
@@ -193,6 +198,7 @@ namespace VisionApplication
         //修改Gamma参数
         private void tbGamma_ValueChanged(object sender, EventArgs e)
         {
+            if (!_isUpdatingUI && !EnsureAdministrator("修改相机Gamma")) return;
             if (_isUpdatingUI) return;  // 如果是程序更新，直接返回
             if (icamSelectInd < 0)
                 return;
@@ -217,6 +223,7 @@ namespace VisionApplication
         //修改Gamma参数
         private void nudGamma_ValueChanged(object sender, EventArgs e)
         {
+            if (!_isUpdatingUI && !EnsureAdministrator("修改相机Gamma")) return;
             if (_isUpdatingUI) return;  // 如果是程序更新，直接返回
             if (icamSelectInd < 0)
                 return;
@@ -658,6 +665,7 @@ namespace VisionApplication
         private void tbContrast_ValueChanged(object sender, EventArgs e)
         {
             if (_isUpdatingUI || _isUpdatingLightUI) return;
+            if (!EnsureAdministrator("修改光源亮度")) return;
             _isUpdatingLightUI = true;
             try
             {
@@ -734,6 +742,7 @@ namespace VisionApplication
         private void nudContrast_ValueChanged(object sender, EventArgs e)
         {
             if (_isUpdatingUI || _isUpdatingLightUI) return;
+            if (!EnsureAdministrator("修改光源亮度")) return;
             _isUpdatingLightUI = true;
             try
             {
@@ -812,6 +821,7 @@ namespace VisionApplication
         /// </summary>
         private void cmbPixelFormat_SelectedIndexChanged(object sender, EventArgs e)
         {
+            if (!_isUpdatingUI && !EnsureAdministrator("修改图像格式")) return;
             if (_isUpdatingUI) return;  // 如果是程序更新，直接返回
             // 1. 参数有效性检查
             if (icamSelectInd < 0)
@@ -906,6 +916,7 @@ namespace VisionApplication
         /// </summary>
         private void cmbResulation_SelectedIndexChanged(object sender, EventArgs e)
         {
+            if (!_isUpdatingUI && !EnsureAdministrator("修改相机分辨率")) return;
             if (_isUpdatingUI) return;  // 如果是程序更新，直接返回
             // 1. 参数有效性检查
             if (icamSelectInd < 0)
@@ -1071,6 +1082,7 @@ namespace VisionApplication
          }*/
         private void btSetROI_Click(object sender, EventArgs e)
         {
+            if (!EnsureAdministrator("设置相机ROI")) return;
             int icamInd = icamSelectInd;
             if (icamInd < 0)
             {
@@ -1168,6 +1180,7 @@ namespace VisionApplication
         //图像旋转
         private void rdRot_Click(object sender, EventArgs e)
         {
+            if (_isUpdatingUI || initializingParameterUi || !EnsureAdministrator("设置图像旋转")) return;
             if (iJobIndex >= 0)
             {
                 if (cup.p_Cam == null || icamSelectInd < 0 || icamSelectInd >= cup.p_Cam.Length)
@@ -1222,6 +1235,7 @@ namespace VisionApplication
         //图像镜像
         private void rdMirror_Click(object sender, EventArgs e)
         {
+            if (_isUpdatingUI || initializingParameterUi || !EnsureAdministrator("设置图像镜像")) return;
             if (cup.p_CD.camInd == null  || iJobIndex >= cup.p_CD.camInd.Length)
                 return;
 
@@ -1516,6 +1530,7 @@ namespace VisionApplication
         //手动设置相机参数，（可去掉）
         private void bnSetParam_Click(object sender, EventArgs e)
         {
+            if (!EnsureAdministrator("设置相机参数")) return;
             // SetParam();
 
             UpdateCamParamFromUI();
@@ -1588,7 +1603,7 @@ namespace VisionApplication
                     AddLog();
                     return;
                 }
-                if (rts.iModelRole < 3)
+                if (rts.iModelRole < 2)
                 {
                     operLog.iEventStatus = -1;
                     operLog.strOperEvent = "精确定位设置";
@@ -1657,7 +1672,8 @@ namespace VisionApplication
                 {
                     operLog.iEventStatus = -1;
                     operLog.strOperEvent = "精确定位设置";
-                    operLog.strFailReason = ex.Message;
+                    operLog.strFailReason = $"jobIndex={jobIndex} {ex}";
+                    AddLog();
                     return;
                 }
 
@@ -1668,14 +1684,7 @@ namespace VisionApplication
         {
             jobIndex = -1;
             if (!TryGetSelectedPMAJob(operation, out jobIndex)) return false;
-            if (saving && rts.iModelRole < 3)
-            {
-                operLog.strOperEvent = operation;
-                operLog.iEventStatus = -1;
-                operLog.strFailReason = $"jobIndex={jobIndex} 用户权限不够";
-                AddLog();
-                return false;
-            }
+            if (saving && !EnsureAdministrator(operation)) return false;
             if ((saving || acquireImage) && IsLivePreviewRunning())
             {
                 if (!StopLivePreviewForTrigger(operation)) return false;
@@ -1783,6 +1792,7 @@ namespace VisionApplication
         /// </summary>
         private void btExtractCaliperBase_Click(object sender, EventArgs e)
         {
+            if (!EnsureAdministrator("提取定位基准")) return;
             try
             {
                 int tuneJobIndex;
@@ -1831,6 +1841,7 @@ namespace VisionApplication
         
         private void rdBT_FindLine_Click(object sender, EventArgs e)
         {
+            if (initializingParameterUi || !EnsureAdministrator("设置边缘对")) return;
             cup.p_VPPRTP.iXBType = 1;
 
             rdBT_Caliper.Checked = true;

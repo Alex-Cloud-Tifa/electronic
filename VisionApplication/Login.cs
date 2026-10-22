@@ -15,10 +15,12 @@ namespace VisionApplication
         public Login()
         {
             InitializeComponent();
+            // Preserve password slots while displaying their actual role names.
+            cmbAccessLevel.Items[1] = "管理员";
+            cmbAccessLevel.Items[2] = "兼容主管";
         }
-        public Login(Protect file)
+        public Login(Protect file) : this()
         {
-            InitializeComponent();
             mPasswordFile = file;
         }
         private void btCancel_Click(object sender, EventArgs e)
@@ -62,7 +64,7 @@ namespace VisionApplication
                         break;
                     case 2:
                         string strPwdSuper = mPasswordFile.GetPasswordForAccessLevel(AccessLevel.Supervisor);
-                        if (strPwd == mPasswordFile.GetPasswordForAccessLevel(AccessLevel.Supervisor))
+                        if (!string.IsNullOrWhiteSpace(strPwdSuper) && strPwd == strPwdSuper)
                         {
                             iModelRole = 3;  //超级主管
                         }

@@ -1,0 +1,17 @@
+lop.JCZServer.resources
+                  DependentUpon=JCZServer.cs
+                  ManifestResourceName=BJJCZ_BaseDevelop.JCZServer
+                  OriginalItemSpec=JCZServer.resx
+                  TargetPath=JCZServer.resx
+                  Type=Resx
+                  WithCulture=false
+          E:\jieyawenjian\VB_Det\�����¼\20261022_Ȩ�����»���ʼ��\Build\Obj\BJJCZ_BaseDevelop.Properties.Resources.resources
+                  Generator=ResXFileCodeGenerator
+                  LastGenOutput=Resources.Designer.cs
+                  ManifestResourceName=BJJCZ_BaseDevelop.Properties.Resources
+                  OriginalItemSpec=Properties\Resources.resx
+                  SubType=Designer
+                  TargetPath=Properties\Resources.resx
+                  Type=Resx
+                  WithCulture=false (���� ID: 417)
+  ������ʱΪ��CLR4����������ϵ�ṹΪ��x86�����ⲿ���������дӳ��򼯡�Microsoft.Build.Tasks.Core, Version=15.1.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a����������GenerateResource���� (���� ID: 417)

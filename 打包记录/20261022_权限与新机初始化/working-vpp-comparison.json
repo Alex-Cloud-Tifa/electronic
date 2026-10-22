@@ -1,0 +1,18 @@
+[
+  {
+    "Path": "E:/jieyawenjian/VB_Det/bin/VPP/LD.vpp",
+    "Hash": "12ADD109D39538F985F08E7F943FFF51A6B0F586BDF5D78B66B4B230ACC26973",
+    "Deserialize": true,
+    "SavedFrameA": "Valid 1112.62px",
+    "SavedFrameB": "Valid 1199.81px",
+    "Evidence": "WorkingVppChecks/vpp-0.txt"
+  },
+  {
+    "Path": "E:/VB_Det_PACK/20261021_LengthMeasure_RC01/05_Workspace/LD.vpp",
+    "Hash": "CBB31E07492D9CD7540984EF9C8A137E02D2A25CAD5D0E786D932C7D4737E334",
+    "Deserialize": true,
+    "SavedFrameA": "Valid 997.70px",
+    "SavedFrameB": "Failed: PMA template not found",
+    "Evidence": "WorkingVppChecks/vpp-1.txt"
+  }
+]

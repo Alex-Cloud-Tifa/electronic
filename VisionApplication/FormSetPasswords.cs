@@ -40,6 +40,10 @@ namespace VisionApplication
       // Required for Windows Form Designer support
       //
       InitializeComponent();
+      Text = "用户密码设置";
+      groupBox_Administrator.Text = "管理员";
+      groupBox_Supervisor.Text = "兼容主管（可留空）";
+      groupBox1.Text = "操作员";
 
       mPasswordFile = file;
     }
@@ -308,8 +312,8 @@ namespace VisionApplication
       if (this.textBox_AdministratorConfirm.Text == this.textBox_AdministratorPassword.Text &&
         this.textBox_SupervisorConfirm.Text == this.textBox_SupervisorPassword.Text &&
         this.textBox_OperaterPasswordConfirm.Text == this.textBox_OperaterPassword.Text &&
-        this.textBox_AdministratorPassword.Text != "" &&
-        this.textBox_SupervisorPassword.Text != "" && this.textBox_OperaterPasswordConfirm.Text!="")
+        !string.IsNullOrWhiteSpace(this.textBox_AdministratorPassword.Text) &&
+        !string.IsNullOrWhiteSpace(this.textBox_OperaterPasswordConfirm.Text))
       {
         // password must have changed
         if (this.textBox_AdministratorPassword.Text != mPasswordFile.GetPasswordForAccessLevel(AccessLevel.Administrator) ||

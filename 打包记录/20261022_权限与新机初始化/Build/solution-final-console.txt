@@ -1,0 +1,14 @@
+适用于 .NET Framework MSBuild 版本 18.6.3+84d3e95b4
+
+  PipeChanel -> E:\jieyawenjian\VB_Det\打包记录\20261022_权限与新机初始化\Build\Output\PipeChanel.dll
+  CommonCls -> E:\jieyawenjian\VB_Det\打包记录\20261022_权限与新机初始化\Build\Output\CommonCls.dll
+  VisionControl -> E:\jieyawenjian\VB_Det\打包记录\20261022_权限与新机初始化\Build\Output\xbVP_Control.dll
+  VisionApplication -> E:\jieyawenjian\VB_Det\打包记录\20261022_权限与新机初始化\Build\Output\电极帽缺陷检测.exe
+  ParamSet -> E:\jieyawenjian\VB_Det\打包记录\20261022_权限与新机初始化\Build\Output\ParamSet.exe
+  LS_UartAssist -> E:\jieyawenjian\VB_Det\打包记录\20261022_权限与新机初始化\Build\Output\LS_UartAssist.exe
+  PerMang -> E:\jieyawenjian\VB_Det\打包记录\20261022_权限与新机初始化\Build\Output\PerMang.exe
+  CamDebug -> E:\jieyawenjian\VB_Det\打包记录\20261022_权限与新机初始化\Build\Output\CamDebug.exe
+E:\VS-IDE\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets(2453,5): warning MSB3270: 所生成项目的处理器架构“x86”与引用“PipeChanel”的处理器架构“AMD64”不匹配。这种不匹配可能会导致运行时失败。请考虑通过配置管理器更改您的项目的目标处理器架构，以使您的项目与引用间的处理器架构保持一致，或者为引用关联一个与您的项目的目标处理器架构相符的处理器架构。 [E:\jieyawenjian\VB_Det\BJJCZ_BaseDevelop\BJJCZ.csproj]
+  BJJCZ -> E:\jieyawenjian\VB_Det\打包记录\20261022_权限与新机初始化\Build\Output\BJJCZ_Server.exe
+  xbDet -> E:\jieyawenjian\VB_Det\打包记录\20261022_权限与新机初始化\Build\Output\xbDet.exe
+  MarkManager -> E:\jieyawenjian\VB_Det\打包记录\20261022_权限与新机初始化\Build\Output\MarkManager.exe

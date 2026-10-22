@@ -59,6 +59,7 @@ namespace VisionControl
         private OptionsFile mCurrentOptionsFile;
         private CogJobManager mJM = null;  //vpp文件实例对象
         private string mVppInterfaceValidationError = "";
+        public string VppLoadError { get; private set; } = "";
 
         private bool mAttached = false;
         private int mSelectedJob = 0;
@@ -318,6 +319,7 @@ namespace VisionControl
         private int PerformRequiredInit()
         {
             mVppInterfaceValidationError = "";
+            VppLoadError = "";
 
             // resolve the quickbuild filename
             string vppFileToLoad = ResolveVppFilename();
@@ -349,6 +351,8 @@ namespace VisionControl
             catch (Exception ex)
             {
                 //**label_controlErrorMessage.Text =  ResourceUtility.GetString("RtErrorLoadingVpp") + ex.Message;
+                VppLoadError = "path=" + vppFileToLoad + Environment.NewLine + ex;
+                RuntimeLog.Model("[VPP] deserialize failed; " + VppLoadError);
                 return 3;
             }
 

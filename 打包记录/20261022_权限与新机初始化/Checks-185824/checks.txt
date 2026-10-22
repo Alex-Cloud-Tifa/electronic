@@ -1,0 +1,45 @@
+PASS authorization uses the machine data directory
+PASS new machine has no license, passwords or remembered administrator
+PASS malformed code never changes authorization
+PASS local NIC supplies a valid machine identifier
+PASS other-machine activation is rejected
+PASS expired activation is rejected
+PASS new machine needs only operator and administrator passwords
+PASS actual registration persists a permanent local activation
+PASS activation survives reload without granting administrator
+PASS permanent local activation ignores term expiry and clock rollback
+PASS administrator cannot be remembered before first password setup
+PASS valid legacy local authorization and passwords migrate
+PASS migration preserves the legacy file byte for byte
+PASS legacy license and historical roles do not imply administrator login
+PASS existing valid machine license becomes permanent only after validation
+PASS remembered administrator survives a new Protect instance
+PASS failed atomic write rolls back both session flag and saved administrator state
+PASS explicit logout clears remembered administrator persistently
+PASS copying activation to a different machine never restores authorization or administrator
+PASS expired historical license is never promoted
+PASS expired legacy source is not imported
+PASS existing damaged shared file never falls back to a different authorization
+PASS ordinary authorized identity can run detection
+PASS ordinary identity cannot edit camera, length or runtime settings
+PASS ordinary identity cannot manage passwords or feedback configuration
+PASS direct setting entry rejects ordinary identity
+PASS login label matches administrator password slot and role 2
+PASS actual administrator password dialog saves remembered role 2
+PASS administrator role 2 opens all parameter and password-management entries
+PASS flow configuration is available to role 2
+PASS login immediately synchronizes visual role and log user
+PASS actual password window accepts an empty optional supervisor slot
+Cognex.VisionPro.Exceptions.CogSecurityViolationException: 安全性冲突 (268435462)。如果软件特定功能的许可证位不存在或找不到，则会触发此错误。以下情况中有时会找不到已启用的位：Cognex 硬件设备驱动程序停止运行，“Cognex 安全性服务”或“Cognex 软件许可服务”未运行，或是已超过基于时间的许可证的到期日期。如需有关排除系统故障的进一步详细信息，请参阅文档或与“技术支持”联系。
+   在 Cognex.VisionPro.PMAlign.CogPMAlignPattern.System::Runtime::Serialization::IDeserializationCallback.OnDeserialization(Object )
+   在 System.Runtime.Serialization.DeserializationEventHandler.Invoke(Object sender)
+   在 System.Runtime.Serialization.ObjectManager.RaiseDeserializationEvent()
+   在 System.Runtime.Serialization.Formatters.Binary.ObjectReader.Deserialize(HeaderHandler handler, __BinaryParser serParser, Boolean fCheck, Boolean isCrossAppDomain, IMethodCallMessage methodCallMessage)
+   在 System.Runtime.Serialization.Formatters.Binary.BinaryFormatter.Deserialize(Stream serializationStream, HeaderHandler handler, Boolean fCheck, Boolean isCrossAppDomain, IMethodCallMessage methodCallMessage)
+   在 System.Runtime.Serialization.Formatters.Binary.BinaryFormatter.Deserialize(Stream serializationStream)
+   在 Cognex.VisionPro.CogSerializer.LoadObjectFromStream(Stream stream, Type formatterType, CogSerializationOptionsConstants optionBits, StreamingContextStates contextStates)
+   在 Cognex.VisionPro.CogSerializer.LoadObjectFromFile(String path, Type formatterType, CogSerializationOptionsConstants optionBits)
+   在 Cognex.VisionPro.CogSerializer.LoadObjectFromFile(String path)
+   在 AuditChecks.Ui()
+   在 AuditChecks.Run()
+   在 AuditChecks.Main(String[] args)

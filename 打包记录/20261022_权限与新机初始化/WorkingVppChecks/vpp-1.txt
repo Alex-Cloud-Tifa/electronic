@@ -1,0 +1,13 @@
+ASSEMBLY 电极帽缺陷检测.exe 1.0.0.0
+ASSEMBLY xbVP_Control.dll 1.0.9791.34133
+ASSEMBLY CommonCls.dll 1.0.0.0
+ASSEMBLY Cognex.VisionPro.Core.dll 59.2.0.0
+ASSEMBLY Cognex.VisionPro.QuickBuild.Core.dll 59.2.0.0
+VPP path=E:\VB_Det_PACK\20261021_LengthMeasure_RC01\05_Workspace\LD.vpp
+VPP deserialized; jobs=2
+Job0 saved-frame measurement=True 边缘1=(-59.94,-14.43)，边缘2=(937.76,23.87)，长度=997.70px，阈值=950.00px，OK
+Job1 saved-frame measurement=False jobIndex=1 当前图像测量失败：System.InvalidOperationException: PMA未找到定位模板，请检查图像方向、模板和搜索区域
+   在 VisionControl.VisionControl.RefreshCurrentLengthInput(Int32 jobIndex, Boolean locate) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 1864
+   在 VisionControl.VisionControl.TryMeasureCurrentLength(Int32 jobIndex, LengthMeasurementResult& measurement, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 1878
+System.Exception: Packaged VPP saved-frame measurement failed
+   在 PackageProbe.Run(String app, String audit, String file)

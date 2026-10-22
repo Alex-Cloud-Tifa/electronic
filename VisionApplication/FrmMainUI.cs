@@ -215,6 +215,7 @@ namespace VisionApplication
 
         private bool parametersLoaded;
         private bool businessInitialized;
+        private bool businessInitializationInProgress;
         private bool initializingParameterUi = true;
         private int selectedSecondEdgePolarity;
         private string businessUnavailableReason = "尚未完成授权和初始化";
@@ -293,6 +294,60 @@ namespace VisionApplication
                 toolStripStatus_Engineer.ForeColor = Color.DarkRed;
             }
             else toolStripStatus_Engineer.ForeColor = SystemColors.ControlText;
+            RefreshUserPermissions();
+        }
+
+        private bool IsAdministrator => rts.initStatus.bModelRoleCert && rts.iModelRole >= 2;
+
+        private bool EnsureAdministrator(string operation, bool requireParameters = true)
+        {
+            if (IsAdministrator && (!requireParameters || parametersLoaded)) return true;
+            operLog.strOperEvent = operation;
+            operLog.iEventStatus = -1;
+            operLog.strFailReason = "仅管理员可修改设置；请先完成本机授权和管理员登录";
+            AddLog();
+            return false;
+        }
+
+        private static void SetMenuAccess(ToolStripItem item, bool enabled)
+        {
+            item.Enabled = enabled;
+            while (enabled && item.Owner is ToolStripDropDown dropDown && dropDown.OwnerItem != null)
+            {
+                item = dropDown.OwnerItem;
+                item.Enabled = true;
+            }
+        }
+
+        private void RefreshUserPermissions()
+        {
+            bool authorized = rts.initStatus.bModelRoleCert && rts.iModelRole >= 0;
+            bool configured = authorized && mPasswordFile != null && mPasswordFile.HasConfiguredPasswords;
+            bool canConfigure = configured && IsAdministrator && parametersLoaded;
+            // A failed model/VPP must not lock out login or the path settings needed to repair it.
+            SetMenuAccess(menuManage_UserLogin, configured);
+            SetMenuAccess(menuManage_UserLogout, configured && rts.iModelRole > 0);
+            SetMenuAccess(menuManage_User, configured && IsAdministrator);
+            SetMenuAccess(toolBt_RuntimeSet, canConfigure);
+            tabControl1.Enabled = canConfigure && businessInitialized;
+            btFunSet.Visible = IsAdministrator && cup.p_VPPRTP.bVisionInfer;
+            btFunSet.Enabled = canConfigure && businessInitialized;
+            foreach (ToolStripItem item in new ToolStripItem[] { menuCam_Set, menuTool_LightDebug,
+                menuLaser_LoadEngine, menuTask_FeedBack, menuTask_OK })
+                item.Enabled = canConfigure && businessInitialized;
+            if (vpWin != null) vpWin.iModelRole = rts.iModelRole;
+        }
+
+        private void RestoreAdministratorLogin()
+        {
+            if (rts.iModelRole < 0 || mPasswordFile == null || !mPasswordFile.HasConfiguredPasswords ||
+                !mPasswordFile.RememberAdministrator) return;
+            rts.iModelRole = Math.Max(2, rts.iModelRole);
+            Volatile.Write(ref logUserName, "管理员");
+            operLog.strOperEvent = "恢复本机管理员登录";
+            operLog.iEventStatus = 0;
+            operLog.strFailReason = "";
+            AddLog();
         }
 
         private bool EnsureBusinessReady(string operation)
@@ -456,6 +511,8 @@ namespace VisionApplication
                         operLog.strOperEvent = "加载视觉算法文件";
                         operLog.iEventStatus = -1;
                         operLog.strFailReason =  VPPinitErr(rts.initStatus.iVPPStatus);
+                        if (!string.IsNullOrEmpty(vpWin.VppLoadError))
+                            operLog.strFailReason += Environment.NewLine + vpWin.VppLoadError;
                         AddLog();
                     }
                     strEngineerName = Path.GetFileName(cup.p_DL.modelPath);
@@ -471,10 +528,10 @@ namespace VisionApplication
                 catch (Exception ex)
                 {
                     rts.initStatus.bVPPInit = false;
-                    WriteStartupLog("[VPP] load failed; exception=" + ex.GetType().FullName + ": " + ex.Message);
+                    WriteStartupLog("[VPP] load failed; path=" + strVPPFile + "; exception=" + ex);
                     operLog.strOperEvent = "加载视觉算法文件";
                     operLog.iEventStatus = -1;
-                    operLog.strFailReason =  VPPinitErr(rts.initStatus.iVPPStatus);
+                    operLog.strFailReason = "加载VPP失败，路径=" + strVPPFile + Environment.NewLine + ex;
                     AddLog();
                 }
 
@@ -3402,7 +3459,7 @@ namespace VisionApplication
         {
             if (rts.iModelRole < 0) return false;
             if (mPasswordFile.HasConfiguredPasswords) return true;
-            MessageBox.Show("首次授权后，请设置操作员、管理员和主管密码。", "首次设置",
+            MessageBox.Show("首次授权后，请设置操作员和管理员密码；兼容主管密码可留空。", "首次设置",
                 MessageBoxButtons.OK, MessageBoxIcon.Information);
             using (var passwords = new FormSetPasswords(mPasswordFile))
                 if (passwords.ShowDialog() == DialogResult.OK && mPasswordFile.HasConfiguredPasswords) return true;
@@ -3413,6 +3470,15 @@ namespace VisionApplication
         bool bLoadLaser = false;
         private void FrmMainUI_Load(object sender, EventArgs e)
         {
+            InitializeBusiness();
+        }
+
+        private void InitializeBusiness()
+        {
+            if (businessInitialized || parametersLoaded || businessInitializationInProgress) return;
+            if (UIStartThread != null && UIStartThread.IsAlive && !UIStartThread.Join(1000)) return;
+            businessInitializationInProgress = true;
+            iProcess = 0;
             // BuildCurrentUI has already completed in the constructor, before any authorization IO.
             UIStartThread = new Thread(StartWelcome);
             UIStartThread.Start();
@@ -3428,9 +3494,10 @@ namespace VisionApplication
                 }
                 if (!EnsureInitialPasswords())
                 {
-                    SetBusinessControlsEnabled(false, "首次密码设置未完成，请完成设置后重启软件。");
+                    SetBusinessControlsEnabled(false, "首次密码设置未完成，请通过授权管理继续设置。");
                     return;
                 }
+                RestoreAdministratorLogin();
 
                 fw.SetProgress(15, "正在加载用户参数");
                 ApplicationPaths.PrepareMachineData();
@@ -3494,6 +3561,7 @@ namespace VisionApplication
                 SetBusinessControlsEnabled(true, "");
                 fw.SetProgress(95, "正在加载界面参数");
                 InitParamUI();
+                RefreshUserPermissions();
                 if (cup.p_RTSP.bAutoConnCam) StartGrab();
                 InitAddLog();
             }
@@ -3513,6 +3581,7 @@ namespace VisionApplication
                 WindowState = FormWindowState.Maximized;
                 bLoadFinish = true;
                 timer1.Enabled = true;
+                businessInitializationInProgress = false;
             }
         }
         // 模拟触发入口已关闭，保留空方法避免后续误接入
@@ -3879,7 +3948,7 @@ namespace VisionApplication
                             return;
                         }
 
-                        if (rts.iModelRole < 8)
+                        if (rts.iModelRole < 2)
                         {
                             operLog.iEventStatus = -1;
                             operLog.strOperEvent = "流程设置";
@@ -3898,7 +3967,7 @@ namespace VisionApplication
                         else
                         {
                             operLog.strOperEvent = "流程设置";
-                            if (rts.iModelRole >=8)
+                            if (rts.iModelRole >= 2)
                             {
                                 int iTmpType = vpWin._iTaskType;
                                 vpWin._iTaskType = 5;
@@ -3949,6 +4018,7 @@ namespace VisionApplication
       
         private void menuCam_Set_Click(object sender, EventArgs e)
         {
+            if (!EnsureAdministrator("相机参数设置")) return;
             if (!vpWin.bMainTaskFinished)
             {
                 operLog.iEventStatus = -1;
@@ -4424,6 +4494,7 @@ namespace VisionApplication
 
         private void toolBt_RuntimeSet_Click(object sender, EventArgs e)
         {
+            if (!EnsureAdministrator("用户参数设置")) return;
             if (rts.onLS.bTrigg)
             {
                 operLog.iEventStatus = -1;
@@ -4497,6 +4568,9 @@ namespace VisionApplication
                 }
                 InitLocalFile();
                 InitRecord();
+                if (!businessInitialized)
+                    MessageBox.Show("参数已保存。请在修正VPP或运行环境后重启软件完成初始化。", "参数设置");
+                RefreshUserPermissions();
                 if (!bSucc)
                 {
                     operLog.iEventStatus = -1;
@@ -4638,7 +4712,7 @@ namespace VisionApplication
 
         private void menuManage_User_Click(object sender, EventArgs e)
         {
-            if (rts.iModelRole > 2)
+            if (EnsureAdministrator("用户管理", false))
             {
                 FormSetPasswords fsp = new FormSetPasswords(mPasswordFile);
                 fsp.ShowDialog();
@@ -4669,7 +4743,19 @@ namespace VisionApplication
             Login login = new Login(mPasswordFile);
             if (login.ShowDialog() == DialogResult.OK)
             {
-                rts.iModelRole = Math.Max(login.iModelRole, rts.iModelRole);
+                rts.iModelRole = login.iModelRole;
+                if (login.iModelRole == 2 || mPasswordFile.RememberAdministrator)
+                {
+                    try { mPasswordFile.SetRememberAdministrator(login.iModelRole == 2); }
+                    catch (Exception ex)
+                    {
+                        operLog.strOperEvent = "保存管理员登录状态";
+                        operLog.iEventStatus = -1;
+                        operLog.strFailReason = ex.ToString();
+                        AddLog();
+                        MessageBox.Show("本次登录成功，但状态保存失败，重启后可能恢复原有身份：" + ex.Message, "用户登录");
+                    }
+                }
                 //   rts.iModelRole = iModelRole;
                 Volatile.Write(ref logUserName, login.strID);
                 operLog.strOperEvent = "用户登录";
@@ -4681,7 +4767,7 @@ namespace VisionApplication
                 {
                     operLog.iEventStatus = -1;
                 }
-                if(rts.iModelRole>3)
+                if(rts.iModelRole >= 2)
                 {
                     btFunSet.Visible = true;
                 }
@@ -4690,6 +4776,7 @@ namespace VisionApplication
                     btFunSet.Visible = false;
                 }
                 AddLog();
+                RefreshUserPermissions();
             }
         }
 
@@ -5013,6 +5100,19 @@ namespace VisionApplication
         {
             if (rts.iModelRole < 0)
                 return;
+            if (mPasswordFile != null && mPasswordFile.RememberAdministrator)
+            {
+                try { mPasswordFile.SetRememberAdministrator(false); }
+                catch (Exception ex)
+                {
+                    operLog.strOperEvent = "用户注销";
+                    operLog.iEventStatus = -1;
+                    operLog.strFailReason = ex.ToString();
+                    AddLog();
+                    MessageBox.Show("清除登录状态失败，尚未注销：" + ex.Message, "用户注销");
+                    return;
+                }
+            }
           //  if (rts.iModelRole < 4)
             {
                 rts.iModelRole = 0;
@@ -5023,6 +5123,7 @@ namespace VisionApplication
             operLog.iEventStatus = 0;
 
             AddLog();
+            RefreshUserPermissions();
         }
 
         private void txt_NextImageIndex_KeyPress(object sender, KeyPressEventArgs e)
@@ -5152,6 +5253,7 @@ namespace VisionApplication
          
         private async void menuTask_OK_Click(object sender, EventArgs e)
         {
+            if (!EnsureAdministrator("IO组合输出测试")) return;
             bool[] testResults;
             DialogResult dialogResult = ShowIOCombinationTestDialog(out testResults);
             if (dialogResult == DialogResult.Abort)
@@ -5447,6 +5549,7 @@ namespace VisionApplication
 
         private void menuTask_FeedBack_Det_Click(object sender, EventArgs e)
         {
+            if (!EnsureAdministrator("设置IO反馈模式")) return;
             rts.onLS.iFeedbackType = 1;
             menuTask_FeedBack_Det.Checked = true;
             menuTask_FeedBack_OK.Checked = false;
@@ -5459,6 +5562,7 @@ namespace VisionApplication
 
         private void menuTask_FeedBack_OK_Click(object sender, EventArgs e)
         {
+            if (!EnsureAdministrator("设置IO反馈模式")) return;
             rts.onLS.iFeedbackType = 2;
             menuTask_FeedBack_Det.Checked = false;
             menuTask_FeedBack_OK.Checked = true;
@@ -5471,6 +5575,7 @@ namespace VisionApplication
 
         private void menuTask_FeedBack_NG_Click(object sender, EventArgs e)
         {
+            if (!EnsureAdministrator("设置IO反馈模式")) return;
             rts.onLS.iFeedbackType = 3;
             menuTask_FeedBack_Det.Checked = false;
             menuTask_FeedBack_OK.Checked = false;
@@ -5483,6 +5588,7 @@ namespace VisionApplication
 
         private void menuTask_FeedBack_NO_Click(object sender, EventArgs e)
         {
+            if (!EnsureAdministrator("设置IO反馈模式")) return;
             rts.onLS.iFeedbackType = 0;
             menuTask_FeedBack_Det.Checked = false;
             menuTask_FeedBack_OK.Checked = false;
@@ -5495,6 +5601,7 @@ namespace VisionApplication
 
         private void menuTask_FeedBack__Direct_Click(object sender, EventArgs e)
         {
+            if (!EnsureAdministrator("设置IO反馈模式")) return;
             rts.onLS.iFeedbackType = 5;
             menuTask_FeedBack_NG2.Checked = false;
             menuTask_FeedBack_Det.Checked = false;
@@ -5506,6 +5613,7 @@ namespace VisionApplication
         }
         private void menuTask_FeedBack_NG2_Click(object sender, EventArgs e)
         {
+            if (!EnsureAdministrator("设置IO反馈模式")) return;
             rts.onLS.iFeedbackType = 6;
             menuTask_FeedBack_Det.Checked = false;
             menuTask_FeedBack_OK.Checked = false;
@@ -6413,6 +6521,13 @@ namespace VisionApplication
 
         private void menuManage_authorize_Click(object sender, EventArgs e)
         {
+            if (mPasswordFile != null && mPasswordFile.IsPermanentlyAuthorized && !mPasswordFile.HasConfiguredPasswords)
+            {
+                RoleCheck();
+                if (EnsureInitialPasswords()) InitializeBusiness();
+                RefreshUserPermissions();
+                return;
+            }
             if (mPasswordFile == null)
             {
                 RoleCheck();
@@ -6423,7 +6538,10 @@ namespace VisionApplication
             {
                 RoleCheck();
                 if (rts.initStatus.bModelRoleCert && EnsureInitialPasswords())
-                    MessageBox.Show("授权已保存，请重新启动软件完成初始化。", "软件授权");
+                {
+                    if (!parametersLoaded) InitializeBusiness();
+                    else RestoreAdministratorLogin();
+                }
             }
             operLog.iEventStatus = rts.iModelRole;
             operLog.strOperEvent = "身份验证";
@@ -6431,7 +6549,7 @@ namespace VisionApplication
             AddLog();
         
             SetBusinessControlsEnabled(businessInitialized && rts.initStatus.bModelRoleCert && rts.iModelRole >= 0,
-                "授权状态已变更，请完成首次密码设置并重启软件。");
+                "请完成首次密码设置；初始化失败时可登录管理员修正参数后重启。");
             if (parametersLoaded) TipInfo();
         }
 
@@ -6453,6 +6571,7 @@ namespace VisionApplication
 
         private void menuParam_SerialDebug_Click(object sender, EventArgs e)
         {
+            if (!EnsureAdministrator("串口调试")) return;
             if (rts.iModelRole < 0)
             {
                 operLog.iEventStatus = -1;
@@ -6537,6 +6656,7 @@ namespace VisionApplication
 
         private void menuTool_LightDebug_Click(object sender, EventArgs e)
         {
+            if (!EnsureAdministrator("打光流程设置")) return;
             if (rts.iModelRole < 0)
             {
                 operLog.iEventStatus = -1;
@@ -6592,6 +6712,7 @@ namespace VisionApplication
                 menuManage_SuperOrNormal.Text = "切换至普通用户";
             }
             vpWin.SiftRDMain();
+            RefreshUserPermissions();
             if (rts.iModelRole >=4)
             {
                 /* txt_NextImageIndex.Visible = true;
@@ -8133,6 +8254,7 @@ namespace VisionApplication
         }*/
         private void btSetROIFull_Click(object sender, EventArgs e)
         {
+            if (!EnsureAdministrator("设置相机全尺寸ROI")) return;
             int icamInd = icamSelectInd;
             if (icamInd < 0) return;
             if (camera2 == null || camera2[icamInd] == null) return;
@@ -8284,7 +8406,7 @@ namespace VisionApplication
                 ShowCurrentTaskNotFinishedWarning();
                 return;
             }
-            if (rts.iModelRole < 3)
+            if (rts.iModelRole < 2)
             {
                 operLog.iEventStatus = -1;
                 operLog.strOperEvent = "加载工程";
@@ -8699,6 +8821,7 @@ namespace VisionApplication
 
         private void chkLS_Sync_Click(object sender, EventArgs e)
         {
+            if (!EnsureAdministrator("设置光源同步")) return;
             if (chkLS_Sync.Checked)
             {
                 ApplySelectedCameraLightBrightness(null, tbBirghtness.Value);
@@ -8949,6 +9072,7 @@ namespace VisionApplication
             menuTask_VisionInfer.Checked = cup.p_VPPRTP.bVisionInfer;
             menuTask_DeepInfer.Checked = cup.p_VPPRTP.bDeepInfer;
             ViewLayout();
+            RefreshUserPermissions();
         }
 
       
