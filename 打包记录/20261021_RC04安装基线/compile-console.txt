@@ -1,0 +1,174 @@
+PASS: 82 RC04 release files match SHA256.
+Inno Setup 7 Command-Line Compiler
+Copyright (C) 1997-2026 Jordan Russell. All rights reserved.
+Portions Copyright (C) 2000-2026 Martijn Laan. All rights reserved.
+Portions Copyright (C) 2001-2004 Alex Yackimoff. All rights reserved.
+https://www.innosetup.com
+
+Compiler engine version: Inno Setup 7.1.0
+Non-commercial use only
+
+Preprocessing
+   Reading file: E:\jieyawenjian\Inno-Setup\Inno Setup 7\ISPPBuiltins.iss
+Parsing [Setup] section, line 4
+Parsing [Setup] section, line 5
+Parsing [Setup] section, line 6
+Parsing [Setup] section, line 7
+Parsing [Setup] section, line 8
+Parsing [Setup] section, line 9
+Parsing [Setup] section, line 10
+Parsing [Setup] section, line 11
+Parsing [Setup] section, line 12
+Parsing [Setup] section, line 13
+Parsing [Setup] section, line 14
+Parsing [Setup] section, line 15
+Parsing [Setup] section, line 16
+Parsing [Setup] section, line 17
+Parsing [Setup] section, line 18
+Parsing [Setup] section, line 19
+Parsing [Setup] section, line 20
+Parsing [Setup] section, line 21
+Parsing [Setup] section, line 22
+Parsing [Setup] section, line 23
+Parsing [Setup] section, line 24
+Parsing [Setup] section, line 25
+Parsing [Setup] section, line 26
+Parsing [Setup] section, line 27
+Parsing [Setup] section, line 28
+Parsing [Setup] section, line 29
+Reading file (WizardImageFile)
+Reading file (WizardSmallImageFile)
+Preparing Setup program executable
+   Verification successful
+   Updating icons (Setup.e64)
+   Updating version info (Setup.e64)
+Determining language code pages
+Parsing [Languages] section, line 32
+   Reading file: E:\jieyawenjian\Inno-Setup\Inno Setup 7\Languages\ChineseSimplified.isl
+   Messages in script file
+Reading default messages from Default.isl
+Parsing [Languages] section, line 32
+   Reading file: E:\jieyawenjian\Inno-Setup\Inno Setup 7\Languages\ChineseSimplified.isl
+Parsing [LangOptions], [Messages], and [CustomMessages] sections
+   Messages in script file
+Reading [Code] section
+Parsing [Tasks] section, line 35
+Parsing [Dirs] section, line 38
+Parsing [Dirs] section, line 39
+Parsing [Dirs] section, line 40
+Parsing [Icons] section, line 52
+Parsing [Icons] section, line 53
+Parsing [UninstallDelete] section, line 56
+Parsing [UninstallDelete] section, line 57
+Parsing [UninstallDelete] section, line 58
+Parsing [UninstallDelete] section, line 59
+Parsing [UninstallDelete] section, line 60
+Parsing [Files] section, line 43
+   Reading version info: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\Prerequisites\Configure-Runtime.ps1
+Parsing [Files] section, line 44
+   Reading version info: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\Prerequisites\RuntimeSupport.ps1
+Parsing [Files] section, line 45
+   Reading version info: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\Prerequisites\RuntimeDetection.ps1
+Parsing [Files] section, line 46
+   Reading version info: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\Prerequisites\GPU50-runtime-lock.json
+Parsing [Files] section, line 47
+   Reading version info: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\Prerequisites\SdkProbe.exe
+Parsing [Files] section, line 48
+   Reading version info: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\Prerequisites\Mvs-required-exports.txt
+Parsing [Files] section, line 49
+Compiling [Code] section
+Deleting 电极帽缺陷检测_Setup.exe from output directory
+Creating setup files
+   Verification successful
+   Updating icons (Setup.exe)
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\Prerequisites\Configure-Runtime.ps1
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\Prerequisites\RuntimeSupport.ps1
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\Prerequisites\RuntimeDetection.ps1
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\Prerequisites\GPU50-runtime-lock.json
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\Prerequisites\SdkProbe.exe   (0.0.0.0)
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\Prerequisites\Mvs-required-exports.txt
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\Launch.cmd
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\Launch.ps1
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\payload-manifest.csv
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\payload-manifest.sha256
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\Release.json
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\Verify-Installed.ps1
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\安装说明及校验清单.md
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro.Blob.Controls.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro.Blob.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro.CalibFix.Controls.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro.CalibFix.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro.CalibFixPlus.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro.Caliper.Controls.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro.Caliper.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro.Controls.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro.Core.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro.CorePlus.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro.Database.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro.Display.Controls.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro.FG1394DCAM.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro.FG8100.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro.FG8100L.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro.FGGigE.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro.ImageFile.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro.ImageProcessing.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro.Inspection.Controls.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro.Inspection.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro.Interop.Core.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro.PMAlign.Controls.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro.PMAlign.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro.QuickBuild.Controls.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro.QuickBuild.Core.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro.QuickBuild.IO.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro.ResultsAnalysis.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro.ToolGroup.Controls.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro.ToolGroup.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro3D.Core.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro3D.Display.Controls.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro3D.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Cognex.VisionPro3D.Graphic.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\common.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\CommonCls.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\halcondotnet.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\libiomp5md.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\mkldnn.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\mklml.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\model_infer.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\MvCameraControl.Net.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Newtonsoft.Json.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\NullMark_00.xml
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\OpenCvSharp.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\OpenCvSharp.Extensions.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\paddle_inference_c.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\phi.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\PipeChanel.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\stdole.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\System.Buffers.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\System.Memory.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\System.Numerics.Vectors.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\System.Resources.Extensions.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\System.Runtime.CompilerServices.Unsafe.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\xbVP_Control.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\电极帽缺陷检测.exe
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\电极帽缺陷检测.exe.config
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Assets\Models\Default\inference_model\.success
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Assets\Models\Default\inference_model\model.pdiparams
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Assets\Models\Default\inference_model\model.pdiparams.info
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Assets\Models\Default\inference_model\model.pdmodel
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Assets\Models\Default\inference_model\model.yml
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Assets\Models\Default\inference_model\pipeline.yml
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\Assets\Models\Default\inference_model\predefined_classes.txt
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\dll\x64\OpenCvSharpExtern.dll
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\App\VPP\LD.vpp
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\Diagnostics\GpuProbe.exe
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\Maintenance\Apply-Update.ps1
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\Maintenance\ReleaseFunctions.ps1
+   Compressing: \\?\E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Input\Maintenance\Remove-ManagedFiles.ps1
+   Compressing Setup program executable
+   Updating version info (Setup.exe)
+   Updating manifest (Setup.exe)
+
+
+Successful compile (72.281 sec). Resulting Setup program filename is:
+E:\VB_Det_PACK\20261021_50Series_RC04_Installer\Output\电极帽缺陷检测_Setup.exe

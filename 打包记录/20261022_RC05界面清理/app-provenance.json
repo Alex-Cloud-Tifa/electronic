@@ -1,0 +1,27 @@
+[
+  {
+    "Source": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261022_RC05界面清理\\BuildFinal\\Output\\电极帽缺陷检测.exe",
+    "Target": "E:\\VB_Det_PACK\\20261022_50Series_RC05_Installer\\Input\\App\\电极帽缺陷检测.exe",
+    "SHA256": "B4C25F74201331FDD20E626D030AEC21314B4DA690B487401569DC87F67CCB7E"
+  },
+  {
+    "Source": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261022_RC05界面清理\\BuildFinal\\Output\\电极帽缺陷检测.exe.config",
+    "Target": "E:\\VB_Det_PACK\\20261022_50Series_RC05_Installer\\Input\\App\\电极帽缺陷检测.exe.config",
+    "SHA256": "89E6A1307E22B908688861F05D89F13B0C7FF5300663B5742D323D5FEF774133"
+  },
+  {
+    "Source": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261022_RC05界面清理\\BuildFinal\\Output\\CommonCls.dll",
+    "Target": "E:\\VB_Det_PACK\\20261022_50Series_RC05_Installer\\Input\\App\\CommonCls.dll",
+    "SHA256": "9F8DE7E98A2C9D97A653F899744BE74A50C32F43239B1478D50D1A96583602A3"
+  },
+  {
+    "Source": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261022_RC05界面清理\\BuildFinal\\Output\\xbVP_Control.dll",
+    "Target": "E:\\VB_Det_PACK\\20261022_50Series_RC05_Installer\\Input\\App\\xbVP_Control.dll",
+    "SHA256": "D5E952026F3EC694D91C582C86A5D26991138FA13EC087BBD1CCA1110A601963"
+  },
+  {
+    "Source": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261022_RC05界面清理\\BuildFinal\\Output\\PipeChanel.dll",
+    "Target": "E:\\VB_Det_PACK\\20261022_50Series_RC05_Installer\\Input\\App\\PipeChanel.dll",
+    "SHA256": "D7769603EDB2C544E3416D202DDE50C579EBA1A6AB0D35A279C4C5D4888203C2"
+  }
+]

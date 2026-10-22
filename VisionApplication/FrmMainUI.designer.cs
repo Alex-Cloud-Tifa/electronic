@@ -268,51 +268,8 @@ namespace VisionApplication
             this.label23 = new System.Windows.Forms.Label();
             this.label18 = new System.Windows.Forms.Label();
             this.label38 = new System.Windows.Forms.Label();
-            this.tabPageBase = new System.Windows.Forms.TabPage();
-            this.btSaveVPP = new System.Windows.Forms.Button();
-            this.btGetPMAParam = new System.Windows.Forms.Button();
-            this.btSetPMAParam = new System.Windows.Forms.Button();
-            this.label50 = new System.Windows.Forms.Label();
-            this.label42 = new System.Windows.Forms.Label();
-            this.panel5 = new System.Windows.Forms.Panel();
-            this.btPMASearchRegion = new System.Windows.Forms.Button();
-            this.btPMARun = new System.Windows.Forms.Button();
-            this.nudPMARunEdgeThre = new System.Windows.Forms.NumericUpDown();
-            this.nudPMAConstractThre = new System.Windows.Forms.NumericUpDown();
-            this.nudPMAScoreThre = new System.Windows.Forms.NumericUpDown();
-            this.nudPMARunAngleU = new System.Windows.Forms.NumericUpDown();
-            this.chkPMARunWithAngle = new System.Windows.Forms.CheckBox();
-            this.nudPMASearchNum = new System.Windows.Forms.NumericUpDown();
-            this.nudPMARunAngleD = new System.Windows.Forms.NumericUpDown();
-            this.chkPMARunAutoEdgeThre = new System.Windows.Forms.CheckBox();
-            this.label55 = new System.Windows.Forms.Label();
-            this.chkPMAArt = new System.Windows.Forms.CheckBox();
-            this.label52 = new System.Windows.Forms.Label();
-            this.label46 = new System.Windows.Forms.Label();
-            this.label53 = new System.Windows.Forms.Label();
-            this.label51 = new System.Windows.Forms.Label();
-            this.label47 = new System.Windows.Forms.Label();
-            this.label49 = new System.Windows.Forms.Label();
-            this.cmbPMARunAlg = new System.Windows.Forms.ComboBox();
-            this.panel4 = new System.Windows.Forms.Panel();
-            this.btPMAExtractTrainImage = new System.Windows.Forms.Button();
-            this.btTrainPMA = new System.Windows.Forms.Button();
-            this.nudPMATrainEdgeThre = new System.Windows.Forms.NumericUpDown();
-            this.nudPMAFine = new System.Windows.Forms.NumericUpDown();
-            this.nudPMACoarse = new System.Windows.Forms.NumericUpDown();
-            this.chkPMAAutoEdgeThre = new System.Windows.Forms.CheckBox();
-            this.chkPMAAutoGran = new System.Windows.Forms.CheckBox();
-            this.chkIgnPolarity = new System.Windows.Forms.CheckBox();
-            this.label45 = new System.Windows.Forms.Label();
-            this.label54 = new System.Windows.Forms.Label();
-            this.label44 = new System.Windows.Forms.Label();
-            this.label43 = new System.Windows.Forms.Label();
-            this.label41 = new System.Windows.Forms.Label();
-            this.cmbPMATrainAlg = new System.Windows.Forms.ComboBox();
-            this.btPMAlignParam = new System.Windows.Forms.Button();
             this.tabPageFindLine = new System.Windows.Forms.TabPage();
             this.rdBT_Caliper = new System.Windows.Forms.RadioButton();
-            this.rdBT_FindLine = new System.Windows.Forms.RadioButton();
             this.chkUseTuneLocation = new System.Windows.Forms.CheckBox();
             this.btGetCalipFLParam = new System.Windows.Forms.Button();
             this.btExtractCaliperBase = new System.Windows.Forms.Button();
@@ -324,96 +281,15 @@ namespace VisionApplication
             this.nudLenTh = new System.Windows.Forms.NumericUpDown();
             this.btLocateEdgeTest = new System.Windows.Forms.Button();
             this.label78 = new System.Windows.Forms.Label();
-            this.nudCLPCaliperNum = new System.Windows.Forms.NumericUpDown();
             this.btLocateEdgeSet = new System.Windows.Forms.Button();
-            this.nudCLPRemovePoint = new System.Windows.Forms.NumericUpDown();
             this.nudCLPRad = new System.Windows.Forms.NumericUpDown();
             this.label48 = new System.Windows.Forms.Label();
-            this.label56 = new System.Windows.Forms.Label();
-            this.label62 = new System.Windows.Forms.Label();
             this.label57 = new System.Windows.Forms.Label();
             this.label60 = new System.Windows.Forms.Label();
             this.cmbCLPEdgeLeft = new System.Windows.Forms.ComboBox();
-            this.label70 = new System.Windows.Forms.Label();
             this.label61 = new System.Windows.Forms.Label();
-            this.cmbCLPPol2 = new System.Windows.Forms.ComboBox();
             this.cmbCLPPol = new System.Windows.Forms.ComboBox();
             this.btLocateEdge = new System.Windows.Forms.Button();
-            this.tabPageEdge = new System.Windows.Forms.TabPage();
-            this.button1 = new System.Windows.Forms.Button();
-            this.button2 = new System.Windows.Forms.Button();
-            this.label71 = new System.Windows.Forms.Label();
-            this.panel8 = new System.Windows.Forms.Panel();
-            this.numericUpDown1 = new System.Windows.Forms.NumericUpDown();
-            this.button4 = new System.Windows.Forms.Button();
-            this.nudEdgeThre = new System.Windows.Forms.NumericUpDown();
-            this.button5 = new System.Windows.Forms.Button();
-            this.nudCLPRadio = new System.Windows.Forms.NumericUpDown();
-            this.label73 = new System.Windows.Forms.Label();
-            this.label74 = new System.Windows.Forms.Label();
-            this.label75 = new System.Windows.Forms.Label();
-            this.label76 = new System.Windows.Forms.Label();
-            this.cmbCLPEdgeInd = new System.Windows.Forms.ComboBox();
-            this.label77 = new System.Windows.Forms.Label();
-            this.cmbCLPEdgePol = new System.Windows.Forms.ComboBox();
-            this.button3 = new System.Windows.Forms.Button();
-            this.tabPageCalib = new System.Windows.Forms.TabPage();
-            this.btMarkSquare = new System.Windows.Forms.Button();
-            this.panel7 = new System.Windows.Forms.Panel();
-            this.tbCalibSkew = new System.Windows.Forms.TextBox();
-            this.label13 = new System.Windows.Forms.Label();
-            this.tbCalibXYRatio = new System.Windows.Forms.TextBox();
-            this.label65 = new System.Windows.Forms.Label();
-            this.tbCalibErr = new System.Windows.Forms.TextBox();
-            this.label67 = new System.Windows.Forms.Label();
-            this.tbCalibCentY = new System.Windows.Forms.TextBox();
-            this.label64 = new System.Windows.Forms.Label();
-            this.tbCalibRotate = new System.Windows.Forms.TextBox();
-            this.label69 = new System.Windows.Forms.Label();
-            this.tbCalibScale = new System.Windows.Forms.TextBox();
-            this.label66 = new System.Windows.Forms.Label();
-            this.tbCalibCentX = new System.Windows.Forms.TextBox();
-            this.label68 = new System.Windows.Forms.Label();
-            this.btMarkCross = new System.Windows.Forms.Button();
-            this.label59 = new System.Windows.Forms.Label();
-            this.label58 = new System.Windows.Forms.Label();
-            this.panel1 = new System.Windows.Forms.Panel();
-            this.btCalibBlobParam = new System.Windows.Forms.Button();
-            this.trackBarThre = new System.Windows.Forms.TrackBar();
-            this.cmbThreModel = new System.Windows.Forms.ComboBox();
-            this.numUDAreaMax = new System.Windows.Forms.NumericUpDown();
-            this.numUDAreaMin = new System.Windows.Forms.NumericUpDown();
-            this.cmbPolarity = new System.Windows.Forms.ComboBox();
-            this.label37 = new System.Windows.Forms.Label();
-            this.label35 = new System.Windows.Forms.Label();
-            this.label36 = new System.Windows.Forms.Label();
-            this.label34 = new System.Windows.Forms.Label();
-            this.label33 = new System.Windows.Forms.Label();
-            this.numUDThre = new System.Windows.Forms.NumericUpDown();
-            this.panelCalibModel = new System.Windows.Forms.Panel();
-            this.label26 = new System.Windows.Forms.Label();
-            this.bt9PointParam = new System.Windows.Forms.Button();
-            this.numUDRow = new System.Windows.Forms.NumericUpDown();
-            this.label28 = new System.Windows.Forms.Label();
-            this.numUDCol = new System.Windows.Forms.NumericUpDown();
-            this.label32 = new System.Windows.Forms.Label();
-            this.numUDCenX = new System.Windows.Forms.NumericUpDown();
-            this.label30 = new System.Windows.Forms.Label();
-            this.numUDDisX = new System.Windows.Forms.NumericUpDown();
-            this.label27 = new System.Windows.Forms.Label();
-            this.numUDDisY = new System.Windows.Forms.NumericUpDown();
-            this.label31 = new System.Windows.Forms.Label();
-            this.numUDCenY = new System.Windows.Forms.NumericUpDown();
-            this.label29 = new System.Windows.Forms.Label();
-            this.numUDRad = new System.Windows.Forms.NumericUpDown();
-            this.dgvMarkCood = new System.Windows.Forms.DataGridView();
-            this.colImgX = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colImgY = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colLaserX = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colLaserY = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.btCalib = new System.Windows.Forms.Button();
-            this.btUpdateCalibDate = new System.Windows.Forms.Button();
-            this.btMarkTemplate = new System.Windows.Forms.Button();
             this.splitContainer4 = new System.Windows.Forms.SplitContainer();
             this.lblOut2 = new System.Windows.Forms.Label();
             this.lblIn2 = new System.Windows.Forms.Label();
@@ -497,46 +373,11 @@ namespace VisionApplication
             ((System.ComponentModel.ISupportInitialize)(this.tbBirghtness)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.tbGain)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.tbExposure)).BeginInit();
-            this.tabPageBase.SuspendLayout();
-            this.panel5.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.nudPMARunEdgeThre)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudPMAConstractThre)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudPMAScoreThre)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudPMARunAngleU)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudPMASearchNum)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudPMARunAngleD)).BeginInit();
-            this.panel4.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.nudPMATrainEdgeThre)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudPMAFine)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudPMACoarse)).BeginInit();
             this.tabPageFindLine.SuspendLayout();
             this.panel6.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.nudCLPEdgeThre)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.nudLenTh)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudCLPCaliperNum)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudCLPRemovePoint)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.nudCLPRad)).BeginInit();
-            this.tabPageEdge.SuspendLayout();
-            this.panel8.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.numericUpDown1)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudEdgeThre)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudCLPRadio)).BeginInit();
-            this.tabPageCalib.SuspendLayout();
-            this.panel7.SuspendLayout();
-            this.panel1.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.trackBarThre)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.numUDAreaMax)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.numUDAreaMin)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.numUDThre)).BeginInit();
-            this.panelCalibModel.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.numUDRow)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.numUDCol)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.numUDCenX)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.numUDDisX)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.numUDDisY)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.numUDCenY)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.numUDRad)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.dgvMarkCood)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.splitContainer4)).BeginInit();
             this.splitContainer4.Panel1.SuspendLayout();
             this.splitContainer4.Panel2.SuspendLayout();
@@ -2259,7 +2100,7 @@ namespace VisionApplication
             this.splitContainer3.Panel2.BackColor = System.Drawing.SystemColors.Control;
             this.splitContainer3.Panel2.Controls.Add(this.splitContainer4);
             this.splitContainer3.Size = new System.Drawing.Size(1202, 909);
-            this.splitContainer3.SplitterDistance = 726;
+            this.splitContainer3.SplitterDistance = 724;
             this.splitContainer3.SplitterWidth = 5;
             this.splitContainer3.TabIndex = 0;
             // 
@@ -2279,25 +2120,22 @@ namespace VisionApplication
             // 
             this.splitContainer2.Panel2.BackColor = System.Drawing.SystemColors.Control;
             this.splitContainer2.Panel2.Controls.Add(this.tabControl1);
-            this.splitContainer2.Size = new System.Drawing.Size(1202, 726);
-            this.splitContainer2.SplitterDistance = 837;
+            this.splitContainer2.Size = new System.Drawing.Size(1202, 724);
+            this.splitContainer2.SplitterDistance = 835;
             this.splitContainer2.SplitterWidth = 5;
             this.splitContainer2.TabIndex = 0;
             // 
             // tabControl1
             // 
             this.tabControl1.Controls.Add(this.tabPageCam);
-            this.tabControl1.Controls.Add(this.tabPageBase);
             this.tabControl1.Controls.Add(this.tabPageFindLine);
-            this.tabControl1.Controls.Add(this.tabPageEdge);
-            this.tabControl1.Controls.Add(this.tabPageCalib);
             this.tabControl1.Dock = System.Windows.Forms.DockStyle.Fill;
             this.tabControl1.Font = new System.Drawing.Font("宋体", 10.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
             this.tabControl1.Location = new System.Drawing.Point(0, 0);
             this.tabControl1.Margin = new System.Windows.Forms.Padding(4);
             this.tabControl1.Name = "tabControl1";
             this.tabControl1.SelectedIndex = 0;
-            this.tabControl1.Size = new System.Drawing.Size(360, 726);
+            this.tabControl1.Size = new System.Drawing.Size(362, 724);
             this.tabControl1.TabIndex = 0;
             this.tabControl1.Selecting += new System.Windows.Forms.TabControlCancelEventHandler(this.tabControl1_Selecting);
             // 
@@ -2314,7 +2152,7 @@ namespace VisionApplication
             this.tabPageCam.Location = new System.Drawing.Point(4, 27);
             this.tabPageCam.Margin = new System.Windows.Forms.Padding(4);
             this.tabPageCam.Name = "tabPageCam";
-            this.tabPageCam.Size = new System.Drawing.Size(352, 695);
+            this.tabPageCam.Size = new System.Drawing.Size(354, 693);
             this.tabPageCam.TabIndex = 3;
             this.tabPageCam.Text = "相机设置";
             // 
@@ -3099,657 +2937,10 @@ namespace VisionApplication
             this.label38.TabIndex = 9;
             this.label38.Text = "相机列表";
             // 
-            // tabPageBase
-            // 
-            this.tabPageBase.BackColor = System.Drawing.Color.White;
-            this.tabPageBase.Controls.Add(this.btSaveVPP);
-            this.tabPageBase.Controls.Add(this.btGetPMAParam);
-            this.tabPageBase.Controls.Add(this.btSetPMAParam);
-            this.tabPageBase.Controls.Add(this.label50);
-            this.tabPageBase.Controls.Add(this.label42);
-            this.tabPageBase.Controls.Add(this.panel5);
-            this.tabPageBase.Controls.Add(this.panel4);
-            this.tabPageBase.Controls.Add(this.btPMAlignParam);
-            this.tabPageBase.Font = new System.Drawing.Font("宋体", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.tabPageBase.ForeColor = System.Drawing.Color.Blue;
-            this.tabPageBase.Location = new System.Drawing.Point(4, 27);
-            this.tabPageBase.Margin = new System.Windows.Forms.Padding(4);
-            this.tabPageBase.Name = "tabPageBase";
-            this.tabPageBase.Padding = new System.Windows.Forms.Padding(4);
-            this.tabPageBase.Size = new System.Drawing.Size(352, 695);
-            this.tabPageBase.TabIndex = 0;
-            this.tabPageBase.Text = "模板匹配";
-            // 
-            // btSaveVPP
-            // 
-            this.btSaveVPP.Location = new System.Drawing.Point(147, 522);
-            this.btSaveVPP.Margin = new System.Windows.Forms.Padding(4);
-            this.btSaveVPP.Name = "btSaveVPP";
-            this.btSaveVPP.Size = new System.Drawing.Size(117, 99);
-            this.btSaveVPP.TabIndex = 96;
-            this.btSaveVPP.Text = "保存";
-            this.btSaveVPP.UseVisualStyleBackColor = true;
-            this.btSaveVPP.Click += new System.EventHandler(this.btSaveVPP_Click);
-            // 
-            // btGetPMAParam
-            // 
-            this.btGetPMAParam.Location = new System.Drawing.Point(353, 558);
-            this.btGetPMAParam.Margin = new System.Windows.Forms.Padding(4);
-            this.btGetPMAParam.Name = "btGetPMAParam";
-            this.btGetPMAParam.Size = new System.Drawing.Size(101, 36);
-            this.btGetPMAParam.TabIndex = 96;
-            this.btGetPMAParam.Text = "获取参数";
-            this.btGetPMAParam.UseVisualStyleBackColor = true;
-            this.btGetPMAParam.Visible = false;
-            this.btGetPMAParam.Click += new System.EventHandler(this.btGetPMAParam_Click);
-            // 
-            // btSetPMAParam
-            // 
-            this.btSetPMAParam.Location = new System.Drawing.Point(356, 600);
-            this.btSetPMAParam.Margin = new System.Windows.Forms.Padding(4);
-            this.btSetPMAParam.Name = "btSetPMAParam";
-            this.btSetPMAParam.Size = new System.Drawing.Size(101, 36);
-            this.btSetPMAParam.TabIndex = 96;
-            this.btSetPMAParam.Text = "设置参数";
-            this.btSetPMAParam.UseVisualStyleBackColor = true;
-            this.btSetPMAParam.Visible = false;
-            this.btSetPMAParam.Click += new System.EventHandler(this.btSetPMAParam_Click);
-            // 
-            // label50
-            // 
-            this.label50.AutoSize = true;
-            this.label50.ForeColor = System.Drawing.Color.Salmon;
-            this.label50.Location = new System.Drawing.Point(15, 230);
-            this.label50.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label50.Name = "label50";
-            this.label50.Size = new System.Drawing.Size(71, 15);
-            this.label50.TabIndex = 93;
-            this.label50.Text = "运行参数";
-            // 
-            // label42
-            // 
-            this.label42.AutoSize = true;
-            this.label42.ForeColor = System.Drawing.Color.Salmon;
-            this.label42.Location = new System.Drawing.Point(15, 15);
-            this.label42.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label42.Name = "label42";
-            this.label42.Size = new System.Drawing.Size(71, 15);
-            this.label42.TabIndex = 93;
-            this.label42.Text = "训练参数";
-            // 
-            // panel5
-            // 
-            this.panel5.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.panel5.Controls.Add(this.btPMASearchRegion);
-            this.panel5.Controls.Add(this.btPMARun);
-            this.panel5.Controls.Add(this.nudPMARunEdgeThre);
-            this.panel5.Controls.Add(this.nudPMAConstractThre);
-            this.panel5.Controls.Add(this.nudPMAScoreThre);
-            this.panel5.Controls.Add(this.nudPMARunAngleU);
-            this.panel5.Controls.Add(this.chkPMARunWithAngle);
-            this.panel5.Controls.Add(this.nudPMASearchNum);
-            this.panel5.Controls.Add(this.nudPMARunAngleD);
-            this.panel5.Controls.Add(this.chkPMARunAutoEdgeThre);
-            this.panel5.Controls.Add(this.label55);
-            this.panel5.Controls.Add(this.chkPMAArt);
-            this.panel5.Controls.Add(this.label52);
-            this.panel5.Controls.Add(this.label46);
-            this.panel5.Controls.Add(this.label53);
-            this.panel5.Controls.Add(this.label51);
-            this.panel5.Controls.Add(this.label47);
-            this.panel5.Controls.Add(this.label49);
-            this.panel5.Controls.Add(this.cmbPMARunAlg);
-            this.panel5.Location = new System.Drawing.Point(11, 249);
-            this.panel5.Margin = new System.Windows.Forms.Padding(4);
-            this.panel5.Name = "panel5";
-            this.panel5.Size = new System.Drawing.Size(446, 266);
-            this.panel5.TabIndex = 95;
-            // 
-            // btPMASearchRegion
-            // 
-            this.btPMASearchRegion.ForeColor = System.Drawing.Color.Red;
-            this.btPMASearchRegion.Location = new System.Drawing.Point(301, 175);
-            this.btPMASearchRegion.Margin = new System.Windows.Forms.Padding(4);
-            this.btPMASearchRegion.Name = "btPMASearchRegion";
-            this.btPMASearchRegion.Size = new System.Drawing.Size(128, 40);
-            this.btPMASearchRegion.TabIndex = 96;
-            this.btPMASearchRegion.Text = "抓取测试图像";
-            this.btPMASearchRegion.UseVisualStyleBackColor = true;
-            this.btPMASearchRegion.Click += new System.EventHandler(this.btPMASearchRegion_Click);
-            // 
-            // btPMARun
-            // 
-            this.btPMARun.ForeColor = System.Drawing.Color.Red;
-            this.btPMARun.Location = new System.Drawing.Point(301, 220);
-            this.btPMARun.Margin = new System.Windows.Forms.Padding(4);
-            this.btPMARun.Name = "btPMARun";
-            this.btPMARun.Size = new System.Drawing.Size(128, 40);
-            this.btPMARun.TabIndex = 96;
-            this.btPMARun.Text = "定位测试";
-            this.btPMARun.UseVisualStyleBackColor = true;
-            this.btPMARun.Click += new System.EventHandler(this.btPMARun_Click);
-            // 
-            // nudPMARunEdgeThre
-            // 
-            this.nudPMARunEdgeThre.DecimalPlaces = 1;
-            this.nudPMARunEdgeThre.Location = new System.Drawing.Point(135, 42);
-            this.nudPMARunEdgeThre.Margin = new System.Windows.Forms.Padding(4);
-            this.nudPMARunEdgeThre.Maximum = new decimal(new int[] {
-            254,
-            0,
-            0,
-            0});
-            this.nudPMARunEdgeThre.Minimum = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
-            this.nudPMARunEdgeThre.Name = "nudPMARunEdgeThre";
-            this.nudPMARunEdgeThre.Size = new System.Drawing.Size(92, 25);
-            this.nudPMARunEdgeThre.TabIndex = 98;
-            this.nudPMARunEdgeThre.Value = new decimal(new int[] {
-            10,
-            0,
-            0,
-            0});
-            // 
-            // nudPMAConstractThre
-            // 
-            this.nudPMAConstractThre.DecimalPlaces = 1;
-            this.nudPMAConstractThre.Location = new System.Drawing.Point(139, 88);
-            this.nudPMAConstractThre.Margin = new System.Windows.Forms.Padding(4);
-            this.nudPMAConstractThre.Maximum = new decimal(new int[] {
-            254,
-            0,
-            0,
-            0});
-            this.nudPMAConstractThre.Minimum = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
-            this.nudPMAConstractThre.Name = "nudPMAConstractThre";
-            this.nudPMAConstractThre.Size = new System.Drawing.Size(92, 25);
-            this.nudPMAConstractThre.TabIndex = 98;
-            this.nudPMAConstractThre.Value = new decimal(new int[] {
-            10,
-            0,
-            0,
-            0});
-            // 
-            // nudPMAScoreThre
-            // 
-            this.nudPMAScoreThre.DecimalPlaces = 2;
-            this.nudPMAScoreThre.Increment = new decimal(new int[] {
-            5,
-            0,
-            0,
-            65536});
-            this.nudPMAScoreThre.Location = new System.Drawing.Point(347, 131);
-            this.nudPMAScoreThre.Margin = new System.Windows.Forms.Padding(4);
-            this.nudPMAScoreThre.Maximum = new decimal(new int[] {
-            99,
-            0,
-            0,
-            131072});
-            this.nudPMAScoreThre.Minimum = new decimal(new int[] {
-            1,
-            0,
-            0,
-            65536});
-            this.nudPMAScoreThre.Name = "nudPMAScoreThre";
-            this.nudPMAScoreThre.Size = new System.Drawing.Size(89, 25);
-            this.nudPMAScoreThre.TabIndex = 97;
-            this.nudPMAScoreThre.Value = new decimal(new int[] {
-            5,
-            0,
-            0,
-            65536});
-            // 
-            // nudPMARunAngleU
-            // 
-            this.nudPMARunAngleU.DecimalPlaces = 1;
-            this.nudPMARunAngleU.Location = new System.Drawing.Point(183, 200);
-            this.nudPMARunAngleU.Margin = new System.Windows.Forms.Padding(4);
-            this.nudPMARunAngleU.Maximum = new decimal(new int[] {
-            180,
-            0,
-            0,
-            0});
-            this.nudPMARunAngleU.Minimum = new decimal(new int[] {
-            180,
-            0,
-            0,
-            -2147483648});
-            this.nudPMARunAngleU.Name = "nudPMARunAngleU";
-            this.nudPMARunAngleU.Size = new System.Drawing.Size(87, 25);
-            this.nudPMARunAngleU.TabIndex = 96;
-            this.nudPMARunAngleU.Value = new decimal(new int[] {
-            5,
-            0,
-            0,
-            0});
-            // 
-            // chkPMARunWithAngle
-            // 
-            this.chkPMARunWithAngle.AutoSize = true;
-            this.chkPMARunWithAngle.Location = new System.Drawing.Point(20, 174);
-            this.chkPMARunWithAngle.Margin = new System.Windows.Forms.Padding(4);
-            this.chkPMARunWithAngle.Name = "chkPMARunWithAngle";
-            this.chkPMARunWithAngle.Size = new System.Drawing.Size(93, 19);
-            this.chkPMARunWithAngle.TabIndex = 95;
-            this.chkPMARunWithAngle.Text = "使能角度";
-            this.chkPMARunWithAngle.UseVisualStyleBackColor = true;
-            this.chkPMARunWithAngle.CheckedChanged += new System.EventHandler(this.chkPMARunWithAngle_CheckedChanged);
-            // 
-            // nudPMASearchNum
-            // 
-            this.nudPMASearchNum.Location = new System.Drawing.Point(135, 131);
-            this.nudPMASearchNum.Margin = new System.Windows.Forms.Padding(4);
-            this.nudPMASearchNum.Maximum = new decimal(new int[] {
-            4,
-            0,
-            0,
-            0});
-            this.nudPMASearchNum.Minimum = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
-            this.nudPMASearchNum.Name = "nudPMASearchNum";
-            this.nudPMASearchNum.Size = new System.Drawing.Size(89, 25);
-            this.nudPMASearchNum.TabIndex = 96;
-            this.nudPMASearchNum.Value = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
-            // 
-            // nudPMARunAngleD
-            // 
-            this.nudPMARunAngleD.DecimalPlaces = 1;
-            this.nudPMARunAngleD.Location = new System.Drawing.Point(183, 169);
-            this.nudPMARunAngleD.Margin = new System.Windows.Forms.Padding(4);
-            this.nudPMARunAngleD.Maximum = new decimal(new int[] {
-            180,
-            0,
-            0,
-            0});
-            this.nudPMARunAngleD.Minimum = new decimal(new int[] {
-            180,
-            0,
-            0,
-            -2147483648});
-            this.nudPMARunAngleD.Name = "nudPMARunAngleD";
-            this.nudPMARunAngleD.Size = new System.Drawing.Size(87, 25);
-            this.nudPMARunAngleD.TabIndex = 96;
-            this.nudPMARunAngleD.Value = new decimal(new int[] {
-            5,
-            0,
-            0,
-            -2147483648});
-            // 
-            // chkPMARunAutoEdgeThre
-            // 
-            this.chkPMARunAutoEdgeThre.AutoSize = true;
-            this.chkPMARunAutoEdgeThre.Location = new System.Drawing.Point(281, 46);
-            this.chkPMARunAutoEdgeThre.Margin = new System.Windows.Forms.Padding(4);
-            this.chkPMARunAutoEdgeThre.Name = "chkPMARunAutoEdgeThre";
-            this.chkPMARunAutoEdgeThre.Size = new System.Drawing.Size(125, 19);
-            this.chkPMARunAutoEdgeThre.TabIndex = 95;
-            this.chkPMARunAutoEdgeThre.Text = "自动边缘阈值";
-            this.chkPMARunAutoEdgeThre.UseVisualStyleBackColor = true;
-            this.chkPMARunAutoEdgeThre.CheckedChanged += new System.EventHandler(this.chkPMARunAutoEdgeThre_CheckedChanged);
-            // 
-            // label55
-            // 
-            this.label55.AutoSize = true;
-            this.label55.Location = new System.Drawing.Point(52, 51);
-            this.label55.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label55.Name = "label55";
-            this.label55.Size = new System.Drawing.Size(71, 15);
-            this.label55.TabIndex = 93;
-            this.label55.Text = "边缘阈值";
-            // 
-            // chkPMAArt
-            // 
-            this.chkPMAArt.AutoSize = true;
-            this.chkPMAArt.Location = new System.Drawing.Point(281, 90);
-            this.chkPMAArt.Margin = new System.Windows.Forms.Padding(4);
-            this.chkPMAArt.Name = "chkPMAArt";
-            this.chkPMAArt.Size = new System.Drawing.Size(93, 19);
-            this.chkPMAArt.TabIndex = 95;
-            this.chkPMAArt.Text = "考虑杂斑";
-            this.chkPMAArt.UseVisualStyleBackColor = true;
-            // 
-            // label52
-            // 
-            this.label52.AutoSize = true;
-            this.label52.Location = new System.Drawing.Point(245, 134);
-            this.label52.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label52.Name = "label52";
-            this.label52.Size = new System.Drawing.Size(87, 15);
-            this.label52.TabIndex = 93;
-            this.label52.Text = "匹配度阈值";
-            // 
-            // label46
-            // 
-            this.label46.AutoSize = true;
-            this.label46.ForeColor = System.Drawing.Color.Black;
-            this.label46.Location = new System.Drawing.Point(131, 202);
-            this.label46.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label46.Name = "label46";
-            this.label46.Size = new System.Drawing.Size(39, 15);
-            this.label46.TabIndex = 93;
-            this.label46.Text = "上限";
-            // 
-            // label53
-            // 
-            this.label53.AutoSize = true;
-            this.label53.Location = new System.Drawing.Point(35, 90);
-            this.label53.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label53.Name = "label53";
-            this.label53.Size = new System.Drawing.Size(87, 15);
-            this.label53.TabIndex = 93;
-            this.label53.Text = "对比度阈值";
-            // 
-            // label51
-            // 
-            this.label51.AutoSize = true;
-            this.label51.Location = new System.Drawing.Point(40, 131);
-            this.label51.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label51.Name = "label51";
-            this.label51.Size = new System.Drawing.Size(71, 15);
-            this.label51.TabIndex = 93;
-            this.label51.Text = "查找数量";
-            // 
-            // label47
-            // 
-            this.label47.AutoSize = true;
-            this.label47.ForeColor = System.Drawing.Color.Black;
-            this.label47.Location = new System.Drawing.Point(131, 175);
-            this.label47.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label47.Name = "label47";
-            this.label47.Size = new System.Drawing.Size(39, 15);
-            this.label47.TabIndex = 93;
-            this.label47.Text = "下限";
-            // 
-            // label49
-            // 
-            this.label49.AutoSize = true;
-            this.label49.Location = new System.Drawing.Point(17, 10);
-            this.label49.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label49.Name = "label49";
-            this.label49.Size = new System.Drawing.Size(103, 15);
-            this.label49.TabIndex = 93;
-            this.label49.Text = "模板匹配算法";
-            // 
-            // cmbPMARunAlg
-            // 
-            this.cmbPMARunAlg.Enabled = false;
-            this.cmbPMARunAlg.FormattingEnabled = true;
-            this.cmbPMARunAlg.Items.AddRange(new object[] {
-            "PatMax",
-            "PatQuick",
-            "已经过训练最佳"});
-            this.cmbPMARunAlg.Location = new System.Drawing.Point(133, 6);
-            this.cmbPMARunAlg.Margin = new System.Windows.Forms.Padding(4);
-            this.cmbPMARunAlg.Name = "cmbPMARunAlg";
-            this.cmbPMARunAlg.Size = new System.Drawing.Size(277, 23);
-            this.cmbPMARunAlg.TabIndex = 94;
-            // 
-            // panel4
-            // 
-            this.panel4.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.panel4.Controls.Add(this.btPMAExtractTrainImage);
-            this.panel4.Controls.Add(this.btTrainPMA);
-            this.panel4.Controls.Add(this.nudPMATrainEdgeThre);
-            this.panel4.Controls.Add(this.nudPMAFine);
-            this.panel4.Controls.Add(this.nudPMACoarse);
-            this.panel4.Controls.Add(this.chkPMAAutoEdgeThre);
-            this.panel4.Controls.Add(this.chkPMAAutoGran);
-            this.panel4.Controls.Add(this.chkIgnPolarity);
-            this.panel4.Controls.Add(this.label45);
-            this.panel4.Controls.Add(this.label54);
-            this.panel4.Controls.Add(this.label44);
-            this.panel4.Controls.Add(this.label43);
-            this.panel4.Controls.Add(this.label41);
-            this.panel4.Controls.Add(this.cmbPMATrainAlg);
-            this.panel4.Location = new System.Drawing.Point(11, 34);
-            this.panel4.Margin = new System.Windows.Forms.Padding(4);
-            this.panel4.Name = "panel4";
-            this.panel4.Size = new System.Drawing.Size(446, 192);
-            this.panel4.TabIndex = 95;
-            // 
-            // btPMAExtractTrainImage
-            // 
-            this.btPMAExtractTrainImage.ForeColor = System.Drawing.Color.Red;
-            this.btPMAExtractTrainImage.Location = new System.Drawing.Point(301, 98);
-            this.btPMAExtractTrainImage.Margin = new System.Windows.Forms.Padding(4);
-            this.btPMAExtractTrainImage.Name = "btPMAExtractTrainImage";
-            this.btPMAExtractTrainImage.Size = new System.Drawing.Size(128, 38);
-            this.btPMAExtractTrainImage.TabIndex = 96;
-            this.btPMAExtractTrainImage.Text = "抓取训练图像";
-            this.btPMAExtractTrainImage.UseVisualStyleBackColor = true;
-            this.btPMAExtractTrainImage.Click += new System.EventHandler(this.btPMAExtractTrainImage_Click);
-            // 
-            // btTrainPMA
-            // 
-            this.btTrainPMA.ForeColor = System.Drawing.Color.Red;
-            this.btTrainPMA.Location = new System.Drawing.Point(301, 142);
-            this.btTrainPMA.Margin = new System.Windows.Forms.Padding(4);
-            this.btTrainPMA.Name = "btTrainPMA";
-            this.btTrainPMA.Size = new System.Drawing.Size(128, 38);
-            this.btTrainPMA.TabIndex = 96;
-            this.btTrainPMA.Text = "训练模板";
-            this.btTrainPMA.UseVisualStyleBackColor = true;
-            this.btTrainPMA.Click += new System.EventHandler(this.btTrainPMA_Click);
-            // 
-            // nudPMATrainEdgeThre
-            // 
-            this.nudPMATrainEdgeThre.DecimalPlaces = 1;
-            this.nudPMATrainEdgeThre.Location = new System.Drawing.Point(145, 46);
-            this.nudPMATrainEdgeThre.Margin = new System.Windows.Forms.Padding(4);
-            this.nudPMATrainEdgeThre.Maximum = new decimal(new int[] {
-            254,
-            0,
-            0,
-            0});
-            this.nudPMATrainEdgeThre.Minimum = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
-            this.nudPMATrainEdgeThre.Name = "nudPMATrainEdgeThre";
-            this.nudPMATrainEdgeThre.Size = new System.Drawing.Size(107, 25);
-            this.nudPMATrainEdgeThre.TabIndex = 98;
-            this.nudPMATrainEdgeThre.Value = new decimal(new int[] {
-            10,
-            0,
-            0,
-            0});
-            // 
-            // nudPMAFine
-            // 
-            this.nudPMAFine.DecimalPlaces = 1;
-            this.nudPMAFine.Increment = new decimal(new int[] {
-            1,
-            0,
-            0,
-            65536});
-            this.nudPMAFine.Location = new System.Drawing.Point(180, 124);
-            this.nudPMAFine.Margin = new System.Windows.Forms.Padding(4);
-            this.nudPMAFine.Maximum = new decimal(new int[] {
-            255,
-            0,
-            0,
-            65536});
-            this.nudPMAFine.Minimum = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
-            this.nudPMAFine.Name = "nudPMAFine";
-            this.nudPMAFine.Size = new System.Drawing.Size(72, 25);
-            this.nudPMAFine.TabIndex = 96;
-            this.nudPMAFine.Value = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
-            // 
-            // nudPMACoarse
-            // 
-            this.nudPMACoarse.DecimalPlaces = 1;
-            this.nudPMACoarse.Increment = new decimal(new int[] {
-            1,
-            0,
-            0,
-            65536});
-            this.nudPMACoarse.Location = new System.Drawing.Point(183, 84);
-            this.nudPMACoarse.Margin = new System.Windows.Forms.Padding(4);
-            this.nudPMACoarse.Maximum = new decimal(new int[] {
-            255,
-            0,
-            0,
-            65536});
-            this.nudPMACoarse.Minimum = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
-            this.nudPMACoarse.Name = "nudPMACoarse";
-            this.nudPMACoarse.Size = new System.Drawing.Size(68, 25);
-            this.nudPMACoarse.TabIndex = 96;
-            this.nudPMACoarse.Value = new decimal(new int[] {
-            4,
-            0,
-            0,
-            0});
-            // 
-            // chkPMAAutoEdgeThre
-            // 
-            this.chkPMAAutoEdgeThre.AutoSize = true;
-            this.chkPMAAutoEdgeThre.Location = new System.Drawing.Point(293, 46);
-            this.chkPMAAutoEdgeThre.Margin = new System.Windows.Forms.Padding(4);
-            this.chkPMAAutoEdgeThre.Name = "chkPMAAutoEdgeThre";
-            this.chkPMAAutoEdgeThre.Size = new System.Drawing.Size(125, 19);
-            this.chkPMAAutoEdgeThre.TabIndex = 95;
-            this.chkPMAAutoEdgeThre.Text = "自动边缘阈值";
-            this.chkPMAAutoEdgeThre.UseVisualStyleBackColor = true;
-            this.chkPMAAutoEdgeThre.CheckedChanged += new System.EventHandler(this.chkPMAAutoEdgeThre_CheckedChanged);
-            // 
-            // chkPMAAutoGran
-            // 
-            this.chkPMAAutoGran.AutoSize = true;
-            this.chkPMAAutoGran.Location = new System.Drawing.Point(149, 160);
-            this.chkPMAAutoGran.Margin = new System.Windows.Forms.Padding(4);
-            this.chkPMAAutoGran.Name = "chkPMAAutoGran";
-            this.chkPMAAutoGran.Size = new System.Drawing.Size(93, 19);
-            this.chkPMAAutoGran.TabIndex = 95;
-            this.chkPMAAutoGran.Text = "自动粒度";
-            this.chkPMAAutoGran.UseVisualStyleBackColor = true;
-            this.chkPMAAutoGran.CheckedChanged += new System.EventHandler(this.chkPMAAutoGran_CheckedChanged);
-            // 
-            // chkIgnPolarity
-            // 
-            this.chkIgnPolarity.AutoSize = true;
-            this.chkIgnPolarity.Location = new System.Drawing.Point(15, 160);
-            this.chkIgnPolarity.Margin = new System.Windows.Forms.Padding(4);
-            this.chkIgnPolarity.Name = "chkIgnPolarity";
-            this.chkIgnPolarity.Size = new System.Drawing.Size(93, 19);
-            this.chkIgnPolarity.TabIndex = 95;
-            this.chkIgnPolarity.Text = "忽略极性";
-            this.chkIgnPolarity.UseVisualStyleBackColor = true;
-            // 
-            // label45
-            // 
-            this.label45.AutoSize = true;
-            this.label45.ForeColor = System.Drawing.Color.Black;
-            this.label45.Location = new System.Drawing.Point(132, 126);
-            this.label45.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label45.Name = "label45";
-            this.label45.Size = new System.Drawing.Size(39, 15);
-            this.label45.TabIndex = 93;
-            this.label45.Text = "精细";
-            // 
-            // label54
-            // 
-            this.label54.AutoSize = true;
-            this.label54.Location = new System.Drawing.Point(9, 50);
-            this.label54.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label54.Name = "label54";
-            this.label54.Size = new System.Drawing.Size(119, 15);
-            this.label54.TabIndex = 93;
-            this.label54.Text = "边缘对比度阈值";
-            // 
-            // label44
-            // 
-            this.label44.AutoSize = true;
-            this.label44.ForeColor = System.Drawing.Color.Black;
-            this.label44.Location = new System.Drawing.Point(132, 89);
-            this.label44.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label44.Name = "label44";
-            this.label44.Size = new System.Drawing.Size(39, 15);
-            this.label44.TabIndex = 93;
-            this.label44.Text = "粗糙";
-            // 
-            // label43
-            // 
-            this.label43.AutoSize = true;
-            this.label43.ForeColor = System.Drawing.Color.Blue;
-            this.label43.Location = new System.Drawing.Point(33, 89);
-            this.label43.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label43.Name = "label43";
-            this.label43.Size = new System.Drawing.Size(71, 15);
-            this.label43.TabIndex = 93;
-            this.label43.Text = "特征粒度";
-            // 
-            // label41
-            // 
-            this.label41.AutoSize = true;
-            this.label41.Location = new System.Drawing.Point(17, 10);
-            this.label41.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label41.Name = "label41";
-            this.label41.Size = new System.Drawing.Size(103, 15);
-            this.label41.TabIndex = 93;
-            this.label41.Text = "模板训练算法";
-            // 
-            // cmbPMATrainAlg
-            // 
-            this.cmbPMATrainAlg.Enabled = false;
-            this.cmbPMATrainAlg.FormattingEnabled = true;
-            this.cmbPMATrainAlg.Items.AddRange(new object[] {
-            "PatMax",
-            "PatQuick",
-            "PatMax与PatQuick"});
-            this.cmbPMATrainAlg.Location = new System.Drawing.Point(145, 6);
-            this.cmbPMATrainAlg.Margin = new System.Windows.Forms.Padding(4);
-            this.cmbPMATrainAlg.Name = "cmbPMATrainAlg";
-            this.cmbPMATrainAlg.Size = new System.Drawing.Size(283, 23);
-            this.cmbPMATrainAlg.TabIndex = 94;
-            // 
-            // btPMAlignParam
-            // 
-            this.btPMAlignParam.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("btPMAlignParam.BackgroundImage")));
-            this.btPMAlignParam.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.btPMAlignParam.ForeColor = System.Drawing.Color.Red;
-            this.btPMAlignParam.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.btPMAlignParam.Location = new System.Drawing.Point(27, 522);
-            this.btPMAlignParam.Margin = new System.Windows.Forms.Padding(4);
-            this.btPMAlignParam.Name = "btPMAlignParam";
-            this.btPMAlignParam.Size = new System.Drawing.Size(92, 99);
-            this.btPMAlignParam.TabIndex = 11;
-            this.btPMAlignParam.Text = "模板工具";
-            this.btPMAlignParam.TextAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.btPMAlignParam.UseVisualStyleBackColor = true;
-            this.btPMAlignParam.Click += new System.EventHandler(this.btPMAlignParam_Click);
-            // 
             // tabPageFindLine
             // 
             this.tabPageFindLine.BackColor = System.Drawing.Color.White;
             this.tabPageFindLine.Controls.Add(this.rdBT_Caliper);
-            this.tabPageFindLine.Controls.Add(this.rdBT_FindLine);
             this.tabPageFindLine.Controls.Add(this.chkUseTuneLocation);
             this.tabPageFindLine.Controls.Add(this.btGetCalipFLParam);
             this.tabPageFindLine.Controls.Add(this.btExtractCaliperBase);
@@ -3761,7 +2952,7 @@ namespace VisionApplication
             this.tabPageFindLine.Location = new System.Drawing.Point(4, 27);
             this.tabPageFindLine.Margin = new System.Windows.Forms.Padding(4);
             this.tabPageFindLine.Name = "tabPageFindLine";
-            this.tabPageFindLine.Size = new System.Drawing.Size(352, 695);
+            this.tabPageFindLine.Size = new System.Drawing.Size(354, 693);
             this.tabPageFindLine.TabIndex = 5;
             this.tabPageFindLine.Text = "长度测量";
             // 
@@ -3778,18 +2969,6 @@ namespace VisionApplication
             this.rdBT_Caliper.Text = "边缘对";
             this.rdBT_Caliper.UseVisualStyleBackColor = true;
             this.rdBT_Caliper.Click += new System.EventHandler(this.rdBT_FindLine_Click);
-            // 
-            // rdBT_FindLine
-            // 
-            this.rdBT_FindLine.AutoSize = true;
-            this.rdBT_FindLine.Location = new System.Drawing.Point(144, 49);
-            this.rdBT_FindLine.Margin = new System.Windows.Forms.Padding(4);
-            this.rdBT_FindLine.Name = "rdBT_FindLine";
-            this.rdBT_FindLine.Size = new System.Drawing.Size(86, 22);
-            this.rdBT_FindLine.TabIndex = 102;
-            this.rdBT_FindLine.Text = "双边缘";
-            this.rdBT_FindLine.UseVisualStyleBackColor = true;
-            this.rdBT_FindLine.Click += new System.EventHandler(this.rdBT_FindLine_Click);
             // 
             // chkUseTuneLocation
             // 
@@ -3870,19 +3049,13 @@ namespace VisionApplication
             this.panel6.Controls.Add(this.nudLenTh);
             this.panel6.Controls.Add(this.btLocateEdgeTest);
             this.panel6.Controls.Add(this.label78);
-            this.panel6.Controls.Add(this.nudCLPCaliperNum);
             this.panel6.Controls.Add(this.btLocateEdgeSet);
-            this.panel6.Controls.Add(this.nudCLPRemovePoint);
             this.panel6.Controls.Add(this.nudCLPRad);
             this.panel6.Controls.Add(this.label48);
-            this.panel6.Controls.Add(this.label56);
-            this.panel6.Controls.Add(this.label62);
             this.panel6.Controls.Add(this.label57);
             this.panel6.Controls.Add(this.label60);
             this.panel6.Controls.Add(this.cmbCLPEdgeLeft);
-            this.panel6.Controls.Add(this.label70);
             this.panel6.Controls.Add(this.label61);
-            this.panel6.Controls.Add(this.cmbCLPPol2);
             this.panel6.Controls.Add(this.cmbCLPPol);
             this.panel6.Location = new System.Drawing.Point(13, 114);
             this.panel6.Margin = new System.Windows.Forms.Padding(4);
@@ -3965,29 +3138,6 @@ namespace VisionApplication
             this.label78.TabIndex = 103;
             this.label78.Text = "长度阈值";
             // 
-            // nudCLPCaliperNum
-            // 
-            this.nudCLPCaliperNum.Location = new System.Drawing.Point(147, 241);
-            this.nudCLPCaliperNum.Margin = new System.Windows.Forms.Padding(4);
-            this.nudCLPCaliperNum.Maximum = new decimal(new int[] {
-            200,
-            0,
-            0,
-            0});
-            this.nudCLPCaliperNum.Minimum = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
-            this.nudCLPCaliperNum.Name = "nudCLPCaliperNum";
-            this.nudCLPCaliperNum.Size = new System.Drawing.Size(76, 27);
-            this.nudCLPCaliperNum.TabIndex = 96;
-            this.nudCLPCaliperNum.Value = new decimal(new int[] {
-            30,
-            0,
-            0,
-            0});
-            // 
             // btLocateEdgeSet
             // 
             this.btLocateEdgeSet.ForeColor = System.Drawing.Color.Red;
@@ -3999,19 +3149,6 @@ namespace VisionApplication
             this.btLocateEdgeSet.Text = "定位边缘设置";
             this.btLocateEdgeSet.UseVisualStyleBackColor = true;
             this.btLocateEdgeSet.Click += new System.EventHandler(this.btLocateEdge1_Click);
-            // 
-            // nudCLPRemovePoint
-            // 
-            this.nudCLPRemovePoint.Location = new System.Drawing.Point(147, 196);
-            this.nudCLPRemovePoint.Margin = new System.Windows.Forms.Padding(4);
-            this.nudCLPRemovePoint.Name = "nudCLPRemovePoint";
-            this.nudCLPRemovePoint.Size = new System.Drawing.Size(76, 27);
-            this.nudCLPRemovePoint.TabIndex = 96;
-            this.nudCLPRemovePoint.Value = new decimal(new int[] {
-            5,
-            0,
-            0,
-            0});
             // 
             // nudCLPRad
             // 
@@ -4041,28 +3178,6 @@ namespace VisionApplication
             this.label48.Size = new System.Drawing.Size(103, 18);
             this.label48.TabIndex = 93;
             this.label48.Text = "对比度阈值";
-            // 
-            // label56
-            // 
-            this.label56.AutoSize = true;
-            this.label56.ForeColor = System.Drawing.Color.Blue;
-            this.label56.Location = new System.Drawing.Point(17, 244);
-            this.label56.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label56.Name = "label56";
-            this.label56.Size = new System.Drawing.Size(84, 18);
-            this.label56.TabIndex = 93;
-            this.label56.Text = "卡尺数量";
-            // 
-            // label62
-            // 
-            this.label62.AutoSize = true;
-            this.label62.ForeColor = System.Drawing.Color.Blue;
-            this.label62.Location = new System.Drawing.Point(17, 198);
-            this.label62.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label62.Name = "label62";
-            this.label62.Size = new System.Drawing.Size(103, 18);
-            this.label62.TabIndex = 93;
-            this.label62.Text = "可剔除点数";
             // 
             // label57
             // 
@@ -4099,17 +3214,6 @@ namespace VisionApplication
             this.cmbCLPEdgeLeft.TabIndex = 94;
             this.cmbCLPEdgeLeft.SelectedIndexChanged += new System.EventHandler(this.cmbCLPEdgeLeft_SelectedIndexChanged);
             // 
-            // label70
-            // 
-            this.label70.AutoSize = true;
-            this.label70.ForeColor = System.Drawing.Color.Blue;
-            this.label70.Location = new System.Drawing.Point(225, 51);
-            this.label70.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label70.Name = "label70";
-            this.label70.Size = new System.Drawing.Size(94, 18);
-            this.label70.TabIndex = 93;
-            this.label70.Text = "边缘2极性";
-            // 
             // label61
             // 
             this.label61.AutoSize = true;
@@ -4120,19 +3224,6 @@ namespace VisionApplication
             this.label61.Size = new System.Drawing.Size(94, 18);
             this.label61.TabIndex = 93;
             this.label61.Text = "边缘1极性";
-            // 
-            // cmbCLPPol2
-            // 
-            this.cmbCLPPol2.FormattingEnabled = true;
-            this.cmbCLPPol2.Items.AddRange(new object[] {
-            "由暗到明",
-            "由明到暗",
-            "任何极性"});
-            this.cmbCLPPol2.Location = new System.Drawing.Point(325, 48);
-            this.cmbCLPPol2.Margin = new System.Windows.Forms.Padding(4);
-            this.cmbCLPPol2.Name = "cmbCLPPol2";
-            this.cmbCLPPol2.Size = new System.Drawing.Size(113, 25);
-            this.cmbCLPPol2.TabIndex = 94;
             // 
             // cmbCLPPol
             // 
@@ -4162,1091 +3253,6 @@ namespace VisionApplication
             this.btLocateEdge.TextAlign = System.Drawing.ContentAlignment.TopCenter;
             this.btLocateEdge.UseVisualStyleBackColor = true;
             this.btLocateEdge.Click += new System.EventHandler(this.btLocateEdgeSet_Click);
-            // 
-            // tabPageEdge
-            // 
-            this.tabPageEdge.Controls.Add(this.button1);
-            this.tabPageEdge.Controls.Add(this.button2);
-            this.tabPageEdge.Controls.Add(this.label71);
-            this.tabPageEdge.Controls.Add(this.panel8);
-            this.tabPageEdge.Controls.Add(this.button3);
-            this.tabPageEdge.Location = new System.Drawing.Point(4, 27);
-            this.tabPageEdge.Margin = new System.Windows.Forms.Padding(4);
-            this.tabPageEdge.Name = "tabPageEdge";
-            this.tabPageEdge.Size = new System.Drawing.Size(352, 695);
-            this.tabPageEdge.TabIndex = 6;
-            this.tabPageEdge.Text = "测量1";
-            this.tabPageEdge.UseVisualStyleBackColor = true;
-            // 
-            // button1
-            // 
-            this.button1.Location = new System.Drawing.Point(23, 274);
-            this.button1.Margin = new System.Windows.Forms.Padding(4);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(101, 36);
-            this.button1.TabIndex = 99;
-            this.button1.Text = "获取参数";
-            this.button1.UseVisualStyleBackColor = true;
-            this.button1.Click += new System.EventHandler(this.btGetCalipEdgeParam_Click);
-            // 
-            // button2
-            // 
-            this.button2.Location = new System.Drawing.Point(163, 274);
-            this.button2.Margin = new System.Windows.Forms.Padding(4);
-            this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(101, 36);
-            this.button2.TabIndex = 100;
-            this.button2.Text = "设置参数";
-            this.button2.UseVisualStyleBackColor = true;
-            this.button2.Click += new System.EventHandler(this.btSetCLPEdgeParam_Click);
-            // 
-            // label71
-            // 
-            this.label71.AutoSize = true;
-            this.label71.ForeColor = System.Drawing.Color.Salmon;
-            this.label71.Location = new System.Drawing.Point(21, 12);
-            this.label71.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label71.Name = "label71";
-            this.label71.Size = new System.Drawing.Size(46, 18);
-            this.label71.TabIndex = 97;
-            this.label71.Text = "参数";
-            // 
-            // panel8
-            // 
-            this.panel8.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.panel8.Controls.Add(this.numericUpDown1);
-            this.panel8.Controls.Add(this.button4);
-            this.panel8.Controls.Add(this.nudEdgeThre);
-            this.panel8.Controls.Add(this.button5);
-            this.panel8.Controls.Add(this.nudCLPRadio);
-            this.panel8.Controls.Add(this.label73);
-            this.panel8.Controls.Add(this.label74);
-            this.panel8.Controls.Add(this.label75);
-            this.panel8.Controls.Add(this.label76);
-            this.panel8.Controls.Add(this.cmbCLPEdgeInd);
-            this.panel8.Controls.Add(this.label77);
-            this.panel8.Controls.Add(this.cmbCLPEdgePol);
-            this.panel8.Location = new System.Drawing.Point(17, 40);
-            this.panel8.Margin = new System.Windows.Forms.Padding(4);
-            this.panel8.Name = "panel8";
-            this.panel8.Size = new System.Drawing.Size(446, 226);
-            this.panel8.TabIndex = 98;
-            // 
-            // numericUpDown1
-            // 
-            this.numericUpDown1.Increment = new decimal(new int[] {
-            20,
-            0,
-            0,
-            0});
-            this.numericUpDown1.Location = new System.Drawing.Point(155, 188);
-            this.numericUpDown1.Margin = new System.Windows.Forms.Padding(4);
-            this.numericUpDown1.Maximum = new decimal(new int[] {
-            2000,
-            0,
-            0,
-            0});
-            this.numericUpDown1.Minimum = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
-            this.numericUpDown1.Name = "numericUpDown1";
-            this.numericUpDown1.Size = new System.Drawing.Size(76, 27);
-            this.numericUpDown1.TabIndex = 104;
-            this.numericUpDown1.Value = new decimal(new int[] {
-            950,
-            0,
-            0,
-            0});
-            // 
-            // button4
-            // 
-            this.button4.ForeColor = System.Drawing.Color.Red;
-            this.button4.Location = new System.Drawing.Point(283, 174);
-            this.button4.Margin = new System.Windows.Forms.Padding(4);
-            this.button4.Name = "button4";
-            this.button4.Size = new System.Drawing.Size(157, 40);
-            this.button4.TabIndex = 101;
-            this.button4.Text = "测量边缘提取";
-            this.button4.UseVisualStyleBackColor = true;
-            this.button4.Click += new System.EventHandler(this.btMeasEdgeExtra_Click);
-            // 
-            // nudEdgeThre
-            // 
-            this.nudEdgeThre.DecimalPlaces = 1;
-            this.nudEdgeThre.Location = new System.Drawing.Point(176, 95);
-            this.nudEdgeThre.Margin = new System.Windows.Forms.Padding(4);
-            this.nudEdgeThre.Maximum = new decimal(new int[] {
-            254,
-            0,
-            0,
-            0});
-            this.nudEdgeThre.Minimum = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
-            this.nudEdgeThre.Name = "nudEdgeThre";
-            this.nudEdgeThre.Size = new System.Drawing.Size(85, 27);
-            this.nudEdgeThre.TabIndex = 98;
-            this.nudEdgeThre.Value = new decimal(new int[] {
-            10,
-            0,
-            0,
-            0});
-            // 
-            // button5
-            // 
-            this.button5.ForeColor = System.Drawing.Color.Red;
-            this.button5.Location = new System.Drawing.Point(283, 126);
-            this.button5.Margin = new System.Windows.Forms.Padding(4);
-            this.button5.Name = "button5";
-            this.button5.Size = new System.Drawing.Size(157, 40);
-            this.button5.TabIndex = 102;
-            this.button5.Text = "测量边缘设置";
-            this.button5.UseVisualStyleBackColor = true;
-            this.button5.Click += new System.EventHandler(this.btMeasEdge_Click);
-            // 
-            // nudCLPRadio
-            // 
-            this.nudCLPRadio.Location = new System.Drawing.Point(155, 146);
-            this.nudCLPRadio.Margin = new System.Windows.Forms.Padding(4);
-            this.nudCLPRadio.Minimum = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
-            this.nudCLPRadio.Name = "nudCLPRadio";
-            this.nudCLPRadio.Size = new System.Drawing.Size(107, 27);
-            this.nudCLPRadio.TabIndex = 96;
-            this.nudCLPRadio.Value = new decimal(new int[] {
-            2,
-            0,
-            0,
-            0});
-            // 
-            // label73
-            // 
-            this.label73.AutoSize = true;
-            this.label73.Location = new System.Drawing.Point(17, 98);
-            this.label73.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label73.Name = "label73";
-            this.label73.Size = new System.Drawing.Size(141, 18);
-            this.label73.TabIndex = 93;
-            this.label73.Text = "边缘对比度阈值";
-            // 
-            // label74
-            // 
-            this.label74.AutoSize = true;
-            this.label74.ForeColor = System.Drawing.Color.Blue;
-            this.label74.Location = new System.Drawing.Point(17, 194);
-            this.label74.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label74.Name = "label74";
-            this.label74.Size = new System.Drawing.Size(84, 18);
-            this.label74.TabIndex = 93;
-            this.label74.Text = "长度阈值";
-            // 
-            // label75
-            // 
-            this.label75.AutoSize = true;
-            this.label75.ForeColor = System.Drawing.Color.Blue;
-            this.label75.Location = new System.Drawing.Point(17, 149);
-            this.label75.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label75.Name = "label75";
-            this.label75.Size = new System.Drawing.Size(122, 18);
-            this.label75.TabIndex = 93;
-            this.label75.Text = "边缘滤波半径";
-            // 
-            // label76
-            // 
-            this.label76.AutoSize = true;
-            this.label76.Location = new System.Drawing.Point(17, 10);
-            this.label76.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label76.Name = "label76";
-            this.label76.Size = new System.Drawing.Size(84, 18);
-            this.label76.TabIndex = 93;
-            this.label76.Text = "边缘位置";
-            // 
-            // cmbCLPEdgeInd
-            // 
-            this.cmbCLPEdgeInd.FormattingEnabled = true;
-            this.cmbCLPEdgeInd.Items.AddRange(new object[] {
-            "左边缘",
-            "右边缘"});
-            this.cmbCLPEdgeInd.Location = new System.Drawing.Point(109, 6);
-            this.cmbCLPEdgeInd.Margin = new System.Windows.Forms.Padding(4);
-            this.cmbCLPEdgeInd.Name = "cmbCLPEdgeInd";
-            this.cmbCLPEdgeInd.Size = new System.Drawing.Size(151, 25);
-            this.cmbCLPEdgeInd.TabIndex = 94;
-            // 
-            // label77
-            // 
-            this.label77.AutoSize = true;
-            this.label77.Location = new System.Drawing.Point(17, 51);
-            this.label77.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label77.Name = "label77";
-            this.label77.Size = new System.Drawing.Size(84, 18);
-            this.label77.TabIndex = 93;
-            this.label77.Text = "边缘极性";
-            // 
-            // cmbCLPEdgePol
-            // 
-            this.cmbCLPEdgePol.FormattingEnabled = true;
-            this.cmbCLPEdgePol.Items.AddRange(new object[] {
-            "由暗到明",
-            "由明到暗",
-            "任何极性"});
-            this.cmbCLPEdgePol.Location = new System.Drawing.Point(112, 48);
-            this.cmbCLPEdgePol.Margin = new System.Windows.Forms.Padding(4);
-            this.cmbCLPEdgePol.Name = "cmbCLPEdgePol";
-            this.cmbCLPEdgePol.Size = new System.Drawing.Size(148, 25);
-            this.cmbCLPEdgePol.TabIndex = 94;
-            // 
-            // button3
-            // 
-            this.button3.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("button3.BackgroundImage")));
-            this.button3.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.button3.ForeColor = System.Drawing.Color.Red;
-            this.button3.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.button3.Location = new System.Drawing.Point(21, 329);
-            this.button3.Margin = new System.Windows.Forms.Padding(4);
-            this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(103, 96);
-            this.button3.TabIndex = 11;
-            this.button3.Text = "高级设置";
-            this.button3.TextAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.button3.UseVisualStyleBackColor = true;
-            this.button3.Click += new System.EventHandler(this.btEdgeParam_Click);
-            // 
-            // tabPageCalib
-            // 
-            this.tabPageCalib.BackColor = System.Drawing.Color.White;
-            this.tabPageCalib.Controls.Add(this.btMarkSquare);
-            this.tabPageCalib.Controls.Add(this.panel7);
-            this.tabPageCalib.Controls.Add(this.btMarkCross);
-            this.tabPageCalib.Controls.Add(this.label59);
-            this.tabPageCalib.Controls.Add(this.label58);
-            this.tabPageCalib.Controls.Add(this.panel1);
-            this.tabPageCalib.Controls.Add(this.panelCalibModel);
-            this.tabPageCalib.Controls.Add(this.dgvMarkCood);
-            this.tabPageCalib.Controls.Add(this.btCalib);
-            this.tabPageCalib.Controls.Add(this.btUpdateCalibDate);
-            this.tabPageCalib.Controls.Add(this.btMarkTemplate);
-            this.tabPageCalib.Font = new System.Drawing.Font("宋体", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.tabPageCalib.ForeColor = System.Drawing.Color.Blue;
-            this.tabPageCalib.Location = new System.Drawing.Point(4, 27);
-            this.tabPageCalib.Margin = new System.Windows.Forms.Padding(4);
-            this.tabPageCalib.Name = "tabPageCalib";
-            this.tabPageCalib.Size = new System.Drawing.Size(352, 695);
-            this.tabPageCalib.TabIndex = 4;
-            this.tabPageCalib.Text = "激光视觉标定";
-            // 
-            // btMarkSquare
-            // 
-            this.btMarkSquare.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("btMarkSquare.BackgroundImage")));
-            this.btMarkSquare.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.btMarkSquare.Font = new System.Drawing.Font("宋体", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.btMarkSquare.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.btMarkSquare.Location = new System.Drawing.Point(368, 469);
-            this.btMarkSquare.Margin = new System.Windows.Forms.Padding(4);
-            this.btMarkSquare.Name = "btMarkSquare";
-            this.btMarkSquare.Size = new System.Drawing.Size(85, 78);
-            this.btMarkSquare.TabIndex = 10;
-            this.btMarkSquare.Text = "方形标刻";
-            this.btMarkSquare.TextAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.btMarkSquare.UseVisualStyleBackColor = true;
-            this.btMarkSquare.Click += new System.EventHandler(this.btMarkSquare_Click);
-            // 
-            // panel7
-            // 
-            this.panel7.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.panel7.Controls.Add(this.tbCalibSkew);
-            this.panel7.Controls.Add(this.label13);
-            this.panel7.Controls.Add(this.tbCalibXYRatio);
-            this.panel7.Controls.Add(this.label65);
-            this.panel7.Controls.Add(this.tbCalibErr);
-            this.panel7.Controls.Add(this.label67);
-            this.panel7.Controls.Add(this.tbCalibCentY);
-            this.panel7.Controls.Add(this.label64);
-            this.panel7.Controls.Add(this.tbCalibRotate);
-            this.panel7.Controls.Add(this.label69);
-            this.panel7.Controls.Add(this.tbCalibScale);
-            this.panel7.Controls.Add(this.label66);
-            this.panel7.Controls.Add(this.tbCalibCentX);
-            this.panel7.Controls.Add(this.label68);
-            this.panel7.Location = new System.Drawing.Point(11, 554);
-            this.panel7.Margin = new System.Windows.Forms.Padding(4);
-            this.panel7.Name = "panel7";
-            this.panel7.Size = new System.Drawing.Size(449, 103);
-            this.panel7.TabIndex = 93;
-            // 
-            // tbCalibSkew
-            // 
-            this.tbCalibSkew.Location = new System.Drawing.Point(333, 35);
-            this.tbCalibSkew.Margin = new System.Windows.Forms.Padding(4);
-            this.tbCalibSkew.Name = "tbCalibSkew";
-            this.tbCalibSkew.ReadOnly = true;
-            this.tbCalibSkew.Size = new System.Drawing.Size(55, 25);
-            this.tbCalibSkew.TabIndex = 92;
-            // 
-            // label13
-            // 
-            this.label13.AutoSize = true;
-            this.label13.ForeColor = System.Drawing.Color.Crimson;
-            this.label13.Location = new System.Drawing.Point(4, 11);
-            this.label13.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label13.Name = "label13";
-            this.label13.Size = new System.Drawing.Size(48, 15);
-            this.label13.TabIndex = 91;
-            this.label13.Text = "中心X";
-            // 
-            // tbCalibXYRatio
-            // 
-            this.tbCalibXYRatio.Location = new System.Drawing.Point(205, 35);
-            this.tbCalibXYRatio.Margin = new System.Windows.Forms.Padding(4);
-            this.tbCalibXYRatio.Name = "tbCalibXYRatio";
-            this.tbCalibXYRatio.ReadOnly = true;
-            this.tbCalibXYRatio.Size = new System.Drawing.Size(55, 25);
-            this.tbCalibXYRatio.TabIndex = 92;
-            // 
-            // label65
-            // 
-            this.label65.AutoSize = true;
-            this.label65.ForeColor = System.Drawing.Color.Crimson;
-            this.label65.Location = new System.Drawing.Point(153, 11);
-            this.label65.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label65.Name = "label65";
-            this.label65.Size = new System.Drawing.Size(39, 15);
-            this.label65.TabIndex = 91;
-            this.label65.Text = "缩放";
-            // 
-            // tbCalibErr
-            // 
-            this.tbCalibErr.Location = new System.Drawing.Point(57, 65);
-            this.tbCalibErr.Margin = new System.Windows.Forms.Padding(4);
-            this.tbCalibErr.Name = "tbCalibErr";
-            this.tbCalibErr.ReadOnly = true;
-            this.tbCalibErr.Size = new System.Drawing.Size(77, 25);
-            this.tbCalibErr.TabIndex = 92;
-            // 
-            // label67
-            // 
-            this.label67.AutoSize = true;
-            this.label67.ForeColor = System.Drawing.Color.Crimson;
-            this.label67.Location = new System.Drawing.Point(281, 11);
-            this.label67.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label67.Name = "label67";
-            this.label67.Size = new System.Drawing.Size(39, 15);
-            this.label67.TabIndex = 91;
-            this.label67.Text = "旋转";
-            // 
-            // tbCalibCentY
-            // 
-            this.tbCalibCentY.Location = new System.Drawing.Point(56, 35);
-            this.tbCalibCentY.Margin = new System.Windows.Forms.Padding(4);
-            this.tbCalibCentY.Name = "tbCalibCentY";
-            this.tbCalibCentY.ReadOnly = true;
-            this.tbCalibCentY.Size = new System.Drawing.Size(77, 25);
-            this.tbCalibCentY.TabIndex = 92;
-            // 
-            // label64
-            // 
-            this.label64.AutoSize = true;
-            this.label64.ForeColor = System.Drawing.Color.Crimson;
-            this.label64.Location = new System.Drawing.Point(4, 41);
-            this.label64.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label64.Name = "label64";
-            this.label64.Size = new System.Drawing.Size(48, 15);
-            this.label64.TabIndex = 91;
-            this.label64.Text = "中心Y";
-            // 
-            // tbCalibRotate
-            // 
-            this.tbCalibRotate.Location = new System.Drawing.Point(333, 5);
-            this.tbCalibRotate.Margin = new System.Windows.Forms.Padding(4);
-            this.tbCalibRotate.Name = "tbCalibRotate";
-            this.tbCalibRotate.ReadOnly = true;
-            this.tbCalibRotate.Size = new System.Drawing.Size(55, 25);
-            this.tbCalibRotate.TabIndex = 92;
-            // 
-            // label69
-            // 
-            this.label69.AutoSize = true;
-            this.label69.ForeColor = System.Drawing.Color.Crimson;
-            this.label69.Location = new System.Drawing.Point(5, 71);
-            this.label69.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label69.Name = "label69";
-            this.label69.Size = new System.Drawing.Size(39, 15);
-            this.label69.TabIndex = 91;
-            this.label69.Text = "误差";
-            // 
-            // tbCalibScale
-            // 
-            this.tbCalibScale.Location = new System.Drawing.Point(205, 5);
-            this.tbCalibScale.Margin = new System.Windows.Forms.Padding(4);
-            this.tbCalibScale.Name = "tbCalibScale";
-            this.tbCalibScale.ReadOnly = true;
-            this.tbCalibScale.Size = new System.Drawing.Size(55, 25);
-            this.tbCalibScale.TabIndex = 92;
-            // 
-            // label66
-            // 
-            this.label66.AutoSize = true;
-            this.label66.ForeColor = System.Drawing.Color.Crimson;
-            this.label66.Location = new System.Drawing.Point(148, 41);
-            this.label66.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label66.Name = "label66";
-            this.label66.Size = new System.Drawing.Size(55, 15);
-            this.label66.TabIndex = 91;
-            this.label66.Text = "纵横比";
-            // 
-            // tbCalibCentX
-            // 
-            this.tbCalibCentX.Location = new System.Drawing.Point(56, 5);
-            this.tbCalibCentX.Margin = new System.Windows.Forms.Padding(4);
-            this.tbCalibCentX.Name = "tbCalibCentX";
-            this.tbCalibCentX.ReadOnly = true;
-            this.tbCalibCentX.Size = new System.Drawing.Size(77, 25);
-            this.tbCalibCentX.TabIndex = 92;
-            // 
-            // label68
-            // 
-            this.label68.AutoSize = true;
-            this.label68.ForeColor = System.Drawing.Color.Crimson;
-            this.label68.Location = new System.Drawing.Point(285, 41);
-            this.label68.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label68.Name = "label68";
-            this.label68.Size = new System.Drawing.Size(39, 15);
-            this.label68.TabIndex = 91;
-            this.label68.Text = "斜切";
-            // 
-            // btMarkCross
-            // 
-            this.btMarkCross.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("btMarkCross.BackgroundImage")));
-            this.btMarkCross.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.btMarkCross.Font = new System.Drawing.Font("宋体", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.btMarkCross.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.btMarkCross.Location = new System.Drawing.Point(279, 469);
-            this.btMarkCross.Margin = new System.Windows.Forms.Padding(4);
-            this.btMarkCross.Name = "btMarkCross";
-            this.btMarkCross.Size = new System.Drawing.Size(85, 78);
-            this.btMarkCross.TabIndex = 10;
-            this.btMarkCross.Text = "十字标刻";
-            this.btMarkCross.TextAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.btMarkCross.UseVisualStyleBackColor = true;
-            this.btMarkCross.Click += new System.EventHandler(this.btMarkCross_Click);
-            // 
-            // label59
-            // 
-            this.label59.AutoSize = true;
-            this.label59.ForeColor = System.Drawing.Color.Salmon;
-            this.label59.Location = new System.Drawing.Point(5, 314);
-            this.label59.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label59.Name = "label59";
-            this.label59.Size = new System.Drawing.Size(119, 15);
-            this.label59.TabIndex = 96;
-            this.label59.Text = "特征点分割参数";
-            // 
-            // label58
-            // 
-            this.label58.AutoSize = true;
-            this.label58.ForeColor = System.Drawing.Color.Salmon;
-            this.label58.Location = new System.Drawing.Point(5, 176);
-            this.label58.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label58.Name = "label58";
-            this.label58.Size = new System.Drawing.Size(71, 15);
-            this.label58.TabIndex = 96;
-            this.label58.Text = "模板参数";
-            // 
-            // panel1
-            // 
-            this.panel1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.panel1.Controls.Add(this.btCalibBlobParam);
-            this.panel1.Controls.Add(this.trackBarThre);
-            this.panel1.Controls.Add(this.cmbThreModel);
-            this.panel1.Controls.Add(this.numUDAreaMax);
-            this.panel1.Controls.Add(this.numUDAreaMin);
-            this.panel1.Controls.Add(this.cmbPolarity);
-            this.panel1.Controls.Add(this.label37);
-            this.panel1.Controls.Add(this.label35);
-            this.panel1.Controls.Add(this.label36);
-            this.panel1.Controls.Add(this.label34);
-            this.panel1.Controls.Add(this.label33);
-            this.panel1.Controls.Add(this.numUDThre);
-            this.panel1.Location = new System.Drawing.Point(4, 332);
-            this.panel1.Margin = new System.Windows.Forms.Padding(4);
-            this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(453, 128);
-            this.panel1.TabIndex = 94;
-            // 
-            // btCalibBlobParam
-            // 
-            this.btCalibBlobParam.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("btCalibBlobParam.BackgroundImage")));
-            this.btCalibBlobParam.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.btCalibBlobParam.ForeColor = System.Drawing.Color.Red;
-            this.btCalibBlobParam.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.btCalibBlobParam.Location = new System.Drawing.Point(345, 34);
-            this.btCalibBlobParam.Margin = new System.Windows.Forms.Padding(4);
-            this.btCalibBlobParam.Name = "btCalibBlobParam";
-            this.btCalibBlobParam.Size = new System.Drawing.Size(92, 86);
-            this.btCalibBlobParam.TabIndex = 10;
-            this.btCalibBlobParam.Text = "分割工具";
-            this.btCalibBlobParam.TextAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.btCalibBlobParam.UseVisualStyleBackColor = true;
-            this.btCalibBlobParam.Click += new System.EventHandler(this.btCalibBlobParam_Click);
-            // 
-            // trackBarThre
-            // 
-            this.trackBarThre.AutoSize = false;
-            this.trackBarThre.BackColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.trackBarThre.Location = new System.Drawing.Point(63, 36);
-            this.trackBarThre.Margin = new System.Windows.Forms.Padding(4);
-            this.trackBarThre.Maximum = 255;
-            this.trackBarThre.Minimum = 1;
-            this.trackBarThre.Name = "trackBarThre";
-            this.trackBarThre.Size = new System.Drawing.Size(151, 28);
-            this.trackBarThre.TabIndex = 93;
-            this.trackBarThre.TickStyle = System.Windows.Forms.TickStyle.None;
-            this.trackBarThre.Value = 128;
-            this.trackBarThre.ValueChanged += new System.EventHandler(this.trackBarThre_ValueChanged);
-            // 
-            // cmbThreModel
-            // 
-            this.cmbThreModel.FormattingEnabled = true;
-            this.cmbThreModel.Items.AddRange(new object[] {
-            "固定硬阈值",
-            "自动硬阈值"});
-            this.cmbThreModel.Location = new System.Drawing.Point(320, 1);
-            this.cmbThreModel.Margin = new System.Windows.Forms.Padding(4);
-            this.cmbThreModel.Name = "cmbThreModel";
-            this.cmbThreModel.Size = new System.Drawing.Size(116, 23);
-            this.cmbThreModel.TabIndex = 92;
-            this.cmbThreModel.SelectedIndexChanged += new System.EventHandler(this.cmbThreModel_SelectedIndexChanged);
-            // 
-            // numUDAreaMax
-            // 
-            this.numUDAreaMax.Increment = new decimal(new int[] {
-            1000,
-            0,
-            0,
-            0});
-            this.numUDAreaMax.Location = new System.Drawing.Point(212, 78);
-            this.numUDAreaMax.Margin = new System.Windows.Forms.Padding(4);
-            this.numUDAreaMax.Maximum = new decimal(new int[] {
-            100000,
-            0,
-            0,
-            0});
-            this.numUDAreaMax.Minimum = new decimal(new int[] {
-            2000,
-            0,
-            0,
-            0});
-            this.numUDAreaMax.Name = "numUDAreaMax";
-            this.numUDAreaMax.Size = new System.Drawing.Size(73, 25);
-            this.numUDAreaMax.TabIndex = 90;
-            this.numUDAreaMax.Value = new decimal(new int[] {
-            50000,
-            0,
-            0,
-            0});
-            this.numUDAreaMax.ValueChanged += new System.EventHandler(this.numUDAreaMax_ValueChanged);
-            // 
-            // numUDAreaMin
-            // 
-            this.numUDAreaMin.Increment = new decimal(new int[] {
-            1000,
-            0,
-            0,
-            0});
-            this.numUDAreaMin.Location = new System.Drawing.Point(93, 79);
-            this.numUDAreaMin.Margin = new System.Windows.Forms.Padding(4);
-            this.numUDAreaMin.Maximum = new decimal(new int[] {
-            100000,
-            0,
-            0,
-            0});
-            this.numUDAreaMin.Minimum = new decimal(new int[] {
-            2000,
-            0,
-            0,
-            0});
-            this.numUDAreaMin.Name = "numUDAreaMin";
-            this.numUDAreaMin.Size = new System.Drawing.Size(77, 25);
-            this.numUDAreaMin.TabIndex = 90;
-            this.numUDAreaMin.Value = new decimal(new int[] {
-            2000,
-            0,
-            0,
-            0});
-            this.numUDAreaMin.ValueChanged += new System.EventHandler(this.numUDAreaMin_ValueChanged);
-            // 
-            // cmbPolarity
-            // 
-            this.cmbPolarity.FormattingEnabled = true;
-            this.cmbPolarity.Items.AddRange(new object[] {
-            "黑底白点",
-            "白底黑点"});
-            this.cmbPolarity.Location = new System.Drawing.Point(88, 4);
-            this.cmbPolarity.Margin = new System.Windows.Forms.Padding(4);
-            this.cmbPolarity.Name = "cmbPolarity";
-            this.cmbPolarity.Size = new System.Drawing.Size(117, 23);
-            this.cmbPolarity.TabIndex = 92;
-            this.cmbPolarity.SelectedIndexChanged += new System.EventHandler(this.cmbPolarity_SelectedIndexChanged);
-            // 
-            // label37
-            // 
-            this.label37.AutoSize = true;
-            this.label37.Location = new System.Drawing.Point(181, 81);
-            this.label37.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label37.Name = "label37";
-            this.label37.Size = new System.Drawing.Size(23, 15);
-            this.label37.TabIndex = 91;
-            this.label37.Text = "到";
-            // 
-            // label35
-            // 
-            this.label35.AutoSize = true;
-            this.label35.Location = new System.Drawing.Point(12, 48);
-            this.label35.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label35.Name = "label35";
-            this.label35.Size = new System.Drawing.Size(39, 15);
-            this.label35.TabIndex = 91;
-            this.label35.Text = "阈值";
-            // 
-            // label36
-            // 
-            this.label36.AutoSize = true;
-            this.label36.Location = new System.Drawing.Point(9, 84);
-            this.label36.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label36.Name = "label36";
-            this.label36.Size = new System.Drawing.Size(71, 15);
-            this.label36.TabIndex = 91;
-            this.label36.Text = "面积范围";
-            // 
-            // label34
-            // 
-            this.label34.AutoSize = true;
-            this.label34.Location = new System.Drawing.Point(241, 8);
-            this.label34.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label34.Name = "label34";
-            this.label34.Size = new System.Drawing.Size(71, 15);
-            this.label34.TabIndex = 91;
-            this.label34.Text = "阈值模式";
-            // 
-            // label33
-            // 
-            this.label33.AutoSize = true;
-            this.label33.Location = new System.Drawing.Point(9, 10);
-            this.label33.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label33.Name = "label33";
-            this.label33.Size = new System.Drawing.Size(71, 15);
-            this.label33.TabIndex = 91;
-            this.label33.Text = "分割极性";
-            // 
-            // numUDThre
-            // 
-            this.numUDThre.Increment = new decimal(new int[] {
-            5,
-            0,
-            0,
-            0});
-            this.numUDThre.Location = new System.Drawing.Point(221, 36);
-            this.numUDThre.Margin = new System.Windows.Forms.Padding(4);
-            this.numUDThre.Maximum = new decimal(new int[] {
-            255,
-            0,
-            0,
-            0});
-            this.numUDThre.Minimum = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
-            this.numUDThre.Name = "numUDThre";
-            this.numUDThre.Size = new System.Drawing.Size(56, 25);
-            this.numUDThre.TabIndex = 90;
-            this.numUDThre.Value = new decimal(new int[] {
-            128,
-            0,
-            0,
-            0});
-            this.numUDThre.ValueChanged += new System.EventHandler(this.numUDThre_ValueChanged);
-            // 
-            // panelCalibModel
-            // 
-            this.panelCalibModel.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.panelCalibModel.Controls.Add(this.label26);
-            this.panelCalibModel.Controls.Add(this.bt9PointParam);
-            this.panelCalibModel.Controls.Add(this.numUDRow);
-            this.panelCalibModel.Controls.Add(this.label28);
-            this.panelCalibModel.Controls.Add(this.numUDCol);
-            this.panelCalibModel.Controls.Add(this.label32);
-            this.panelCalibModel.Controls.Add(this.numUDCenX);
-            this.panelCalibModel.Controls.Add(this.label30);
-            this.panelCalibModel.Controls.Add(this.numUDDisX);
-            this.panelCalibModel.Controls.Add(this.label27);
-            this.panelCalibModel.Controls.Add(this.numUDDisY);
-            this.panelCalibModel.Controls.Add(this.label31);
-            this.panelCalibModel.Controls.Add(this.numUDCenY);
-            this.panelCalibModel.Controls.Add(this.label29);
-            this.panelCalibModel.Controls.Add(this.numUDRad);
-            this.panelCalibModel.Location = new System.Drawing.Point(8, 195);
-            this.panelCalibModel.Margin = new System.Windows.Forms.Padding(4);
-            this.panelCalibModel.Name = "panelCalibModel";
-            this.panelCalibModel.Size = new System.Drawing.Size(445, 114);
-            this.panelCalibModel.TabIndex = 93;
-            // 
-            // label26
-            // 
-            this.label26.AutoSize = true;
-            this.label26.Location = new System.Drawing.Point(9, 9);
-            this.label26.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label26.Name = "label26";
-            this.label26.Size = new System.Drawing.Size(39, 15);
-            this.label26.TabIndex = 91;
-            this.label26.Text = "行数";
-            // 
-            // bt9PointParam
-            // 
-            this.bt9PointParam.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("bt9PointParam.BackgroundImage")));
-            this.bt9PointParam.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.bt9PointParam.ForeColor = System.Drawing.Color.Red;
-            this.bt9PointParam.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.bt9PointParam.Location = new System.Drawing.Point(340, 6);
-            this.bt9PointParam.Margin = new System.Windows.Forms.Padding(4);
-            this.bt9PointParam.Name = "bt9PointParam";
-            this.bt9PointParam.Size = new System.Drawing.Size(95, 99);
-            this.bt9PointParam.TabIndex = 10;
-            this.bt9PointParam.Text = "九点工具";
-            this.bt9PointParam.TextAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.bt9PointParam.UseVisualStyleBackColor = true;
-            this.bt9PointParam.Click += new System.EventHandler(this.bt9PointParam_Click);
-            // 
-            // numUDRow
-            // 
-            this.numUDRow.Enabled = false;
-            this.numUDRow.Location = new System.Drawing.Point(56, 6);
-            this.numUDRow.Margin = new System.Windows.Forms.Padding(4);
-            this.numUDRow.Maximum = new decimal(new int[] {
-            9,
-            0,
-            0,
-            0});
-            this.numUDRow.Minimum = new decimal(new int[] {
-            2,
-            0,
-            0,
-            0});
-            this.numUDRow.Name = "numUDRow";
-            this.numUDRow.Size = new System.Drawing.Size(56, 25);
-            this.numUDRow.TabIndex = 90;
-            this.numUDRow.Value = new decimal(new int[] {
-            3,
-            0,
-            0,
-            0});
-            this.numUDRow.ValueChanged += new System.EventHandler(this.numUDRow_ValueChanged);
-            // 
-            // label28
-            // 
-            this.label28.AutoSize = true;
-            this.label28.Location = new System.Drawing.Point(259, 6);
-            this.label28.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label28.Name = "label28";
-            this.label28.Size = new System.Drawing.Size(55, 15);
-            this.label28.TabIndex = 91;
-            this.label28.Text = "圆半径";
-            // 
-            // numUDCol
-            // 
-            this.numUDCol.Enabled = false;
-            this.numUDCol.Location = new System.Drawing.Point(195, 6);
-            this.numUDCol.Margin = new System.Windows.Forms.Padding(4);
-            this.numUDCol.Maximum = new decimal(new int[] {
-            9,
-            0,
-            0,
-            0});
-            this.numUDCol.Minimum = new decimal(new int[] {
-            2,
-            0,
-            0,
-            0});
-            this.numUDCol.Name = "numUDCol";
-            this.numUDCol.Size = new System.Drawing.Size(56, 25);
-            this.numUDCol.TabIndex = 90;
-            this.numUDCol.Value = new decimal(new int[] {
-            3,
-            0,
-            0,
-            0});
-            this.numUDCol.ValueChanged += new System.EventHandler(this.numUDCol_ValueChanged);
-            // 
-            // label32
-            // 
-            this.label32.AutoSize = true;
-            this.label32.Location = new System.Drawing.Point(139, 90);
-            this.label32.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label32.Name = "label32";
-            this.label32.Size = new System.Drawing.Size(48, 15);
-            this.label32.TabIndex = 91;
-            this.label32.Text = "间距Y";
-            // 
-            // numUDCenX
-            // 
-            this.numUDCenX.Increment = new decimal(new int[] {
-            5,
-            0,
-            0,
-            0});
-            this.numUDCenX.Location = new System.Drawing.Point(56, 45);
-            this.numUDCenX.Margin = new System.Windows.Forms.Padding(4);
-            this.numUDCenX.Minimum = new decimal(new int[] {
-            100,
-            0,
-            0,
-            -2147483648});
-            this.numUDCenX.Name = "numUDCenX";
-            this.numUDCenX.Size = new System.Drawing.Size(56, 25);
-            this.numUDCenX.TabIndex = 90;
-            this.numUDCenX.ValueChanged += new System.EventHandler(this.numUDCenX_ValueChanged);
-            // 
-            // label30
-            // 
-            this.label30.AutoSize = true;
-            this.label30.Location = new System.Drawing.Point(139, 48);
-            this.label30.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label30.Name = "label30";
-            this.label30.Size = new System.Drawing.Size(48, 15);
-            this.label30.TabIndex = 91;
-            this.label30.Text = "间距X";
-            // 
-            // numUDDisX
-            // 
-            this.numUDDisX.Increment = new decimal(new int[] {
-            5,
-            0,
-            0,
-            0});
-            this.numUDDisX.Location = new System.Drawing.Point(195, 46);
-            this.numUDDisX.Margin = new System.Windows.Forms.Padding(4);
-            this.numUDDisX.Minimum = new decimal(new int[] {
-            100,
-            0,
-            0,
-            -2147483648});
-            this.numUDDisX.Name = "numUDDisX";
-            this.numUDDisX.Size = new System.Drawing.Size(56, 25);
-            this.numUDDisX.TabIndex = 90;
-            this.numUDDisX.Value = new decimal(new int[] {
-            20,
-            0,
-            0,
-            0});
-            this.numUDDisX.ValueChanged += new System.EventHandler(this.numUDDisX_ValueChanged);
-            // 
-            // label27
-            // 
-            this.label27.AutoSize = true;
-            this.label27.Location = new System.Drawing.Point(139, 9);
-            this.label27.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label27.Name = "label27";
-            this.label27.Size = new System.Drawing.Size(39, 15);
-            this.label27.TabIndex = 91;
-            this.label27.Text = "列数";
-            // 
-            // numUDDisY
-            // 
-            this.numUDDisY.Increment = new decimal(new int[] {
-            5,
-            0,
-            0,
-            0});
-            this.numUDDisY.Location = new System.Drawing.Point(193, 86);
-            this.numUDDisY.Margin = new System.Windows.Forms.Padding(4);
-            this.numUDDisY.Minimum = new decimal(new int[] {
-            100,
-            0,
-            0,
-            -2147483648});
-            this.numUDDisY.Name = "numUDDisY";
-            this.numUDDisY.Size = new System.Drawing.Size(56, 25);
-            this.numUDDisY.TabIndex = 90;
-            this.numUDDisY.Value = new decimal(new int[] {
-            20,
-            0,
-            0,
-            0});
-            this.numUDDisY.ValueChanged += new System.EventHandler(this.numUDDisY_ValueChanged);
-            // 
-            // label31
-            // 
-            this.label31.AutoSize = true;
-            this.label31.Location = new System.Drawing.Point(5, 90);
-            this.label31.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label31.Name = "label31";
-            this.label31.Size = new System.Drawing.Size(48, 15);
-            this.label31.TabIndex = 91;
-            this.label31.Text = "中心Y";
-            // 
-            // numUDCenY
-            // 
-            this.numUDCenY.Increment = new decimal(new int[] {
-            5,
-            0,
-            0,
-            0});
-            this.numUDCenY.Location = new System.Drawing.Point(59, 88);
-            this.numUDCenY.Margin = new System.Windows.Forms.Padding(4);
-            this.numUDCenY.Minimum = new decimal(new int[] {
-            100,
-            0,
-            0,
-            -2147483648});
-            this.numUDCenY.Name = "numUDCenY";
-            this.numUDCenY.Size = new System.Drawing.Size(56, 25);
-            this.numUDCenY.TabIndex = 90;
-            this.numUDCenY.ValueChanged += new System.EventHandler(this.numUDCenY_ValueChanged);
-            // 
-            // label29
-            // 
-            this.label29.AutoSize = true;
-            this.label29.Location = new System.Drawing.Point(5, 48);
-            this.label29.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label29.Name = "label29";
-            this.label29.Size = new System.Drawing.Size(48, 15);
-            this.label29.TabIndex = 91;
-            this.label29.Text = "中心X";
-            // 
-            // numUDRad
-            // 
-            this.numUDRad.DecimalPlaces = 2;
-            this.numUDRad.Increment = new decimal(new int[] {
-            5,
-            0,
-            0,
-            65536});
-            this.numUDRad.Location = new System.Drawing.Point(261, 36);
-            this.numUDRad.Margin = new System.Windows.Forms.Padding(4);
-            this.numUDRad.Maximum = new decimal(new int[] {
-            5,
-            0,
-            0,
-            0});
-            this.numUDRad.Minimum = new decimal(new int[] {
-            2,
-            0,
-            0,
-            0});
-            this.numUDRad.Name = "numUDRad";
-            this.numUDRad.Size = new System.Drawing.Size(68, 25);
-            this.numUDRad.TabIndex = 90;
-            this.numUDRad.Value = new decimal(new int[] {
-            25,
-            0,
-            0,
-            65536});
-            this.numUDRad.ValueChanged += new System.EventHandler(this.numUDRad_ValueChanged);
-            // 
-            // dgvMarkCood
-            // 
-            this.dgvMarkCood.AllowUserToAddRows = false;
-            this.dgvMarkCood.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.dgvMarkCood.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvMarkCood.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
-            this.colImgX,
-            this.colImgY,
-            this.colLaserX,
-            this.colLaserY});
-            this.dgvMarkCood.Location = new System.Drawing.Point(4, 4);
-            this.dgvMarkCood.Margin = new System.Windows.Forms.Padding(4);
-            this.dgvMarkCood.Name = "dgvMarkCood";
-            this.dgvMarkCood.RowHeadersWidth = 62;
-            this.dgvMarkCood.RowTemplate.Height = 23;
-            this.dgvMarkCood.Size = new System.Drawing.Size(652, 165);
-            this.dgvMarkCood.TabIndex = 89;
-            // 
-            // colImgX
-            // 
-            this.colImgX.HeaderText = "图像X";
-            this.colImgX.MinimumWidth = 8;
-            this.colImgX.Name = "colImgX";
-            this.colImgX.Width = 80;
-            // 
-            // colImgY
-            // 
-            this.colImgY.HeaderText = "图像Y";
-            this.colImgY.MinimumWidth = 8;
-            this.colImgY.Name = "colImgY";
-            this.colImgY.Width = 80;
-            // 
-            // colLaserX
-            // 
-            this.colLaserX.HeaderText = "激光X";
-            this.colLaserX.MinimumWidth = 8;
-            this.colLaserX.Name = "colLaserX";
-            this.colLaserX.Width = 60;
-            // 
-            // colLaserY
-            // 
-            this.colLaserY.HeaderText = "激光Y";
-            this.colLaserY.MinimumWidth = 8;
-            this.colLaserY.Name = "colLaserY";
-            this.colLaserY.Width = 60;
-            // 
-            // btCalib
-            // 
-            this.btCalib.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("btCalib.BackgroundImage")));
-            this.btCalib.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.btCalib.Font = new System.Drawing.Font("宋体", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.btCalib.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.btCalib.Location = new System.Drawing.Point(189, 469);
-            this.btCalib.Margin = new System.Windows.Forms.Padding(4);
-            this.btCalib.Name = "btCalib";
-            this.btCalib.Size = new System.Drawing.Size(85, 78);
-            this.btCalib.TabIndex = 10;
-            this.btCalib.Text = "重标定";
-            this.btCalib.TextAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.toolTip1.SetToolTip(this.btCalib, "不标刻，不更新坐标，标定工具直接标定");
-            this.btCalib.UseVisualStyleBackColor = true;
-            this.btCalib.Click += new System.EventHandler(this.btCalib_Click);
-            // 
-            // btUpdateCalibDate
-            // 
-            this.btUpdateCalibDate.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("btUpdateCalibDate.BackgroundImage")));
-            this.btUpdateCalibDate.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.btUpdateCalibDate.Font = new System.Drawing.Font("宋体", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.btUpdateCalibDate.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.btUpdateCalibDate.Location = new System.Drawing.Point(104, 469);
-            this.btUpdateCalibDate.Margin = new System.Windows.Forms.Padding(4);
-            this.btUpdateCalibDate.Name = "btUpdateCalibDate";
-            this.btUpdateCalibDate.Size = new System.Drawing.Size(83, 78);
-            this.btUpdateCalibDate.TabIndex = 10;
-            this.btUpdateCalibDate.Text = "采图标定";
-            this.btUpdateCalibDate.TextAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.toolTip1.SetToolTip(this.btUpdateCalibDate, "不标刻模板，更新坐标后标定");
-            this.btUpdateCalibDate.UseVisualStyleBackColor = true;
-            this.btUpdateCalibDate.Click += new System.EventHandler(this.btUpdateCalibData_Click);
-            // 
-            // btMarkTemplate
-            // 
-            this.btMarkTemplate.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("btMarkTemplate.BackgroundImage")));
-            this.btMarkTemplate.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.btMarkTemplate.Font = new System.Drawing.Font("宋体", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.btMarkTemplate.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.btMarkTemplate.Location = new System.Drawing.Point(15, 469);
-            this.btMarkTemplate.Margin = new System.Windows.Forms.Padding(4);
-            this.btMarkTemplate.Name = "btMarkTemplate";
-            this.btMarkTemplate.Size = new System.Drawing.Size(85, 78);
-            this.btMarkTemplate.TabIndex = 10;
-            this.btMarkTemplate.Text = "标刻标定";
-            this.btMarkTemplate.TextAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.toolTip1.SetToolTip(this.btMarkTemplate, "标刻模板后再标定");
-            this.btMarkTemplate.UseVisualStyleBackColor = true;
-            this.btMarkTemplate.Click += new System.EventHandler(this.btMarkCalib_Click);
             // 
             // splitContainer4
             // 
@@ -5280,7 +3286,7 @@ namespace VisionApplication
             // splitContainer4.Panel2
             // 
             this.splitContainer4.Panel2.Controls.Add(this.splitContainer6);
-            this.splitContainer4.Size = new System.Drawing.Size(1202, 178);
+            this.splitContainer4.Size = new System.Drawing.Size(1202, 180);
             this.splitContainer4.SplitterDistance = 167;
             this.splitContainer4.SplitterWidth = 5;
             this.splitContainer4.TabIndex = 0;
@@ -5502,7 +3508,7 @@ namespace VisionApplication
             this.splitContainer6.Panel2.BackColor = System.Drawing.Color.White;
             this.splitContainer6.Panel2.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.splitContainer6.Panel2.Resize += new System.EventHandler(this.splitContainer6_Panel2_Resize);
-            this.splitContainer6.Size = new System.Drawing.Size(1030, 178);
+            this.splitContainer6.Size = new System.Drawing.Size(1030, 180);
             this.splitContainer6.SplitterDistance = 766;
             this.splitContainer6.SplitterWidth = 5;
             this.splitContainer6.TabIndex = 0;
@@ -5525,7 +3531,7 @@ namespace VisionApplication
             this.dgvLog.RowHeadersWidth = 62;
             this.dgvLog.RowTemplate.Height = 23;
             this.dgvLog.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
-            this.dgvLog.Size = new System.Drawing.Size(766, 178);
+            this.dgvLog.Size = new System.Drawing.Size(766, 180);
             this.dgvLog.TabIndex = 0;
             // 
             // ClmnTime
@@ -5851,57 +3857,13 @@ namespace VisionApplication
             ((System.ComponentModel.ISupportInitialize)(this.tbBirghtness)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.tbGain)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.tbExposure)).EndInit();
-            this.tabPageBase.ResumeLayout(false);
-            this.tabPageBase.PerformLayout();
-            this.panel5.ResumeLayout(false);
-            this.panel5.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.nudPMARunEdgeThre)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudPMAConstractThre)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudPMAScoreThre)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudPMARunAngleU)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudPMASearchNum)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudPMARunAngleD)).EndInit();
-            this.panel4.ResumeLayout(false);
-            this.panel4.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.nudPMATrainEdgeThre)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudPMAFine)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudPMACoarse)).EndInit();
             this.tabPageFindLine.ResumeLayout(false);
             this.tabPageFindLine.PerformLayout();
             this.panel6.ResumeLayout(false);
             this.panel6.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.nudCLPEdgeThre)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.nudLenTh)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudCLPCaliperNum)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudCLPRemovePoint)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.nudCLPRad)).EndInit();
-            this.tabPageEdge.ResumeLayout(false);
-            this.tabPageEdge.PerformLayout();
-            this.panel8.ResumeLayout(false);
-            this.panel8.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.numericUpDown1)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudEdgeThre)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudCLPRadio)).EndInit();
-            this.tabPageCalib.ResumeLayout(false);
-            this.tabPageCalib.PerformLayout();
-            this.panel7.ResumeLayout(false);
-            this.panel7.PerformLayout();
-            this.panel1.ResumeLayout(false);
-            this.panel1.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.trackBarThre)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.numUDAreaMax)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.numUDAreaMin)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.numUDThre)).EndInit();
-            this.panelCalibModel.ResumeLayout(false);
-            this.panelCalibModel.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.numUDRow)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.numUDCol)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.numUDCenX)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.numUDDisX)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.numUDDisY)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.numUDCenY)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.numUDRad)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.dgvMarkCood)).EndInit();
             this.splitContainer4.Panel1.ResumeLayout(false);
             this.splitContainer4.Panel1.PerformLayout();
             this.splitContainer4.Panel2.ResumeLayout(false);
@@ -6079,7 +4041,6 @@ namespace VisionApplication
         private System.Windows.Forms.ToolStripMenuItem menuFile_ResultDirectory;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator4;
         private System.Windows.Forms.TabControl tabControl1;
-        private System.Windows.Forms.TabPage tabPageBase;
         private System.Windows.Forms.TabPage tabPageCam;
         private System.Windows.Forms.GroupBox groupBox2;
         private System.Windows.Forms.CheckBox chkAutoExposure;
@@ -6108,45 +4069,7 @@ namespace VisionApplication
         private System.Windows.Forms.Label label25;
         private System.Windows.Forms.Label label24;
         private System.Windows.Forms.Label label23;
-        private System.Windows.Forms.TabPage tabPageCalib;
-        private System.Windows.Forms.DataGridView dgvMarkCood;
-        private System.Windows.Forms.Label label28;
-        private System.Windows.Forms.Label label32;
-        private System.Windows.Forms.Label label30;
-        private System.Windows.Forms.Label label27;
-        private System.Windows.Forms.Label label31;
-        private System.Windows.Forms.Label label29;
-        private System.Windows.Forms.Label label26;
-        private System.Windows.Forms.NumericUpDown numUDRad;
-        private System.Windows.Forms.NumericUpDown numUDCenY;
-        private System.Windows.Forms.NumericUpDown numUDDisY;
-        private System.Windows.Forms.NumericUpDown numUDDisX;
-        private System.Windows.Forms.NumericUpDown numUDCenX;
-        private System.Windows.Forms.NumericUpDown numUDCol;
-        private System.Windows.Forms.NumericUpDown numUDRow;
-        private System.Windows.Forms.Button bt9PointParam;
-        private System.Windows.Forms.Panel panelCalibModel;
-        private System.Windows.Forms.Panel panel1;
         private System.Windows.Forms.SplitContainer splitContainer6;
-        private System.Windows.Forms.TrackBar trackBarThre;
-        private System.Windows.Forms.ComboBox cmbThreModel;
-        private System.Windows.Forms.NumericUpDown numUDAreaMax;
-        private System.Windows.Forms.NumericUpDown numUDAreaMin;
-        private System.Windows.Forms.ComboBox cmbPolarity;
-        private System.Windows.Forms.Label label37;
-        private System.Windows.Forms.Label label35;
-        private System.Windows.Forms.Label label36;
-        private System.Windows.Forms.Label label34;
-        private System.Windows.Forms.Label label33;
-        private System.Windows.Forms.Button btCalib;
-        private System.Windows.Forms.Button btMarkTemplate;
-        private System.Windows.Forms.NumericUpDown numUDThre;
-        private System.Windows.Forms.Button btCalibBlobParam;
-        private System.Windows.Forms.Button btUpdateCalibDate;
-        private System.Windows.Forms.DataGridViewTextBoxColumn colImgX;
-        private System.Windows.Forms.DataGridViewTextBoxColumn colImgY;
-        private System.Windows.Forms.DataGridViewTextBoxColumn colLaserX;
-        private System.Windows.Forms.DataGridViewTextBoxColumn colLaserY;
         private System.Windows.Forms.ComboBox cbDeviceList;
         private System.Windows.Forms.Label label38;
         private System.Windows.Forms.Panel panel3;
@@ -6167,67 +4090,12 @@ namespace VisionApplication
         private System.Windows.Forms.Label label40;
         private System.Windows.Forms.Label label39;
         private System.Windows.Forms.ToolStripMenuItem menu_View_LaserWin;
-        private System.Windows.Forms.Button btMarkCross;
-        private System.Windows.Forms.Button btPMAlignParam;
-        private System.Windows.Forms.ComboBox cmbPMATrainAlg;
-        private System.Windows.Forms.Label label41;
-        private System.Windows.Forms.Label label42;
-        private System.Windows.Forms.Panel panel4;
-        private System.Windows.Forms.CheckBox chkIgnPolarity;
-        private System.Windows.Forms.Label label50;
-        private System.Windows.Forms.Panel panel5;
-        private System.Windows.Forms.NumericUpDown nudPMARunAngleU;
-        private System.Windows.Forms.NumericUpDown nudPMASearchNum;
-        private System.Windows.Forms.NumericUpDown nudPMARunAngleD;
-        private System.Windows.Forms.CheckBox chkPMARunAutoEdgeThre;
-        private System.Windows.Forms.CheckBox chkPMAArt;
-        private System.Windows.Forms.Label label52;
-        private System.Windows.Forms.Label label46;
-        private System.Windows.Forms.Label label51;
-        private System.Windows.Forms.Label label47;
-        private System.Windows.Forms.Label label49;
-        private System.Windows.Forms.ComboBox cmbPMARunAlg;
-        private System.Windows.Forms.NumericUpDown nudPMAFine;
-        private System.Windows.Forms.NumericUpDown nudPMACoarse;
-        private System.Windows.Forms.CheckBox chkPMAAutoEdgeThre;
-        private System.Windows.Forms.CheckBox chkPMAAutoGran;
-        private System.Windows.Forms.Label label45;
-        private System.Windows.Forms.Label label44;
-        private System.Windows.Forms.Label label43;
-        private System.Windows.Forms.NumericUpDown nudPMAConstractThre;
-        private System.Windows.Forms.NumericUpDown nudPMAScoreThre;
-        private System.Windows.Forms.Label label53;
-        private System.Windows.Forms.CheckBox chkPMARunWithAngle;
-        private System.Windows.Forms.NumericUpDown nudPMARunEdgeThre;
-        private System.Windows.Forms.Label label55;
-        private System.Windows.Forms.NumericUpDown nudPMATrainEdgeThre;
-        private System.Windows.Forms.Label label54;
-        private System.Windows.Forms.Button btSetPMAParam;
-        private System.Windows.Forms.Button btGetPMAParam;
         private System.Windows.Forms.RadioButton rdNoneFlip;
-        private System.Windows.Forms.Button btMarkSquare;
-        private System.Windows.Forms.Label label59;
-        private System.Windows.Forms.Label label58;
         private System.Windows.Forms.Label label63;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator11;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator17;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator16;
         private System.Windows.Forms.ToolStripStatusLabel toolStripStatus_ExcuteTimes;
-        private System.Windows.Forms.TextBox tbCalibXYRatio;
-        private System.Windows.Forms.TextBox tbCalibCentY;
-        private System.Windows.Forms.TextBox tbCalibScale;
-        private System.Windows.Forms.TextBox tbCalibCentX;
-        private System.Windows.Forms.Label label66;
-        private System.Windows.Forms.Label label64;
-        private System.Windows.Forms.Label label65;
-        private System.Windows.Forms.Label label13;
-        private System.Windows.Forms.TextBox tbCalibSkew;
-        private System.Windows.Forms.TextBox tbCalibRotate;
-        private System.Windows.Forms.Label label68;
-        private System.Windows.Forms.Label label67;
-        private System.Windows.Forms.TextBox tbCalibErr;
-        private System.Windows.Forms.Label label69;
-        private System.Windows.Forms.Panel panel7;
         private System.Windows.Forms.ToolStripMenuItem menuWS_JobS;
         private System.Windows.Forms.Label lblOut2;
         private System.Windows.Forms.Label lblIn2;
@@ -6266,10 +4134,6 @@ namespace VisionApplication
         private System.Windows.Forms.Button btSetROIFull;
         private System.Windows.Forms.CheckBox chkGamma_Enable;
         private System.Windows.Forms.CheckBox chkGamma_UserMode;
-        private System.Windows.Forms.Button btTrainPMA;
-        private System.Windows.Forms.Button btPMARun;
-        private System.Windows.Forms.Button btPMAExtractTrainImage;
-        private System.Windows.Forms.Button btPMASearchRegion;
         private System.Windows.Forms.ToolStripStatusLabel toolStripStatusLabel_LaserStatus2;
         private System.Windows.Forms.Button btLocateEdgeTest;
         private System.Windows.Forms.Button btLocateEdgeSet;
@@ -6279,18 +4143,14 @@ namespace VisionApplication
         private System.Windows.Forms.Label label16;
         private System.Windows.Forms.Panel panel6;
         private System.Windows.Forms.NumericUpDown nudCLPEdgeThre;
-        private System.Windows.Forms.NumericUpDown nudCLPCaliperNum;
         private System.Windows.Forms.NumericUpDown nudCLPRad;
         private System.Windows.Forms.Label label48;
-        private System.Windows.Forms.Label label56;
         private System.Windows.Forms.Label label57;
         private System.Windows.Forms.Label label60;
         private System.Windows.Forms.ComboBox cmbCLPEdgeLeft;
         private System.Windows.Forms.Label label61;
         private System.Windows.Forms.ComboBox cmbCLPPol;
         private System.Windows.Forms.Button btLocateEdge;
-        private System.Windows.Forms.NumericUpDown nudCLPRemovePoint;
-        private System.Windows.Forms.Label label62;
         private System.Windows.Forms.Button btExtractCaliperBase;
         private System.Windows.Forms.CheckBox chkUseTuneLocation;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator18;
@@ -6298,32 +4158,11 @@ namespace VisionApplication
         private System.Windows.Forms.ToolStripMenuItem menuLaser_SaveEngine;
         private System.Windows.Forms.ToolStripStatusLabel toolStripStatus_Engineer;
         private System.Windows.Forms.RadioButton rdBT_Caliper;
-        private System.Windows.Forms.RadioButton rdBT_FindLine;
-        private System.Windows.Forms.Label label70;
-        private System.Windows.Forms.ComboBox cmbCLPPol2;
         private System.Windows.Forms.Label label72;
         private System.Windows.Forms.ComboBox cmbLs_Channel;
         private System.Windows.Forms.CheckBox chkLS_Sync;
         private System.Windows.Forms.ToolStripMenuItem menu_View_ErrLog;
-        private System.Windows.Forms.Button btSaveVPP;
-        private System.Windows.Forms.TabPage tabPageEdge;
-        private System.Windows.Forms.Button button1;
-        private System.Windows.Forms.Button button2;
-        private System.Windows.Forms.Label label71;
-        private System.Windows.Forms.Panel panel8;
-        private System.Windows.Forms.NumericUpDown nudEdgeThre;
         private System.Windows.Forms.NumericUpDown nudLenTh;
-        private System.Windows.Forms.NumericUpDown nudCLPRadio;
-        private System.Windows.Forms.Label label73;
-        private System.Windows.Forms.Label label74;
-        private System.Windows.Forms.Label label75;
-        private System.Windows.Forms.Label label76;
-        private System.Windows.Forms.ComboBox cmbCLPEdgeInd;
-        private System.Windows.Forms.Label label77;
-        private System.Windows.Forms.ComboBox cmbCLPEdgePol;
-        private System.Windows.Forms.Button button3;
-        private System.Windows.Forms.Button button4;
-        private System.Windows.Forms.Button button5;
         private System.Windows.Forms.ToolStripMenuItem menuTask;
         private System.Windows.Forms.ToolStripMenuItem menuTask_AcqOneImage;
         private System.Windows.Forms.ToolStripMenuItem menuTask_RunOneTime;
@@ -6341,7 +4180,6 @@ namespace VisionApplication
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator6;
         private System.Windows.Forms.ToolStripMenuItem menuTask_CrackPlayback;
         private System.Windows.Forms.ToolStripMenuItem menuTask_LoadRes;
-        private System.Windows.Forms.NumericUpDown numericUpDown1;
         private System.Windows.Forms.Label label78;
         private System.Windows.Forms.ToolStripMenuItem menuTool;
         private System.Windows.Forms.ToolStripMenuItem menuTool_infer;

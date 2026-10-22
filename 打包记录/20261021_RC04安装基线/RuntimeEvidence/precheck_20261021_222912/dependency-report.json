@@ -1,0 +1,98 @@
+﻿{
+    "Batch":  "20261021_50Series_RC04_Installer",
+    "Time":  "2026-10-21T22:29:18.3358614+08:00",
+    "Is64BitProcess":  true,
+    "Gpu":  {
+                "CudaRoot":  "D:\\NVIDIAGPU",
+                "CudnnBin":  "C:\\Program Files\\NVIDIA\\CUDNN\\v9.14\\bin\\12.9"
+            },
+    "Mvs":  {
+                "Found":  false,
+                "Directory":  null,
+                "Status":  "MissingOrRejected",
+                "HardwareValidated":  false,
+                "Rejections":  [
+                                   {
+                                       "File":  "C:\\Program Files (x86)\\Common Files\\MVS\\Runtime\\Win64_x64\\MvCameraControl.dll",
+                                       "Error":  "在模块“Microsoft.PowerShell.Security”中找到“Get-AuthenticodeSignature”命令，但无法加载该模块。有关详细信息，请运行“Import-Module Microsoft.PowerShell.Security”。"
+                                   }
+                               ]
+            },
+    "Findings":  [
+                     {
+                         "Name":  ".NET Framework \u003e=4.7.2",
+                         "Passed":  true,
+                         "Evidence":  "533509"
+                     },
+                     {
+                         "Name":  "msvcr100.dll",
+                         "Passed":  true,
+                         "Evidence":  "C:\\Windows\\System32\\msvcr100.dll"
+                     },
+                     {
+                         "Name":  "msvcp100.dll",
+                         "Passed":  true,
+                         "Evidence":  "C:\\Windows\\System32\\msvcp100.dll"
+                     },
+                     {
+                         "Name":  "atl100.dll",
+                         "Passed":  true,
+                         "Evidence":  "C:\\Windows\\System32\\atl100.dll"
+                     },
+                     {
+                         "Name":  "msvcr120.dll",
+                         "Passed":  true,
+                         "Evidence":  "C:\\Windows\\System32\\msvcr120.dll"
+                     },
+                     {
+                         "Name":  "msvcp120.dll",
+                         "Passed":  true,
+                         "Evidence":  "C:\\Windows\\System32\\msvcp120.dll"
+                     },
+                     {
+                         "Name":  "vcruntime140.dll",
+                         "Passed":  true,
+                         "Evidence":  "C:\\Windows\\System32\\vcruntime140.dll"
+                     },
+                     {
+                         "Name":  "vcruntime140_1.dll",
+                         "Passed":  true,
+                         "Evidence":  "C:\\Windows\\System32\\vcruntime140_1.dll"
+                     },
+                     {
+                         "Name":  "msvcp140.dll",
+                         "Passed":  true,
+                         "Evidence":  "C:\\Windows\\System32\\msvcp140.dll"
+                     },
+                     {
+                         "Name":  "vcomp140.dll",
+                         "Passed":  true,
+                         "Evidence":  "C:\\Windows\\System32\\vcomp140.dll"
+                     },
+                     {
+                         "Name":  "MFPlat.dll",
+                         "Passed":  true,
+                         "Evidence":  "C:\\Windows\\System32\\MFPlat.dll"
+                     },
+                     {
+                         "Name":  "VisionPro Core 59.2 registered GAC",
+                         "Passed":  true,
+                         "Evidence":  "C:\\Windows\\Microsoft.NET\\assembly\\GAC_64\\Cognex.VisionPro.Core\\v4.0_59.2.0.0__ef0f902af9dee505\\Cognex.VisionPro.Core.dll"
+                     },
+                     {
+                         "Name":  "NVIDIA x64 driver nvcuda.dll",
+                         "Passed":  true,
+                         "Evidence":  "C:\\Windows\\System32\\nvcuda.dll"
+                     }
+                 ],
+    "Missing":  [
+                    "MVS x64 4.8.x native runtime: signature, dependencies and wrapper exports"
+                ],
+    "AllowMissingDependencies":  false,
+    "Halcon":  {
+                   "RequiredForCurrentABFlow":  false,
+                   "NativeBundled":  false,
+                   "Reason":  "Current MVS/Cognex/OpenCV/Paddle/VPP flow; HALCON legacy features require official runtime and license separately."
+               },
+    "Boundary":  "SDK version/exports/load only. Camera/driver communication, licensing, GPU inference and physical IO require corresponding acceptance."
+}

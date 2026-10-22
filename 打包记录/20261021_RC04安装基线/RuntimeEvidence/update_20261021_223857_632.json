@@ -1,0 +1,5 @@
+﻿{
+    "Status":  "Failed",
+    "Error":  "System.Management.Automation.RuntimeException: Update payload differs: Maintenance\\UpdateSelfTest.txt",
+    "Time":  "2026-10-21T22:38:58.8826201+08:00"
+}

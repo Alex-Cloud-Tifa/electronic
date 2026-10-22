@@ -1,0 +1,143 @@
+ControlType.TitleBar|TitleBar|VisionDection - FrmMainUI.cs [设计] - Microsoft Visual Studio(管理员)
+ControlType.MenuBar|SystemMenuBar|System Menu Bar
+ControlType.MenuItem|Item 1|System
+ControlType.Button|Minimize|Minimize
+ControlType.Button|Restore|Restore
+ControlType.Button|Close|Close
+ControlType.TitleBar|TitleBar|VisionDection - FrmMainUI.cs [设计] - Microsoft Visual Studio(管理员)
+ControlType.MenuBar|MenuBar|菜单栏
+ControlType.MenuItem||文件
+ControlType.MenuItem||编辑
+ControlType.MenuItem||视图
+ControlType.MenuItem||Git
+ControlType.MenuItem||项目
+ControlType.MenuItem||生成
+ControlType.MenuItem||调试
+ControlType.MenuItem||格式
+ControlType.MenuItem||测试
+ControlType.MenuItem||工具
+ControlType.MenuItem||扩展
+ControlType.MenuItem||窗口
+ControlType.MenuItem||帮助
+ControlType.MenuItem||搜索
+ControlType.Text||VisionDection
+ControlType.Button||连接的用户信息
+ControlType.Image||
+ControlType.Button|Minimize|最小化
+ControlType.Button|Restore|Restore
+ControlType.Button|Close|关闭
+ControlType.SplitButton||GitHub Copilot
+ControlType.Button|ActionButton|
+ControlType.Image||
+ControlType.Button|DropDownButton|
+ControlType.Button|Feedback|反馈
+ControlType.Image||
+ControlType.Button|InfoBadge|2 | 管理员
+ControlType.Text||2
+ControlType.Separator||
+ControlType.Text||管理员
+ControlType.Pane||
+ControlType.ToolBar||标准
+ControlType.SplitButton|PART_FocusTarget|向后导航
+ControlType.Button||向前导航
+ControlType.Image||
+ControlType.SplitButton|PART_FocusTarget|新建项目/文件
+ControlType.SplitButton|PART_FocusTarget|打开项目/文件夹/文件
+ControlType.Button||保存 FrmMainUI.cs
+ControlType.Image||
+ControlType.Button||全部保存
+ControlType.Image||
+ControlType.SplitButton|PART_FocusTarget|撤消
+ControlType.Button||
+ControlType.Image||
+ControlType.SplitButton|PART_FocusTarget|重做
+ControlType.Button||
+ControlType.Image||
+ControlType.ComboBox|PART_FocusTarget|解决方案配置
+ControlType.ListItem||Debug
+ControlType.ComboBox|PART_FocusTarget|解决方案平台
+ControlType.ListItem||Any CPU
+ControlType.SplitButton|PART_FocusTarget|VisionApplication
+ControlType.SplitButton|PART_FocusTarget|调试目标
+ControlType.Button||开始执行(不调试)
+ControlType.Image||
+ControlType.SplitButton|PART_FocusTarget|热重载
+ControlType.Button||启动窗口
+ControlType.Image||
+ControlType.Button|Additional Toolbar Items|标准 工具栏选项
+ControlType.ToolBar||布局
+ControlType.Button||对齐到网格
+ControlType.Image||
+ControlType.Button||左对齐
+ControlType.Image||
+ControlType.Button||居中对齐
+ControlType.Image||
+ControlType.Button||右对齐
+ControlType.Image||
+ControlType.Button||顶端对齐
+ControlType.Image||
+ControlType.Button||中间对齐
+ControlType.Image||
+ControlType.Button||底端对齐
+ControlType.Image||
+ControlType.Button||使宽度相同
+ControlType.Image||
+ControlType.Button||使高度相同
+ControlType.Image||
+ControlType.Button||使大小相同
+ControlType.Image||
+ControlType.Button||调整至网格大小
+ControlType.Image||
+ControlType.Button||使水平间距相等
+ControlType.Image||
+ControlType.Button||使垂直间距相等
+ControlType.Image||
+ControlType.Button||置于顶层
+ControlType.Image||
+ControlType.Button||置于底层
+ControlType.Image||
+ControlType.Button|Additional Toolbar Items|布局 工具栏选项
+ControlType.Pane||
+ControlType.Pane||
+ControlType.Tab||
+ControlType.TabItem||FrmMainUI.cs [设计]
+ControlType.TitleBar|Content|FrmMainUI.cs [设计]
+ControlType.Button|PinButton|固定选项卡
+ControlType.Button|HideButton|关闭 (Ctrl+F4)
+ControlType.Pane|D:0:0:{0135AB58-3551-425B-BF24-CF40606AEA54}|VisionApplication\VisionApplication.csproj|e:\jieyawenjian\vb_det\visionapplication\frmmainui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form|FrmMainUI.cs [设计]
+ControlType.Pane||主显示器缩放比例已设置为 125%。      使用 100% 缩放比例重新启动 Visual Studio      帮我决定      
+ControlType.Image||
+ControlType.Hyperlink||使用 100% 缩放比例重新启动 Visual Studio
+ControlType.Hyperlink||帮我决定
+ControlType.Button|HideButton|关闭
+ControlType.Pane||
+ControlType.Pane||FrmMainUI.cs [设计]
+ControlType.Pane|1902346|
+ControlType.Pane|1508900|DesignerFrame
+ControlType.Pane|920152|OverlayControl
+ControlType.Pane|1443216|AdornerWindow
+ControlType.Pane|1181652|ToolStripAdornerWindow
+ControlType.Window|FrmMainUI|FrmMainUI
+ControlType.Pane|splitContainer1|splitContainer1
+ControlType.Pane|Panel1|Panel1
+ControlType.Button|btFunParam|btFunParam
+ControlType.Button|btFunMark|btFunMark
+ControlType.Button|btRedLight_Preview|btRedLight_Preview
+ControlType.Button|btFunRunCont|btFunRunCont
+ControlType.Pane|picLogo|picLogo
+ControlType.Button|btFunSet|btFunSet
+ControlType.Button|btFun_Preview|btFun_Preview
+ControlType.Button|btFunAcqOneImage|btFunAcqOneImage
+ControlType.Button|btFunRunOneTime|btFunRunOneTime
+ControlType.Pane|Panel2|Panel2
+ControlType.Pane|splitContainer3|splitContainer3
+ControlType.Pane|Panel1|Panel1
+ControlType.Pane|splitContainer2|splitContainer2
+ControlType.Pane|Panel1|Panel1
+ControlType.Pane|Panel2|Panel2
+ControlType.Tab|tabControl1|tabControl1
+ControlType.TabItem||相机设置
+ControlType.Text|label63|label63
+ControlType.ComboBox|cbDeviceList|cbDeviceList
+ControlType.Edit|1001|cbDeviceList
+ControlType.List|ListBox|

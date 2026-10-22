@@ -1,0 +1,12 @@
+﻿[
+    {
+        "Test":  "RC05-new-install-strict",
+        "Passed":  true,
+        "Evidence":  "First install completed before a PS5 audit-array parsing issue; own target manifest and all protected hashes now verified"
+    },
+    {
+        "Test":  "RC05-installed-launcher-precheck",
+        "Passed":  true,
+        "Evidence":  true
+    }
+]

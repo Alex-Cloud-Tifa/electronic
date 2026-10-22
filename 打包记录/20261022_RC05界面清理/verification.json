@@ -1,0 +1,302 @@
+{
+  "Release": "RC05",
+  "Version": "2026.10.22.5",
+  "Batch": "E:\\VB_Det_PACK\\20261022_50Series_RC05_Installer",
+  "Delivery": "E:\\VB_Det_PACK\\20261022_50Series_RC05_Installer\\离线交付",
+  "Setup": {
+    "Path": "E:\\VB_Det_PACK\\20261022_50Series_RC05_Installer\\离线交付\\电极帽缺陷检测_Setup.exe",
+    "Bytes": 458827013,
+    "SHA256": "8F62CE0050B4516273E255AD60A1F5F7EA24599C52D9926CCB94A4D7B27DEF26"
+  },
+  "Update": {
+    "Path": "E:\\VB_Det_PACK\\20261022_50Series_RC05_Installer\\离线交付\\RC04_to_RC05.zip",
+    "Bytes": 1934217,
+    "SHA256": "76C35846452A9755BCD03035DE0D576E249AC3E54318B094B434B2DBA7D47CF5",
+    "Changed": [
+      "App\\CommonCls.dll",
+      "App\\PipeChanel.dll",
+      "App\\xbVP_Control.dll",
+      "App\\电极帽缺陷检测.exe",
+      "Maintenance\\UiRemovalAudit.json",
+      "Prerequisites\\GPU50-runtime-lock.json",
+      "Release.json",
+      "安装说明及校验清单.md"
+    ],
+    "Removed": []
+  },
+  "SourceAndBuild": {
+    "Solution": "VisionDection.sln",
+    "Configuration": "Debug/x64",
+    "FullSolutionProjects": [
+      "BJJCZ_Server.exe",
+      "CamDebug.exe",
+      "CommonCls.dll",
+      "LS_UartAssist.exe",
+      "MarkManager.exe",
+      "ParamSet.exe",
+      "PerMang.exe",
+      "PipeChanel.dll",
+      "xbDet.exe",
+      "xbVP_Control.dll",
+      "电极帽缺陷检测.exe"
+    ],
+    "BuildErrors": 0,
+    "FullBuildWarnings": 81,
+    "SameBatchCompilerReferences": [
+      "E:\\jieyawenjian\\VB_Det\\打包记录\\20261022_RC05界面清理\\BuildFinal\\Output\\CommonCls.dll",
+      "E:\\jieyawenjian\\VB_Det\\打包记录\\20261022_RC05界面清理\\BuildFinal\\Output\\PipeChanel.dll",
+      "E:\\jieyawenjian\\VB_Det\\打包记录\\20261022_RC05界面清理\\BuildFinal\\Output\\xbVP_Control.dll"
+    ],
+    "ThreePrincipalProjectBuilds": {
+      "CommonCls": true,
+      "VisionControl": true,
+      "VisionApplication": true
+    },
+    "ChangedInputs": [
+      {
+        "Path": "VisionApplication/FrmMainUI.cs",
+        "BeforeSHA256": "FC791BC1CF5831DC743A3C0E6C7907F0A74147956EC02DFC8DEE25F1E754EDD7",
+        "AfterSHA256": "33EDD258151DAB13F1A7B32329CB1E9497BC544E299017824B64037B27AB5F06"
+      },
+      {
+        "Path": "VisionApplication/FrmMain_Laser.cs",
+        "BeforeSHA256": "AA99F0F81B7EFCF1E4B1AC1A3CF1640B1DA780F4D9F348BF8FEE0D4AE97F78CA",
+        "AfterSHA256": "42AF5086707933676A7F34DD4A5FA0A8D24095C62DADF4758F1D4406BF33F2F2"
+      },
+      {
+        "Path": "VisionApplication/FrmMainUIExtention.cs",
+        "BeforeSHA256": "31933CB5BF777EDDBDECFC11982BB7E922770988138FB76C6D474E68129302C1",
+        "AfterSHA256": "E9C41AA385C4F045CB526D409054016FC4C85DC0F0A7CD3E609990AFC0D5464E"
+      },
+      {
+        "Path": "VisionApplication/FrmMainUI.designer.cs",
+        "BeforeSHA256": "746AF42433AE556C71DE178426D77C07B54E1CD9E92627C0B7A71C37D09C77DF",
+        "AfterSHA256": "853768B112EC1BBEDD8601CBDAA2203A436A218BB8F97DE994F94CDEDA50A9AE"
+      },
+      {
+        "Path": "VisionApplication/FrmMainUI.resx",
+        "BeforeSHA256": "FF1A32F60B051053A0B738F64875AD7A50E6A669B0D001C0A4AF8B0E57A2F2C5",
+        "AfterSHA256": "177D842F32A894DBBD0C16F71611E9FEC87A670C5512E257E6EFAA6F31FE8E2E"
+      },
+      {
+        "Path": "VisionControl/VisionControl.cs",
+        "BeforeSHA256": "7CFED5FD64081D72D6DE788A93160710239B75EBFF9A9C6F159AE33562FFB2D0",
+        "AfterSHA256": "6F7C51AB84F60753DF6FC492CE12CD8C844D9C8C1E0E2BED958FC22FF5D6D016"
+      },
+      {
+        "Path": "VisionApplication/Properties/AssemblyInfo.cs",
+        "BeforeSHA256": "DDA5076734E8E298768C37F513B1B9D46D7B333CFF7655A08C5C4344801B7C29",
+        "AfterSHA256": "F6E4B4E962AF04A6E588A6767AC1329C1D59C6877873B421821FB4D7C92C388F"
+      }
+    ],
+    "RemovedControls": 120,
+    "RemovedExclusiveMethods": 77,
+    "DesignerMethod": "Visual Studio WinForms designer document-outline selection, Edit.Delete and ProjectItem.Save; no text edits to generated Designer code",
+    "ProtectedFiles": 292,
+    "ProtectedHashesUnchanged": true,
+    "SharedBinFiles": 273,
+    "SharedBinFileSetUnchanged": true,
+    "FrozenRC04SnapshotFiles": 1350,
+    "FrozenRC04SnapshotUnchanged": true,
+    "RC05SnapshotMatchesCurrentCode": true
+  },
+  "Assemblies": {
+    "FourDependencies": [
+      {
+        "File": "E:\\jieyawenjian\\VB_Det\\bin\\System.Memory.dll",
+        "AssemblyVersion": "4.0.1.2"
+      },
+      {
+        "File": "E:\\jieyawenjian\\VB_Det\\bin\\System.Runtime.CompilerServices.Unsafe.dll",
+        "AssemblyVersion": "6.0.0.0"
+      },
+      {
+        "File": "E:\\jieyawenjian\\VB_Det\\bin\\System.Buffers.dll",
+        "AssemblyVersion": "4.0.3.0"
+      },
+      {
+        "File": "E:\\jieyawenjian\\VB_Det\\bin\\System.Numerics.Vectors.dll",
+        "AssemblyVersion": "4.1.4.0"
+      },
+      {
+        "File": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261022_RC05界面清理\\BuildFinal\\Output\\System.Memory.dll",
+        "AssemblyVersion": "4.0.1.2"
+      },
+      {
+        "File": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261022_RC05界面清理\\BuildFinal\\Output\\System.Runtime.CompilerServices.Unsafe.dll",
+        "AssemblyVersion": "6.0.0.0"
+      },
+      {
+        "File": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261022_RC05界面清理\\BuildFinal\\Output\\System.Buffers.dll",
+        "AssemblyVersion": "4.0.3.0"
+      },
+      {
+        "File": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261022_RC05界面清理\\BuildFinal\\Output\\System.Numerics.Vectors.dll",
+        "AssemblyVersion": "4.1.4.0"
+      },
+      {
+        "File": "E:\\VB_Det_PACK\\20261022_50Series_RC05_Installer\\Input\\App\\System.Memory.dll",
+        "AssemblyVersion": "4.0.1.2"
+      },
+      {
+        "File": "E:\\VB_Det_PACK\\20261022_50Series_RC05_Installer\\Input\\App\\System.Runtime.CompilerServices.Unsafe.dll",
+        "AssemblyVersion": "6.0.0.0"
+      },
+      {
+        "File": "E:\\VB_Det_PACK\\20261022_50Series_RC05_Installer\\Input\\App\\System.Buffers.dll",
+        "AssemblyVersion": "4.0.3.0"
+      },
+      {
+        "File": "E:\\VB_Det_PACK\\20261022_50Series_RC05_Installer\\Input\\App\\System.Numerics.Vectors.dll",
+        "AssemblyVersion": "4.1.4.0"
+      }
+    ],
+    "PrincipalAssemblies": [
+      {
+        "Name": "CommonCls",
+        "AssemblyVersion": "1.0.0.0",
+        "MainReference": "1.0.0.0"
+      },
+      {
+        "Name": "xbVP_Control",
+        "AssemblyVersion": "1.0.9791.22758",
+        "MainReference": "1.0.9791.22758"
+      },
+      {
+        "Name": "PipeChanel",
+        "AssemblyVersion": "1.0.0.0",
+        "MainReference": "1.0.0.0"
+      }
+    ],
+    "MainFileVersion": "2026.10.22.5",
+    "Configs": "Original bin, final build and staged App binding redirects match"
+  },
+  "StartupUiChecks": 149,
+  "VisionProPayloadChecks": 35,
+  "InstallerAndUpdateTests": [
+    {
+      "Test": "RC05-new-install-strict",
+      "Passed": true,
+      "Evidence": {
+        "ExitCode": 0,
+        "InstallDirectory": "C:\\Program Files\\ElectrodeDet",
+        "AllowMissingDependencies": false
+      }
+    },
+    {
+      "Test": "RC05-installed-launcher-precheck",
+      "Passed": true,
+      "Evidence": true
+    },
+    {
+      "Test": "RC05-installed-independent-GPU-inference",
+      "Passed": true,
+      "Evidence": true
+    },
+    {
+      "Test": "RC05-same-version-repair-strict",
+      "Passed": true,
+      "Evidence": {
+        "ExitCode": 0,
+        "InstallDirectory": "C:\\Program Files\\ElectrodeDet",
+        "AllowMissingDependencies": false
+      }
+    },
+    {
+      "Test": "RC05-new-install-uninstall-preserves-field-data",
+      "Passed": true,
+      "Evidence": true
+    },
+    {
+      "Test": "RC04-baseline-install-strict",
+      "Passed": true,
+      "Evidence": {
+        "ExitCode": 0,
+        "InstallDirectory": "C:\\Program Files\\ElectrodeDet",
+        "AllowMissingDependencies": false
+      }
+    },
+    {
+      "Test": "wrong-base-update-rejected-before-write",
+      "Passed": true,
+      "Evidence": true
+    },
+    {
+      "Test": "tampered-update-rejected-before-write",
+      "Passed": true,
+      "Evidence": true
+    },
+    {
+      "Test": "formal-RC04-to-RC05-customer-entry-upgrade",
+      "Passed": true,
+      "Evidence": {
+        "BackupId": "20261022_130158_e0052d46",
+        "MainSHA256": "B4C25F74201331FDD20E626D030AEC21314B4DA690B487401569DC87F67CCB7E"
+      }
+    },
+    {
+      "Test": "formal-update-rollback-restores-RC04",
+      "Passed": true,
+      "Evidence": true
+    },
+    {
+      "Test": "RC04-patched-to-RC05-full-Setup-overlay-upgrade",
+      "Passed": true,
+      "Evidence": {
+        "ExitCode": 0,
+        "InstallDirectory": "C:\\Program Files\\ElectrodeDet",
+        "AllowMissingDependencies": false
+      }
+    },
+    {
+      "Test": "nonempty-Removed-deletes-obsolete-software-file",
+      "Passed": true,
+      "Evidence": true
+    },
+    {
+      "Test": "Removed-file-rollback-restores-original-hash",
+      "Passed": true,
+      "Evidence": true
+    },
+    {
+      "Test": "mechanism-fixtures-rolled-back-to-formal-RC05",
+      "Passed": true,
+      "Evidence": true
+    },
+    {
+      "Test": "postcheck-failure-automatically-rolls-back",
+      "Passed": true,
+      "Evidence": true
+    },
+    {
+      "Test": "all-original-bin-and-field-protection-hashes-preserved",
+      "Passed": true,
+      "Evidence": true
+    },
+    {
+      "Test": "RC05-final-uninstall-cleans-up-test-installation",
+      "Passed": true,
+      "Evidence": true
+    }
+  ],
+  "ProtectedFilesUnchanged": true,
+  "FrozenRC04InputFiles": 82,
+  "CurrentManagedInputFiles": 83,
+  "KnownBoundary": "GPU diagnostic failed with 0xC0000374 in the Chinese audit installation directory; the same payload/environment passed in default Program Files. Chinese installation paths are not validated/supported by this release.",
+  "FieldAcceptancePending": [
+    "5070 offline whole-machine",
+    "real separate ordinary account",
+    "real camera frames and measurement accuracy",
+    "physical IO/external triggers/light output",
+    "long stability"
+  ],
+  "RuntimeEnvironment": "CUDA12.8/cuDNN9.14 CUDA12 and signed MVS x64 4.8.x requirements retained; no environment installers included in this patch",
+  "FinalArchiveVerification": {
+    "Passed": true,
+    "ChangedPayloadHashesChecked": 8,
+    "TargetManifestChecked": true,
+    "RemovedJsonMatchesPlan": true,
+    "TestOnlyFilesExcluded": true,
+    "DeliveryManifestFilesChecked": 7
+  }
+}

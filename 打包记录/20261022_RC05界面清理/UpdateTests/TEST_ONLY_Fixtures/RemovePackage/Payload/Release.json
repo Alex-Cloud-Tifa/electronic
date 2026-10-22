@@ -1,0 +1,12 @@
+﻿{
+    "SchemaVersion":  1,
+    "ReleaseId":  "RC05_TEST_ONLY_REMOVED",
+    "Version":  "2026.10.22.5",
+    "AppId":  "E38CA144-9F6A-4980-BB09-AC7CB6FB3030",
+    "Architecture":  "x64",
+    "Solution":  "VisionDection.sln",
+    "Configuration":  "Debug/x64",
+    "UpdateSchema":  1,
+    "HalconNativeRequiredForCurrentABFlow":  false,
+    "InitialVppSHA256":  "3DCA97BC8B1FA2EC8161E6CA3013AF6829BAA3D610D7E15D8C25BEE7F1A4A518"
+}

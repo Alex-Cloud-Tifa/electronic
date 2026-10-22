@@ -1,0 +1,92 @@
+        private bool parametersLoaded;
+        private bool businessInitialized;
+        private bool initializingParameterUi = true;
+        private int selectedSecondEdgePolarity;
+        private string businessUnavailableReason = "尚未完成授权和初始化";
+        private readonly Dictionary<Control, bool> startupControlStates = new Dictionary<Control, bool>();
+        private readonly Dictionary<ToolStripItem, bool> startupMenuStates = new Dictionary<ToolStripItem, bool>();
+
+        private void BuildCurrentUI()
+        {
+            initializingParameterUi = true;
+            try
+            {
+                if (vpWin == null)
+                {
+                    // The display shell never loads a VPP, model, camera or serial port.
+                    vpWin = new VisionControl.VisionControl(false);
+                    vpWin.Name = "XB视图";
+                    vpWin.Location = new Point(-2, 6);
+                    splitContainer2.Panel1.Controls.Add(vpWin);
+                    bVPWinAttached = true;
+                }
+                rdBT_Caliper.Checked = true;
+                cmbCLPEdgeLeft.SelectedIndex = 0;
+                ViewLayout();
+            }
+            finally { initializingParameterUi = false; }
+        }
+
+        private static IEnumerable<Control> EnumerateUiControls(Control parent)
+        {
+            foreach (Control child in parent.Controls)
+            {
+                yield return child;
+                foreach (Control descendant in EnumerateUiControls(child)) yield return descendant;
+            }
+        }
+
+        private static IEnumerable<ToolStripItem> EnumerateUiItems(ToolStripItemCollection items)
+        {
+            foreach (ToolStripItem item in items)
+            {
+                yield return item;
+                ToolStripDropDownItem dropDown = item as ToolStripDropDownItem;
+                if (dropDown != null)
+                    foreach (ToolStripItem descendant in EnumerateUiItems(dropDown.DropDownItems)) yield return descendant;
+            }
+        }
+
+        private void SetBusinessControlsEnabled(bool enabled, string reason)
+        {
+            businessUnavailableReason = reason;
+            if (startupControlStates.Count == 0)
+            {
+                foreach (Control control in EnumerateUiControls(this))
+                    if (control is ButtonBase || control is ComboBox || control is NumericUpDown ||
+                        control is TrackBar || control is TextBoxBase || control is TabControl || control == vpWin)
+                        startupControlStates.Add(control, control.Enabled);
+                foreach (ToolStrip strip in EnumerateUiControls(this).OfType<ToolStrip>()
+                    .Concat(components.Components.OfType<ContextMenuStrip>()))
+                    foreach (ToolStripItem item in EnumerateUiItems(strip.Items))
+                        if (!(item is ToolStripStatusLabel) && !(item is ToolStripSeparator))
+                            startupMenuStates[item] = item.Enabled;
+            }
+            foreach (var entry in startupControlStates) entry.Key.Enabled = enabled && entry.Value;
+            foreach (var entry in startupMenuStates) entry.Key.Enabled = enabled && entry.Value;
+            // Registration stays reachable, including after first-password cancellation.
+            ToolStripItem registration = menuManage_authorize;
+            while (registration != null)
+            {
+                registration.Enabled = true;
+                ToolStripDropDown parent = registration.Owner as ToolStripDropDown;
+                registration = parent == null ? null : parent.OwnerItem;
+            }
+            if (!enabled)
+            {
+                toolStripStatus_Engineer.Text = reason;
+                toolStripStatus_Engineer.ForeColor = Color.DarkRed;
+            }
+            else toolStripStatus_Engineer.ForeColor = SystemColors.ControlText;
+        }
+
+        private bool EnsureBusinessReady(string operation)
+        {
+            if (businessInitialized && parametersLoaded && rts.initStatus.bModelRoleCert && rts.iModelRole >= 0)
+                return true;
+            operLog.iEventStatus = -1;
+            operLog.strOperEvent = operation;
+            operLog.strFailReason = businessUnavailableReason;
+            AddLog();
+            return false;
+        }

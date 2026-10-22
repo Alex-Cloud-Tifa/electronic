@@ -1,0 +1,4 @@
+﻿PASS: 83 RC04 release files match SHA256.
+正在检查运行环境，请稍候...
+PASS: CUDA12.8 / cuDNN9.14及MVS原生运行库接口校验通过。记录：C:\ProgramData\ElectrodeDet\Logs\Launcher\launch_20261022_125416_233_2140.json
+

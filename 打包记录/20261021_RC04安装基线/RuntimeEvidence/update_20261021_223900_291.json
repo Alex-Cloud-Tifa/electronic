@@ -1,0 +1,40 @@
+﻿{
+    "State":  "Completed",
+    "BackupId":  "20261021_223902_e736ab43",
+    "BaseReleaseId":  "20261021_50Series_RC04_Installer",
+    "TargetReleaseId":  "RC04_TEST_ONLY_SUCCESS",
+    "TargetManifestSHA256":  "39B19DA97EF198730A46B1145DA54C5585C4A27EEECE26636319196E5E0D7FEF",
+    "Files":  [
+                  {
+                      "RelativePath":  "Maintenance\\UpdateSelfTest.txt",
+                      "Existed":  false,
+                      "SHA256":  null
+                  },
+                  {
+                      "RelativePath":  "Release.json",
+                      "Existed":  true,
+                      "SHA256":  "F8A3AFADF565949290A1A9E2B52FA986157006CB83774606578296A0D2F50508"
+                  },
+                  {
+                      "RelativePath":  "payload-manifest.csv",
+                      "Existed":  true,
+                      "SHA256":  "17E45CD66C0566D5E04CEC82C088B97CF61E3817B56C3FD2269F03924DAB64E0"
+                  },
+                  {
+                      "RelativePath":  "payload-manifest.sha256",
+                      "Existed":  true,
+                      "SHA256":  "4AAABD2D8433BF580D2BF6A38140D3A4F28C8EE630326726AE0E070CF580CB73"
+                  },
+                  {
+                      "RelativePath":  "RuntimePaths.json",
+                      "Existed":  true,
+                      "SHA256":  "FA40802D7DC74B6ED4908DDBF975AF0B7CC6018764E5F5D0A31E19DC5F298BB2"
+                  },
+                  {
+                      "RelativePath":  "RuntimePaths.json.bak",
+                      "Existed":  true,
+                      "SHA256":  "FA40802D7DC74B6ED4908DDBF975AF0B7CC6018764E5F5D0A31E19DC5F298BB2"
+                  }
+              ],
+    "Time":  "2026-10-21T22:39:02.6786744+08:00"
+}

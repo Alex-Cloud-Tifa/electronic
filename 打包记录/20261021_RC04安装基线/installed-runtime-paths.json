@@ -1,0 +1,9 @@
+{
+  "SchemaVersion": 2,
+  "CudaRoot": "D:\\NVIDIAGPU",
+  "CudnnBin": "C:\\Program Files\\NVIDIA\\CUDNN\\v9.14\\bin\\12.9",
+  "MvsBin": "C:\\Program Files (x86)\\Common Files\\MVS\\Runtime\\Win64_x64",
+  "MvsVersion": "4.8.0.3",
+  "MvsSHA256": "8E4A875D0D0CBE38A4226A58E85D21C7100546DB27EB5472C914E568B8A78456",
+  "LogDirectory": "C:\\ProgramData\\ElectrodeDet\\Logs\\Launcher"
+}

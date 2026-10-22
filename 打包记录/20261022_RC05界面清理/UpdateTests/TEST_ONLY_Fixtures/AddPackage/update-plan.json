@@ -1,0 +1,14 @@
+﻿{
+    "SchemaVersion":  1,
+    "BaseReleaseId":  "20261022_50Series_RC05_Installer",
+    "TargetReleaseId":  "RC05_TEST_ONLY_WITH_OBSOLETE",
+    "BaseManifestSHA256":  "2539334BE75F181607567E11F4CEB93B5374057DFAFCAA0C268FC5F94C4E5734",
+    "TargetManifestSHA256":  "F6897BBFF4D000CBE0B7F21511988B4E6E7A684B4BC8F225B8B827D75ECC6F54",
+    "Changed":  [
+                    "Maintenance\\TEST_ONLY_ObsoleteUI.txt",
+                    "Release.json"
+                ],
+    "Removed":  [
+
+                ]
+}

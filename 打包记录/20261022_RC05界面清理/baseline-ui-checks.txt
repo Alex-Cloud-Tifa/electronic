@@ -1,0 +1,4 @@
+Designer pages=tabPageCam,tabPageBase,tabPageFindLine,tabPageEdge,tabPageCalib
+RC04 constructor pages=tabPageCam,tabPageFindLine,tabPageEdge,tabPageCalib
+PASS old PMA numeric page has no displayed entry after the existing constructor
+PMA object slots=Cognex.VisionPro.PMAlign.CogPMAlignEditV2[]

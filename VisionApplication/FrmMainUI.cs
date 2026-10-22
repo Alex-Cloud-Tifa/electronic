@@ -1,4 +1,4 @@
- 
+﻿ 
 using Cognex.VisionPro.Blob;
 using Cognex.VisionPro.CalibFix;
 using Cognex.VisionPro.Caliper;
@@ -50,7 +50,7 @@ namespace VisionApplication
         private const string authorizationManagerMac = "345A60F4B131"; // 授权端物理主机
         // 2. 字段 - UI相关
         private Frm_Welcome fw;                                 // 欢迎窗体对象，用于显示启动进度
-        private Protect mPasswordFile = new Protect(ApplicationPaths.AuthorizationFile);  // 授权文件保护类
+        private Protect mPasswordFile;  // 授权文件保护类
 
         // 3. 字段 - 核心业务对象
         private CUserParam cup = new CUserParam();              // 用户配置参数
@@ -186,13 +186,6 @@ namespace VisionApplication
         private bool ioFeedbackOutputInProgress = false;
         private int manualSingleRunActive = 0;
         private long ioFeedbackCycleId = 0;
-        private PMAlignParam pmaParam = new PMAlignParam();     // PMAlign参数
-        private double[] dCalibPoint = new double[36];          // 标定点数据（图像坐标+物理坐标）
-        private double[] dCalibPointIm = new double[18];        // 图像坐标（9点）
-        private double[] dCalibPointLaser = new double[18];     // 激光坐标（9点）
-        private calibBlobParam cbp = new calibBlobParam();      // Blob标定参数
-        private CalibRes cr = new CalibRes();                   // 标定计算结果
-        private int featurePointNum = 9;                        // 特征点数量
         private LoadingForm loadingForm;                        // 加载提示窗体
         private int iEntIndex = -1;                             // 实体索引
 
@@ -216,10 +209,103 @@ namespace VisionApplication
             DisableUnusedCameraControls();
             hIKVisionCamera.CameraDiagnostic += detail => LogCameraConnection("相机SDK", false, detail);
             InitializeIOFeedbackMenu();
-            tabControl1.TabPages.Remove(tabPageBase); // 主界面不显示未使用的模板匹配参数页
-            ApplicationPaths.PrepareMachineData();
-            InitUserParam(); 
+            BuildCurrentUI();
+            SetBusinessControlsEnabled(false, "未授权，请通过管理菜单进行软件授权。"); 
         }
+
+        private bool parametersLoaded;
+        private bool businessInitialized;
+        private bool initializingParameterUi = true;
+        private int selectedSecondEdgePolarity;
+        private string businessUnavailableReason = "尚未完成授权和初始化";
+        private readonly Dictionary<Control, bool> startupControlStates = new Dictionary<Control, bool>();
+        private readonly Dictionary<ToolStripItem, bool> startupMenuStates = new Dictionary<ToolStripItem, bool>();
+
+        private void BuildCurrentUI()
+        {
+            initializingParameterUi = true;
+            try
+            {
+                if (vpWin == null)
+                {
+                    // The display shell never loads a VPP, model, camera or serial port.
+                    vpWin = new VisionControl.VisionControl(false);
+                    vpWin.Name = "XB视图";
+                    vpWin.Location = new Point(-2, 6);
+                    splitContainer2.Panel1.Controls.Add(vpWin);
+                    bVPWinAttached = true;
+                }
+                rdBT_Caliper.Checked = true;
+                cmbCLPEdgeLeft.SelectedIndex = 0;
+                ViewLayout();
+            }
+            finally { initializingParameterUi = false; }
+        }
+
+        private static IEnumerable<Control> EnumerateUiControls(Control parent)
+        {
+            foreach (Control child in parent.Controls)
+            {
+                yield return child;
+                foreach (Control descendant in EnumerateUiControls(child)) yield return descendant;
+            }
+        }
+
+        private static IEnumerable<ToolStripItem> EnumerateUiItems(ToolStripItemCollection items)
+        {
+            foreach (ToolStripItem item in items)
+            {
+                yield return item;
+                ToolStripDropDownItem dropDown = item as ToolStripDropDownItem;
+                if (dropDown != null)
+                    foreach (ToolStripItem descendant in EnumerateUiItems(dropDown.DropDownItems)) yield return descendant;
+            }
+        }
+
+        private void SetBusinessControlsEnabled(bool enabled, string reason)
+        {
+            businessUnavailableReason = reason;
+            if (startupControlStates.Count == 0)
+            {
+                foreach (Control control in EnumerateUiControls(this))
+                    if (control is ButtonBase || control is ComboBox || control is NumericUpDown ||
+                        control is TrackBar || control is TextBoxBase || control is TabControl || control == vpWin)
+                        startupControlStates.Add(control, control.Enabled);
+                foreach (ToolStrip strip in EnumerateUiControls(this).OfType<ToolStrip>()
+                    .Concat(components.Components.OfType<ContextMenuStrip>()))
+                    foreach (ToolStripItem item in EnumerateUiItems(strip.Items))
+                        if (!(item is ToolStripStatusLabel) && !(item is ToolStripSeparator))
+                            startupMenuStates[item] = item.Enabled;
+            }
+            foreach (var entry in startupControlStates) entry.Key.Enabled = enabled && entry.Value;
+            foreach (var entry in startupMenuStates) entry.Key.Enabled = enabled && entry.Value;
+            // Registration stays reachable, including after first-password cancellation.
+            ToolStripItem registration = menuManage_authorize;
+            while (registration != null)
+            {
+                registration.Enabled = true;
+                ToolStripDropDown parent = registration.Owner as ToolStripDropDown;
+                registration = parent == null ? null : parent.OwnerItem;
+            }
+            if (!enabled)
+            {
+                toolStripStatus_Engineer.Text = reason;
+                toolStripStatus_Engineer.ForeColor = Color.DarkRed;
+            }
+            else toolStripStatus_Engineer.ForeColor = SystemColors.ControlText;
+        }
+
+        private bool EnsureBusinessReady(string operation)
+        {
+            if (businessInitialized && parametersLoaded && rts.initStatus.bModelRoleCert && rts.iModelRole >= 0)
+                return true;
+            operLog.iEventStatus = -1;
+            operLog.strOperEvent = operation;
+            operLog.strFailReason = businessUnavailableReason;
+            AddLog();
+            return false;
+        }
+
 
         private void InitializeIOFeedbackMenu()
         {
@@ -234,6 +320,8 @@ namespace VisionApplication
         //保存用户参数
         private void SaveUserParam()
         {
+            if (!parametersLoaded) return;
+
             if (userParameterSaveBlocked) return;
             try
             {
@@ -338,12 +426,7 @@ namespace VisionApplication
             {
                 try
                 {
-                    if (bReLoad)
-                    {
-                        vpWin.ReLoadVisionControl(strVPPFile);
-                    }
-                    else
-                        this.vpWin = new VisionControl.VisionControl(strVPPFile);
+                    vpWin.ReLoadVisionControl(strVPPFile);
                    
                     rts.initStatus.iVPPStatus = vpWin.mInitError; //vpp文件初始化错误代码
                                                                   //    vpWin.cdl = cdl;
@@ -400,7 +483,7 @@ namespace VisionApplication
             {
                 WriteStartupLog("[VPP] load failed; file not found");
 
-                this.vpWin = new VisionControl.VisionControl();
+                // Keep the existing display shell when the VPP is missing.
                 
                 if(cup.p_VPPRTP.bVisionInfer)
                 {
@@ -421,7 +504,6 @@ namespace VisionApplication
                 else if(cup.p_VPPRTP.bDeepInfer)
                 {
                     
-                    this.splitContainer2.Panel1.Controls.Add(this.vpWin);
                     /*this.vpWin.Dock = DockStyle.Fill;
                     this.vpWin.BringToFront();*/
 
@@ -442,7 +524,7 @@ namespace VisionApplication
             acqFIFO.CogFlipRotateImInit();
         }
         //初始化VisionControl
-        private void InitVisionControl()
+        private bool InitVisionControl()
         {
             WriteStartupLog("[VisionControl] init start");
             try
@@ -479,11 +561,13 @@ namespace VisionApplication
                 // 订阅 AcqFIFO 错误事件
                 acqFIFO.ErrorOccurred += OnAcqFIFOError;
                 WriteStartupLog("[VisionControl] init completed");
+                return true;
             }
             catch (Exception ex)
             {
                 operLog.iEventStatus = -1;
-                WriteStartupLog("[VisionControl] init failed; exception=" + ex.GetType().FullName + ": " + ex.Message);
+                WriteStartupLog("[VisionControl] init failed; exception=" + ex);
+                return false;
             }
            
         }
@@ -1649,6 +1733,8 @@ namespace VisionApplication
         /// </summary>
         private bool TryConnectCameras(string operation)
         {
+            if (!EnsureBusinessReady(operation)) return false;
+
             lock (_cameraConnectionSync)
             {
                 if (_cameraConnectionInProgress)
@@ -3327,21 +3413,38 @@ namespace VisionApplication
         bool bLoadLaser = false;
         private void FrmMainUI_Load(object sender, EventArgs e)
         {
-
+            // BuildCurrentUI has already completed in the constructor, before any authorization IO.
             UIStartThread = new Thread(StartWelcome);
             UIStartThread.Start();
-            while (iProcess < 10)
+            while (iProcess < 10) Thread.Sleep(20);
+            try
             {
-                Thread.Sleep(20);
-            }
-            iProcess = 10;
-            fw.SetProgress(10, "正在进行机器合法性验证");
-            RoleCheck(); //授权用户验证
+                fw.SetProgress(10, "正在进行机器合法性验证");
+                RoleCheck();
+                if (!rts.initStatus.bModelRoleCert || rts.iModelRole < 0)
+                {
+                    SetBusinessControlsEnabled(false, "未授权或授权已过期，请通过管理菜单进行软件授权。");
+                    return;
+                }
+                if (!EnsureInitialPasswords())
+                {
+                    SetBusinessControlsEnabled(false, "首次密码设置未完成，请完成设置后重启软件。");
+                    return;
+                }
 
-            bool bSucc = true;
-            if (rts.initStatus.bModelRoleCert && EnsureInitialPasswords())  // 授权及首次密码设置完成后初始化
-            { 
-                 
+                fw.SetProgress(15, "正在加载用户参数");
+                ApplicationPaths.PrepareMachineData();
+                int authorizedRole = rts.iModelRole;
+                InitUserParam();
+                // Historical RTS data must never replace this startup's validated authorization.
+                rts.iModelRole = authorizedRole;
+                rts.initStatus.bModelRoleCert = true;
+                rts.initStatus.bVPPInit = false;
+                rts.initStatus.bDLModelInit = false;
+                cup.p_VPPRTP.iXBType = 1;
+                parametersLoaded = true;
+                if (userParameterSaveBlocked) throw new InvalidOperationException("用户参数文件异常，初始化已停止。");
+
                 iProcess = 20;
                 fw.SetProgress(20, "正在加载深度推理环境");
                 rts.initStatus.bDLModelInit = false;
@@ -3361,82 +3464,56 @@ namespace VisionApplication
 
                 iProcess = 30;
                 fw.SetProgress(30, "正在加载机器视觉环境");
-                LoadVPFile(false);            //VP控件初始化，加载VPP文件和VisionControl控件
-
-                iProcess = 40;
-                fw.SetProgress(40, "正在加载硬件驱动"); 
-
+                LoadVPFile(false);
                 iProcess = 50;
                 fw.SetProgress(50, "正在搜索并初始化相机");
-                SearchCam();   // 搜搜相机数量                //
-                if (cup.p_RTSP.bAutoConnCam) InitCam();      //
-
+                SearchCam();
+                if (cup.p_RTSP.bAutoConnCam) InitCam();
                 if (cup.p_VPPRTP.bDeepInfer && rts.initStatus.bDLModelInit)
                 {
-                    iProcess = 55;
                     fw.SetProgress(55, "正在预热深度推理");
                     WarmupDL();
                 }
-
                 iProcess = 60;
                 fw.SetProgress(60, "正在搜索并初始化串口");
-                if (cup.p_RTSP.bAutoConnSerial) InitSerial();             //串口初始化
-                InitTimer(); //IO口状态刷新                                                  //    fw.SetProgress(90, "正在初始化算法");
-
-                if (cup.p_VPPRTP.bDeepInfer || rts.initStatus.bVPPInit)
-                {
-                    InitVisionControl(); 
-                }
-                if (!bSucc)
-                {
-                    operLog.iEventStatus = -1;
-                    operLog.strOperEvent = "设置流程参数";
-                    AddLog();
-                } 
-                 
+                if (cup.p_RTSP.bAutoConnSerial) InitSerial();
+                InitTimer();
+                bool visionControlReady = (cup.p_VPPRTP.bDeepInfer || rts.initStatus.bVPPInit) && InitVisionControl();
                 iProcess = 70;
                 fw.SetProgress(70, "正在进行历史数据加载");
-                InitRecord();       //初始化路径
-                InitLocalFile();    //加载回放数据                            //  bSucc = vpWin.SetDiagParam(cup);
-
+                InitRecord();
+                InitLocalFile();
                 iProcess = 80;
                 fw.SetProgress(80, "正在检查初始化状态");
                 btFunSet.Visible = cup.p_VPPRTP.bVisionInfer;
-
-
-                InitCheckStatus(); 
-                iProcess = 90;
-                fw.SetProgress(90, "正在启动相机采集");
+                InitCheckStatus();
+                businessInitialized = visionControlReady && (cup.p_VPPRTP.bVisionInfer
+                    ? rts.initStatus.bVPPInit : cup.p_VPPRTP.bDeepInfer && rts.initStatus.bDLModelInit);
+                if (!businessInitialized)
+                    throw new InvalidOperationException("当前检测模式初始化失败，请检查VPP、模型及启动日志。");
+                SetBusinessControlsEnabled(true, "");
+                fw.SetProgress(95, "正在加载界面参数");
+                InitParamUI();
                 if (cup.p_RTSP.bAutoConnCam) StartGrab();
-                
-          //      vpWin.iModelRole = rts.iModelRole; 
-
-                fw.SetProgress(95, "UI初始化");
-                InitParamUI();  //必要的参数初始化 
-                // 生产环境关闭模拟触发入口
-                // InitIOSimulateTriggerUI();
-
-                //  runonetime(); // 启动默认运行一次  2024年7月22日，处理运行初始化界面 
-                 
-
-                this.Visible = true;
-                this.Show();
-                iProcess = 100;
-                Thread.Sleep(20);
                 InitAddLog();
             }
-            else
+            catch (Exception ex)
             {
-                rts.initStatus.bModelRoleCert = false;
-                // 生产环境关闭模拟触发入口
-                // InitIOSimulateTriggerUI();
-
+                businessInitialized = false;
+                SetBusinessControlsEnabled(false, "初始化失败：" + ex.Message);
+                operLog.iEventStatus = -1;
+                operLog.strOperEvent = "启动初始化";
+                operLog.strFailReason = ex.ToString();
+                AddLog();
             }
-            fw.Close();
-            this.WindowState = FormWindowState.Maximized;
-            bLoadFinish = true;
-            timer1.Enabled = true;
-
+            finally
+            {
+                iProcess = 100;
+                if (fw != null) fw.Close();
+                WindowState = FormWindowState.Maximized;
+                bLoadFinish = true;
+                timer1.Enabled = true;
+            }
         }
         // 模拟触发入口已关闭，保留空方法避免后续误接入
         private void InitIOSimulateTriggerUI()
@@ -3476,6 +3553,13 @@ namespace VisionApplication
      
         private async void FrmMainUI_FormClosing(object sender, FormClosingEventArgs e)
         {
+            if (!parametersLoaded)
+            {
+                timer1.Stop();
+                if (vpWin != null) vpWin.Close(false);
+                return;
+            }
+
             if (closingAfterLogDrain) return;
             if (logDrainInProgress) { e.Cancel = true; return; }
            
@@ -3556,6 +3640,8 @@ namespace VisionApplication
         //采集停止采集
         private void menuCam_Cap_Click(object sender, EventArgs e)
         {
+            if (!EnsureBusinessReady("功能操作")) return;
+
             if (!vpWin.bMainTaskFinished)
             {
                 operLog.iEventStatus = -1;
@@ -3578,6 +3664,8 @@ namespace VisionApplication
         //重新连接相机
         private void toolBt_Cam_Click(object sender, EventArgs e)
         {
+            if (!EnsureBusinessReady("功能操作")) return;
+
             if (rts.onLS.bTrigg)
             {
                 operLog.iEventStatus = -1;
@@ -3614,6 +3702,8 @@ namespace VisionApplication
        
         private void btFun_Click(object sender, EventArgs e)
         {
+            if (!EnsureBusinessReady("功能操作")) return;
+
             //未登录，禁止操作
             if (rts.iModelRole < 0)
             {
@@ -3889,6 +3979,8 @@ namespace VisionApplication
 
         private void toolBt_Preview_Click(object sender, EventArgs e)
         {
+            if (!EnsureBusinessReady("功能操作")) return;
+
             if (rts.iModelRole < 0)
             {
                 operLog.iEventStatus = -1;
@@ -5771,6 +5863,7 @@ namespace VisionApplication
         private void timer1_Tick(object sender, EventArgs e)
         {
             ScheduleLogUi();
+            if (!businessInitialized) return;
             QueueStatisticsSnapshot(false);
             if (iProcess < 100 || vpWin == null)
                 return;
@@ -6320,6 +6413,11 @@ namespace VisionApplication
 
         private void menuManage_authorize_Click(object sender, EventArgs e)
         {
+            if (mPasswordFile == null)
+            {
+                RoleCheck();
+                if (mPasswordFile == null) return;
+            }
             FrmExpiration fe = new FrmExpiration(mPasswordFile, rts.iModelRole);
             if(fe.ShowDialog()==DialogResult.OK)
             {
@@ -6332,7 +6430,9 @@ namespace VisionApplication
             operLog.strFailReason = rts.iModelRole.ToString();
             AddLog();
         
-            TipInfo();
+            SetBusinessControlsEnabled(businessInitialized && rts.initStatus.bModelRoleCert && rts.iModelRole >= 0,
+                "授权状态已变更，请完成首次密码设置并重启软件。");
+            if (parametersLoaded) TipInfo();
         }
 
         private void menuTask_PreView_Click(object sender, EventArgs e)
@@ -6574,6 +6674,8 @@ namespace VisionApplication
 
         private void QueueStatisticsSnapshot(bool force)
         {
+            if (!parametersLoaded) return;
+
             lock (detectionStatisticsSync)
             {
                 if (!force && (!statisticsDirty || (DateTime.Now - lastStatisticsSave).TotalSeconds < 30)) return;
@@ -6702,6 +6804,8 @@ namespace VisionApplication
 
         private void InitSerial()
         {
+            if (!parametersLoaded || !rts.initStatus.bModelRoleCert || rts.iModelRole < 0) return;
+
             RegisterIOReceive();
 
             // 获取可用串口列表
@@ -7221,6 +7325,8 @@ namespace VisionApplication
 
         private void ExeIOTrig(int TrigType)
         {
+            if (!EnsureBusinessReady("功能操作")) return;
+
             //未登录，禁止操作
             if (rts.iModelRole < 0)
             {
@@ -7355,6 +7461,8 @@ namespace VisionApplication
 
         private void PeviewOneImage()
         {
+            if (!EnsureBusinessReady("功能操作")) return;
+
             if (!bRunCondiction(0))
                 return;
 
@@ -7665,6 +7773,8 @@ namespace VisionApplication
 
         private void RunContinue(int StartOrStop)
         {
+            if (!EnsureBusinessReady("功能操作")) return;
+
             if (vpWin.bMainTaskFinished)
             {
                 StartRun();
@@ -7923,6 +8033,8 @@ namespace VisionApplication
         }
         public void RunCont()
         {
+            if (!EnsureBusinessReady("功能操作")) return;
+
             if (vpWin.RunCont())
             {
                 /*if (rts.onLS.bTrigg)
@@ -8126,92 +8238,13 @@ namespace VisionApplication
         bool b9PointEdit = false;
           CogCalibNPointToNPointEditV2 calibEditV2;  // 9点标定编辑控件
        // CogCalibNPointToNPointTool  NPointV2;
-        private void bt9PointParam_Click(object sender, EventArgs e)
-        {
-            // 1. 检查任务状态
-            if (vpWin._iTaskType != 5 && !vpWin.bMainTaskFinished)
-            {
-                operLog.iEventStatus = -1;
-                operLog.strOperEvent = "9点标定高级设置";
-                operLog.strFailReason = "当前任务没有结束";
-                AddLog();
-                ShowCurrentTaskNotFinishedWarning();
-                return;
-            }
-            if (rts.iModelRole < 3)
-            {
-                operLog.iEventStatus = -1;
-                operLog.strOperEvent = "模板定位";
-                operLog.strFailReason = "用户权限不够";
-                AddLog();
-                return;
-            }
-            // 2. 切换编辑模式
-            b9PointEdit = !b9PointEdit;
 
-            if (b9PointEdit)
-            {
-                // ---- 进入编辑模式 ----
-                iTmpType = vpWin._iTaskType;
-
-                // 创建 9 点标定编辑控件
-                calibEditV2 = new CogCalibNPointToNPointEditV2();
-                calibEditV2.Subject = vpWin._NpointCalibTool;   // 假设 vpWin 中公开了 9 点标定工具
-
-                // 添加到容器
-                splitContainer2.Panel1.Controls.Add(calibEditV2);
-                calibEditV2.Dock = DockStyle.Fill;
-
-                // 隐藏 VP 视图
-                vpWin.Visible = false;
-                bVPPParamChanged = true;
-
-                // 更新状态
-                vpWin._iTaskType = 5;
-                vpWin.bEnableActivate = false;
-                vpWin.bMainTaskFinished = false;
-
-                ((Button)sender).FlatStyle = FlatStyle.Flat;
-
-                operLog.iEventStatus = 0;
-                operLog.strOperEvent = "进入9点标定编辑模式";
-                AddLog();
-            }
-            else
-            {
-                // ---- 退出编辑模式 ----
-                // 将修改写回 VP
-                if (vpWin.setNpointCalibTool(calibEditV2.Subject,iJobIndex))  // 假设 vpWin 有 setCalibTool 方法
-                {
-                    operLog.iEventStatus = 0;
-                    operLog.strOperEvent = "9点标定参数已更新";
-                }
-                else
-                {
-                    operLog.iEventStatus = -1;
-                    operLog.strOperEvent = "9点标定参数写回失败";
-                    operLog.strFailReason = vpWin.strErrInfo?[0] ?? "未知错误";
-                }
-
-                // 移除编辑控件
-                splitContainer2.Panel1.Controls.Remove(calibEditV2);
-                calibEditV2.Dispose();
-                bVPPParamChanged = true;
-                // 恢复状态
-                vpWin._iTaskType = iTmpType;
-                vpWin.bEnableActivate = true;
-                vpWin.bMainTaskFinished = true;
-                vpWin.Visible = true;
-
-                ((Button)sender).FlatStyle = FlatStyle.Popup;
-
-                AddLog();
-            }
-        }
  
 
         private void tabControl1_Selecting(object sender, TabControlCancelEventArgs e)
         {
+            if (!businessInitialized || vpWin == null) { e.Cancel = true; return; }
+
             if (rts.onLS.bTrigg)
             {
                 operLog.iEventStatus = -1;
@@ -8751,20 +8784,9 @@ namespace VisionApplication
         }
           
         calipParam clp = new calipParam();
-        private void btGetCalipEdgeParam_Click(object sender, EventArgs e)
-        {
-            vpWin.GetCLPParam(ref clp, iJobIndex, cmbCLPEdgeLeft.SelectedIndex == 0);
 
-            UpdateUIFromCLPParam();
-        }
 
-        private void btSetCLPEdgeParam_Click(object sender, EventArgs e)
-        {
-            UpdateCLPParamFromUI();
 
-            vpWin.SetCLPParam(clp, iJobIndex, cmbCLPEdgeLeft.SelectedIndex == 0);
-
-        }
 
 
         private void UpdateUIFromCLPParam()
@@ -8784,110 +8806,11 @@ namespace VisionApplication
 
         private CogCaliperEditV2 clpV2 = new CogCaliperEditV2();
         bool bCalipEdit = false;
-        private void btEdgeParam_Click(object sender, EventArgs e)
-        {
-            {
-                if (vpWin._iTaskType != 5 && !vpWin.bMainTaskFinished)
-                {
-                    operLog.iEventStatus = -1;
-                    operLog.strOperEvent = "卡尺测量";
-                    operLog.strFailReason = "当前任务未结束";
-                    AddLog();
-                    return;
-                }
-                if (rts.iModelRole < 3)
-                {
-                    operLog.iEventStatus = -1;
-                    operLog.strOperEvent = "卡尺测量";
-                    operLog.strFailReason = "用户权限不够";
-                    AddLog();
-                    return;
-                }
-
-                if (rts.initStatus.iVPPStatus != 0)
-                {
-                    operLog.iEventStatus = -1;
-                    operLog.strOperEvent = "卡尺测量";
-                    operLog.strFailReason = "流程文件初始化失败";
-                    return;
-                }
-                operLog.strOperEvent = "卡尺测量";
+ 
 
 
-                bCalipEdit = !bCalipEdit;
-                if (bCalipEdit)
-                {
-                    iTmpType = vpWin._iTaskType;
-                    clpV2 = new CogCaliperEditV2();
-                    clpV2.Subject = vpWin.getCLPEdge(iJobIndex, cmbCLPEdgeLeft.SelectedIndex == 0);  //2026年6月14日 需要修改第二个参数
-                    splitContainer2.Panel1.Controls.Add(clpV2);
-                    clpV2.Dock = DockStyle.Fill;
-
-                    //     pmaV2 = new CogPMAlignEditV2();
-                    //  pmaV2.Subject = vpWin._pmaMT;
-                    //  splitContainer3.Panel1.Controls.Add(pmaV2);
-                    //   pmaV2.Dock = DockStyle.Fill;
-                    vpWin.Visible = false;
-                    bVPPParamChanged = true;
 
 
-                    vpWin._iTaskType = 5;
-                    operLog.iEventStatus = 0;
-                    ((Button)sender).FlatStyle = FlatStyle.Flat;
-                    vpWin.bMainTaskFinished = false;
-                }
-                else
-                {
-                    vpWin.setCLPEdge(clpV2.Subject, iJobIndex, cmbCLPEdgeLeft.SelectedIndex == 0); //2026年6月14日 需要修改第三个参数
-                    splitContainer2.Panel1.Controls.Remove(clpV2);
-                    clpV2.Dispose();
-                    /*  vpWin.setPMA(pmaV2.Subject);
-                      splitContainer3.Panel1.Controls.Remove(pmaV2);
-                      pmaV2.Dispose();*/
-
-
-                    vpWin._iTaskType = iTmpType;
-                    ((Button)sender).FlatStyle = FlatStyle.Popup;
-                    vpWin.bMainTaskFinished = true;
-
-                    vpWin.Visible = true;
-
-                }
-
-            }
-        } 
-
-        private void btMeasEdge_Click(object sender, EventArgs e)
-        {
-            try
-            {
-                int index = cmbCLPEdgeInd.SelectedIndex + 1;
-                if (index < 1 || index > 2)
-                {
-                    MessageBox.Show("请选择定位边缘");
-                    return;
-                }
-                vpWin.SetFindLineSearchRegion(iJobIndex, index, 1);
-                bVPPParamChanged = true;
-            }
-            catch { }
-        }
-
-        private void btMeasEdgeExtra_Click(object sender, EventArgs e)
-        {
-            try
-            {
-                int index = cmbCLPEdgeInd.SelectedIndex + 1;
-                if (index < 1 || index > 2)
-                {
-                    MessageBox.Show("请选择定位边缘");
-                    return;
-                }
-                vpWin.GetFindLineSearchRes(iJobIndex, index, cup.p_VPPRTP.iXBType);
-                bVPPParamChanged = true;
-            }
-            catch { }
-        }
 
         private void menuTask_VisionInfer_Click_1(object sender, EventArgs e)
         {
@@ -8906,6 +8829,8 @@ namespace VisionApplication
         /// <param name="bToVisionInfer">true: 切换到视觉推理；false: 切换到深度推理</param>
         private void SwitchInferenceModel(bool bToVisionInfer)
         {
+            if (!EnsureBusinessReady("功能操作")) return;
+
             // 1. 检查当前任务是否允许切换（如连续运行、预览等）
             if (vpWin != null && !vpWin.bMainTaskFinished)
             {
@@ -9028,38 +8953,7 @@ namespace VisionApplication
 
       
 
-        private void btSaveVPP_Click(object sender, EventArgs e)
-        {
-            if (bVPPParamChanged)
-            {
-                try
-                {
-                    int saveResult = vpWin.SaveVPP();
-                    if (saveResult == 0)
-                    {
-                        operLog.iEventStatus = 0;
-                        operLog.strOperEvent = "保存VPP文件";
-                        operLog.strFailReason = $"已保存到 {cup.p_Paf.strVPPFilePath}";
-                        AddLog();
-                        bVPPParamChanged = false;   // 重置标志
-                    }
-                    else
-                    {
-                        operLog.iEventStatus = -1;
-                        operLog.strOperEvent = "保存VPP文件";
-                        operLog.strFailReason = $"保存失败，错误码：{saveResult}";
-                        AddLog();
-                    }
-                }
-                catch (Exception ex)
-                {
-                    operLog.iEventStatus = -1;
-                    operLog.strOperEvent = "保存VPP文件";
-                    operLog.strFailReason = ex.Message;
-                    AddLog();
-                }
-            }
-        }
+
          
 
         private void timerIOIn_Tick(object sender, EventArgs e)
@@ -9076,6 +8970,8 @@ namespace VisionApplication
         //->LaserMarkAfterVisionDet()->UpdateUIExe()
         public void RunOneTimeThread()
         {
+            if (!EnsureBusinessReady("运行检测")) return;
+
             int selectedJobIndex = iJobIndex;
             if (selectedJobIndex >= 0 && selectedJobIndex < maxCameraNum)
             {
@@ -9206,6 +9102,8 @@ namespace VisionApplication
         /// <param name="syncMode">true: 同步执行所有启用工位；false: 仅执行当前选中的工位</param>
         private void RunOneTimeThread(bool syncMode)
         {
+            if (!EnsureBusinessReady("运行检测")) return;
+
             // 1. 确定需要执行的工位列表
             List<int> jobIndices = new List<int>();
             if (syncMode)
@@ -9404,6 +9302,8 @@ namespace VisionApplication
   
         public void RunContinuousThread()
         {
+            if (!EnsureBusinessReady("功能操作")) return;
+
             int selectedJobIndex = iJobIndex;
             if (selectedJobIndex < 0 || selectedJobIndex >= maxCameraNum)
                 return;

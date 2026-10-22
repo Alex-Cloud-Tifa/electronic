@@ -1,0 +1,106 @@
+﻿[
+    {
+        "Test":  "RC05-new-install-strict",
+        "Passed":  true,
+        "Evidence":  {
+                         "ExitCode":  0,
+                         "InstallDirectory":  "C:\\Program Files\\ElectrodeDet",
+                         "AllowMissingDependencies":  false
+                     }
+    },
+    {
+        "Test":  "RC05-installed-launcher-precheck",
+        "Passed":  true,
+        "Evidence":  true
+    },
+    {
+        "Test":  "RC05-installed-independent-GPU-inference",
+        "Passed":  true,
+        "Evidence":  true
+    },
+    {
+        "Test":  "RC05-same-version-repair-strict",
+        "Passed":  true,
+        "Evidence":  {
+                         "ExitCode":  0,
+                         "InstallDirectory":  "C:\\Program Files\\ElectrodeDet",
+                         "AllowMissingDependencies":  false
+                     }
+    },
+    {
+        "Test":  "RC05-new-install-uninstall-preserves-field-data",
+        "Passed":  true,
+        "Evidence":  true
+    },
+    {
+        "Test":  "RC04-baseline-install-strict",
+        "Passed":  true,
+        "Evidence":  {
+                         "ExitCode":  0,
+                         "InstallDirectory":  "C:\\Program Files\\ElectrodeDet",
+                         "AllowMissingDependencies":  false
+                     }
+    },
+    {
+        "Test":  "wrong-base-update-rejected-before-write",
+        "Passed":  true,
+        "Evidence":  true
+    },
+    {
+        "Test":  "tampered-update-rejected-before-write",
+        "Passed":  true,
+        "Evidence":  true
+    },
+    {
+        "Test":  "formal-RC04-to-RC05-customer-entry-upgrade",
+        "Passed":  true,
+        "Evidence":  {
+                         "BackupId":  "20261022_130158_e0052d46",
+                         "MainSHA256":  "B4C25F74201331FDD20E626D030AEC21314B4DA690B487401569DC87F67CCB7E"
+                     }
+    },
+    {
+        "Test":  "formal-update-rollback-restores-RC04",
+        "Passed":  true,
+        "Evidence":  true
+    },
+    {
+        "Test":  "RC04-patched-to-RC05-full-Setup-overlay-upgrade",
+        "Passed":  true,
+        "Evidence":  {
+                         "ExitCode":  0,
+                         "InstallDirectory":  "C:\\Program Files\\ElectrodeDet",
+                         "AllowMissingDependencies":  false
+                     }
+    },
+    {
+        "Test":  "nonempty-Removed-deletes-obsolete-software-file",
+        "Passed":  true,
+        "Evidence":  true
+    },
+    {
+        "Test":  "Removed-file-rollback-restores-original-hash",
+        "Passed":  true,
+        "Evidence":  true
+    },
+    {
+        "Test":  "mechanism-fixtures-rolled-back-to-formal-RC05",
+        "Passed":  true,
+        "Evidence":  true
+    },
+    {
+        "Test":  "postcheck-failure-automatically-rolls-back",
+        "Passed":  true,
+        "Evidence":  true
+    },
+    {
+        "Test":  "all-original-bin-and-field-protection-hashes-preserved",
+        "Passed":  true,
+        "Evidence":  true
+    },
+    {
+        "Test":  "RC05-final-uninstall-cleans-up-test-installation",
+        "Passed":  true,
+        "Evidence":  true
+    }
+]

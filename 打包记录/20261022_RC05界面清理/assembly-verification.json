@@ -1,0 +1,71 @@
+﻿{
+    "FourDependencies":  [
+                             {
+                                 "File":  "E:\\jieyawenjian\\VB_Det\\bin\\System.Memory.dll",
+                                 "AssemblyVersion":  "4.0.1.2"
+                             },
+                             {
+                                 "File":  "E:\\jieyawenjian\\VB_Det\\bin\\System.Runtime.CompilerServices.Unsafe.dll",
+                                 "AssemblyVersion":  "6.0.0.0"
+                             },
+                             {
+                                 "File":  "E:\\jieyawenjian\\VB_Det\\bin\\System.Buffers.dll",
+                                 "AssemblyVersion":  "4.0.3.0"
+                             },
+                             {
+                                 "File":  "E:\\jieyawenjian\\VB_Det\\bin\\System.Numerics.Vectors.dll",
+                                 "AssemblyVersion":  "4.1.4.0"
+                             },
+                             {
+                                 "File":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261022_RC05界面清理\\BuildFinal\\Output\\System.Memory.dll",
+                                 "AssemblyVersion":  "4.0.1.2"
+                             },
+                             {
+                                 "File":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261022_RC05界面清理\\BuildFinal\\Output\\System.Runtime.CompilerServices.Unsafe.dll",
+                                 "AssemblyVersion":  "6.0.0.0"
+                             },
+                             {
+                                 "File":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261022_RC05界面清理\\BuildFinal\\Output\\System.Buffers.dll",
+                                 "AssemblyVersion":  "4.0.3.0"
+                             },
+                             {
+                                 "File":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261022_RC05界面清理\\BuildFinal\\Output\\System.Numerics.Vectors.dll",
+                                 "AssemblyVersion":  "4.1.4.0"
+                             },
+                             {
+                                 "File":  "E:\\VB_Det_PACK\\20261022_50Series_RC05_Installer\\Input\\App\\System.Memory.dll",
+                                 "AssemblyVersion":  "4.0.1.2"
+                             },
+                             {
+                                 "File":  "E:\\VB_Det_PACK\\20261022_50Series_RC05_Installer\\Input\\App\\System.Runtime.CompilerServices.Unsafe.dll",
+                                 "AssemblyVersion":  "6.0.0.0"
+                             },
+                             {
+                                 "File":  "E:\\VB_Det_PACK\\20261022_50Series_RC05_Installer\\Input\\App\\System.Buffers.dll",
+                                 "AssemblyVersion":  "4.0.3.0"
+                             },
+                             {
+                                 "File":  "E:\\VB_Det_PACK\\20261022_50Series_RC05_Installer\\Input\\App\\System.Numerics.Vectors.dll",
+                                 "AssemblyVersion":  "4.1.4.0"
+                             }
+                         ],
+    "PrincipalAssemblies":  [
+                                {
+                                    "Name":  "CommonCls",
+                                    "AssemblyVersion":  "1.0.0.0",
+                                    "MainReference":  "1.0.0.0"
+                                },
+                                {
+                                    "Name":  "xbVP_Control",
+                                    "AssemblyVersion":  "1.0.9791.22758",
+                                    "MainReference":  "1.0.9791.22758"
+                                },
+                                {
+                                    "Name":  "PipeChanel",
+                                    "AssemblyVersion":  "1.0.0.0",
+                                    "MainReference":  "1.0.0.0"
+                                }
+                            ],
+    "MainFileVersion":  "2026.10.22.5",
+    "Configs":  "Original bin, final build and staged App binding redirects match"
+}

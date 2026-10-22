@@ -1,0 +1,5 @@
+ElectrodeDet RC04 dependency check
+Missing: 
+MVS status: KnownBaselineApiPassed
+HALCON native runtime: optional for current A/B flow.
+Boundary: File and API checks do not replace real device acceptance.

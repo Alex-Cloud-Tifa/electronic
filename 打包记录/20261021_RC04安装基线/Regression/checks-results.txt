@@ -1,0 +1,12 @@
+Cognex.VisionPro.Exceptions.CogSecurityViolationException: 安全性冲突 (268435462)。如果软件特定功能的许可证位不存在或找不到，则会触发此错误。以下情况中有时会找不到已启用的位：Cognex 硬件设备驱动程序停止运行，“Cognex 安全性服务”或“Cognex 软件许可服务”未运行，或是已超过基于时间的许可证的到期日期。如需有关排除系统故障的进一步详细信息，请参阅文档或与“技术支持”联系。
+   在 Cognex.VisionPro.PMAlign.CogPMAlignPattern.System::Runtime::Serialization::IDeserializationCallback.OnDeserialization(Object )
+   在 System.Runtime.Serialization.DeserializationEventHandler.Invoke(Object sender)
+   在 System.Runtime.Serialization.ObjectManager.RaiseDeserializationEvent()
+   在 System.Runtime.Serialization.Formatters.Binary.ObjectReader.Deserialize(HeaderHandler handler, __BinaryParser serParser, Boolean fCheck, Boolean isCrossAppDomain, IMethodCallMessage methodCallMessage)
+   在 System.Runtime.Serialization.Formatters.Binary.BinaryFormatter.Deserialize(Stream serializationStream, HeaderHandler handler, Boolean fCheck, Boolean isCrossAppDomain, IMethodCallMessage methodCallMessage)
+   在 System.Runtime.Serialization.Formatters.Binary.BinaryFormatter.Deserialize(Stream serializationStream)
+   在 Cognex.VisionPro.CogSerializer.LoadObjectFromStream(Stream stream, Type formatterType, CogSerializationOptionsConstants optionBits, StreamingContextStates contextStates)
+   在 Cognex.VisionPro.CogSerializer.LoadObjectFromFile(String path, Type formatterType, CogSerializationOptionsConstants optionBits)
+   在 Cognex.VisionPro.CogSerializer.LoadObjectFromFile(String path)
+   在 CalibrationAndChecks.Run()
+   在 CalibrationAndChecks.Main(String[] args)

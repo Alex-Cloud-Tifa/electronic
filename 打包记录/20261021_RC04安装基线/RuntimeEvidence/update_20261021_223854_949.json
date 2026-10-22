@@ -1,0 +1,5 @@
+﻿{
+    "Status":  "Failed",
+    "Error":  "System.Management.Automation.RuntimeException: Update base release/hash mismatch. Use the correct update or full Setup.",
+    "Time":  "2026-10-21T22:38:56.2062332+08:00"
+}

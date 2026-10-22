@@ -1,0 +1,32 @@
+﻿[
+    {
+        "Name":  "CommonCls",
+        "Version":  "1.0.0.0",
+        "ProjectReferences":  [
+
+                              ]
+    },
+    {
+        "Name":  "xbVP_Control",
+        "Version":  "1.0.9790.39931",
+        "ProjectReferences":  [
+                                  "CommonCls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
+                              ]
+    },
+    {
+        "Name":  "PipeChanel",
+        "Version":  "1.0.0.0",
+        "ProjectReferences":  [
+
+                              ]
+    },
+    {
+        "Name":  "电极帽缺陷检测",
+        "Version":  "1.0.0.0",
+        "ProjectReferences":  [
+                                  "CommonCls, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                                  "xbVP_Control, Version=1.0.9790.39931, Culture=neutral, PublicKeyToken=null",
+                                  "PipeChanel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
+                              ]
+    }
+]

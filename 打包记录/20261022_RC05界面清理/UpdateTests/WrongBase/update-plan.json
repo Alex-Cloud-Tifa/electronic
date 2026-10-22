@@ -1,0 +1,20 @@
+﻿{
+    "SchemaVersion":  1,
+    "BaseReleaseId":  "TEST_ONLY_WRONG_BASE",
+    "TargetReleaseId":  "20261022_50Series_RC05_Installer",
+    "BaseManifestSHA256":  "17E45CD66C0566D5E04CEC82C088B97CF61E3817B56C3FD2269F03924DAB64E0",
+    "TargetManifestSHA256":  "2539334BE75F181607567E11F4CEB93B5374057DFAFCAA0C268FC5F94C4E5734",
+    "Changed":  [
+                    "App\\CommonCls.dll",
+                    "App\\PipeChanel.dll",
+                    "App\\xbVP_Control.dll",
+                    "App\\电极帽缺陷检测.exe",
+                    "Maintenance\\UiRemovalAudit.json",
+                    "Prerequisites\\GPU50-runtime-lock.json",
+                    "Release.json",
+                    "安装说明及校验清单.md"
+                ],
+    "Removed":  [
+
+                ]
+}

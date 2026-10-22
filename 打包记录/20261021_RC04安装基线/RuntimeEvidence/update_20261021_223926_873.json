@@ -1,0 +1,5 @@
+﻿{
+    "Status":  "Failed",
+    "Error":  "System.Management.Automation.RuntimeException: Target runtime configuration failed",
+    "Time":  "2026-10-21T22:39:31.7778647+08:00"
+}

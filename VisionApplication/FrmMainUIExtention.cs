@@ -1,4 +1,4 @@
-using Cognex.VisionPro.Blob;
+﻿using Cognex.VisionPro.Blob;
 using Cognex.VisionPro.Caliper;
 //using PipeChanel;
 using Cognex.VisionPro.PMAlign;
@@ -1573,11 +1573,12 @@ namespace VisionApplication
 
 
         bool bFindEdgeEdit = false;
-        CogFindLineEditV2 cflV2;
         CogCaliperEditV2 ccV2;
 
         private async void btLocateEdgeSet_Click(object sender, EventArgs e)
         {
+            int jobIndex;
+            if (!TryGetSelectedPMAJob("精确定位设置", out jobIndex)) return;
             {
                 if (vpWin._iTaskType != 5 && !vpWin.bMainTaskFinished)
                 {
@@ -1615,7 +1616,7 @@ namespace VisionApplication
                         if (bFindEdgeEdit)
                         {
                             rdBT_Caliper.Enabled = false;
-                            rdBT_FindLine.Enabled = false;
+
 
                             iTmpType = vpWin._iTaskType;
                             ccV2 = new CogCaliperEditV2();
@@ -1636,7 +1637,7 @@ namespace VisionApplication
                         else
                         {
                             rdBT_Caliper.Enabled = true;
-                            rdBT_FindLine.Enabled = true;
+
                             vpWin.setCC(ccV2.Subject, iJobIndex, cmbCLPEdgeLeft.SelectedIndex == 0); //2026年6月14日 需要修改第三个参数
                                                                                                      //  splitContainer3.Panel1.Controls.Remove(cflV2);
                             splitContainer2.Panel1.Controls.Remove(ccV2);
@@ -1650,45 +1651,7 @@ namespace VisionApplication
 
                         }
                     }
-                    else if (cup.p_VPPRTP.iXBType == 0)
-                    {
-                        if (bFindEdgeEdit)
-                        {
-                            rdBT_Caliper.Enabled = false;
-                            rdBT_FindLine.Enabled = false;
-                            iTmpType = vpWin._iTaskType;
-                            cflV2 = new CogFindLineEditV2();
-                            cflV2.Subject = vpWin.getCLP(iJobIndex, cmbCLPEdgeLeft.SelectedIndex == 0);  //2026年6月14日 需要修改第二个参数
-                                                                                                         //  splitContainer3.Panel1.Controls.Add(cflV2);
-                            splitContainer2.Panel1.Controls.Add(cflV2);
-                            cflV2.Dock = DockStyle.Fill;
 
-                            vpWin.Visible = false;
-                            bVPPParamChanged = true;
-
-
-                            vpWin._iTaskType = 5;
-                            operLog.iEventStatus = 0;
-                            ((Button)sender).FlatStyle = FlatStyle.Flat;
-                            vpWin.bMainTaskFinished = false;
-                        }
-                        else
-                        {
-                            rdBT_Caliper.Enabled = true;
-                            rdBT_FindLine.Enabled = true;
-                            vpWin.setCLP(cflV2.Subject, iJobIndex, cmbCLPEdgeLeft.SelectedIndex == 0); //2026年6月14日 需要修改第三个参数
-                                                                                                       //  splitContainer3.Panel1.Controls.Remove(cflV2);
-                            splitContainer2.Panel1.Controls.Remove(cflV2);
-                            cflV2.Dispose();
-
-                            vpWin._iTaskType = iTmpType;
-                            ((Button)sender).FlatStyle = FlatStyle.Popup;
-                            vpWin.bMainTaskFinished = true;
-
-                            vpWin.Visible = true;
-
-                        }
-                    }
                 }
                 catch (Exception ex)
                 {
@@ -1869,9 +1832,8 @@ namespace VisionApplication
         private void rdBT_FindLine_Click(object sender, EventArgs e)
         {
             cup.p_VPPRTP.iXBType = 1;
-            rdBT_FindLine.Visible = false;
+
             rdBT_Caliper.Checked = true;
-            CaliperControlVisSet(1);
             int jobIndex;
             if (!TryGetSelectedPMAJob("设置边缘对", out jobIndex)) return;
             calipFindLineParam parameters = new calipFindLineParam();
@@ -1881,6 +1843,8 @@ namespace VisionApplication
         }
         private void cmbCLPEdgeLeft_SelectedIndexChanged(object sender, EventArgs e)
         {
+            if (initializingParameterUi) return;
+
             int tuneJobIndex;
             if (!TryGetSelectedPMAJob("获取边缘定位参数", out tuneJobIndex))
                 return;
@@ -1900,30 +1864,13 @@ namespace VisionApplication
                 if (lenTh < nudLenTh.Minimum || lenTh > nudLenTh.Maximum)
                     throw new InvalidOperationException($"当前Job的lenTh={lenTh}超出界面可显示范围");
                 nudLenTh.Value = lenTh;
-                if(cup.p_VPPRTP.iXBType==0)
-                {
-                  //   chkUseTuneLocation.Checked = cflParam.bUseTuneLocation;
-                    cmbCLPPol.SelectedIndex = cflParam.bPolarity;
-                    nudCLPEdgeThre.Value = Math.Max((decimal)cflParam.dThre,1);
-                    nudCLPRad.Value = Math.Max((decimal)cflParam.iRadius, 1);
-                    nudCLPRemovePoint.Value = Math.Max((decimal)cflParam.iRemovePoint, 1);
-                    nudCLPCaliperNum.Value = Math.Max((decimal)cflParam.iCaliperNum, 1);
-                }
-                else  
-                {
-              //     chkUseTuneLocation.Checked = cflParam.bUseTuneLocation;
-                    cmbCLPPol.SelectedIndex = cflParam.bPolarity;
-                    cmbCLPPol2.SelectedIndex = cflParam.iCaliperNum; 
-
-                    nudCLPEdgeThre.Value = Math.Max((decimal)cflParam.dThre,1);
-                    nudCLPRad.Value = Math.Max((decimal)cflParam.iRadius, 1);
-                    //    nudCLPRemovePoint.Value = (decimal)cflParam.iRemovePoint;
-                    //    nudCLPCaliperNum.Value = (decimal)cflParam.iCaliperNum;
-                }
-
+                cmbCLPPol.SelectedIndex = cflParam.bPolarity;
+                selectedSecondEdgePolarity = cflParam.iCaliperNum;
+                nudCLPEdgeThre.Value = Math.Max((decimal)cflParam.dThre, 1);
+                nudCLPRad.Value = Math.Max((decimal)cflParam.iRadius, 1);
                 return true;
             }
-            catch(Exception ex)
+            catch (Exception ex)
             {
                 operLog.strOperEvent = "获取边缘定位参数";
                 operLog.iEventStatus = -1;
@@ -1931,7 +1878,6 @@ namespace VisionApplication
                 AddLog();
                 return false;
             }
-
         }
         /// <summary>
         /// 由UI参数更新VP
@@ -1940,28 +1886,11 @@ namespace VisionApplication
         {
             try
             {
-                if (cup.p_VPPRTP.iXBType == 0)
-                {
-                  //  cflParam.bUseTuneLocation = chkUseTuneLocation.Checked;
-                    cflParam.bPolarity = cmbCLPPol.SelectedIndex;
-                    cflParam.iCaliperNum = (int)nudCLPCaliperNum.Value; 
-                    cflParam.dThre = (double)nudCLPEdgeThre.Value;
-                    cflParam.iRadius = (int)nudCLPRad.Value;
-                    cflParam.iRemovePoint = (int)nudCLPRemovePoint.Value;
-                    cflParam.dRes1 = (double)nudLenTh.Value;
-                }
-               else if (cup.p_VPPRTP.iXBType == 1)
-                {
-                  //  cflParam.bUseTuneLocation = chkUseTuneLocation.Checked;
-                    cflParam.bPolarity = cmbCLPPol.SelectedIndex;
-                    cflParam.iCaliperNum = cmbCLPPol2.SelectedIndex;
-                    cflParam.dThre = (double)nudCLPEdgeThre.Value;
-                    cflParam.iRadius = (int)nudCLPRad.Value;
-                    cflParam.dRes1 = (double)nudLenTh.Value;
-                    //cflParam.iRemovePoint = (int)nudCLPRemovePoint.Value;
-                }
-                else
-                    throw new ArgumentOutOfRangeException("iXBType");
+                cflParam.bPolarity = cmbCLPPol.SelectedIndex;
+                cflParam.iCaliperNum = selectedSecondEdgePolarity;
+                cflParam.dThre = (double)nudCLPEdgeThre.Value;
+                cflParam.iRadius = (int)nudCLPRad.Value;
+                cflParam.dRes1 = (double)nudLenTh.Value;
                 return true;
             }
             catch (Exception ex)
@@ -1974,28 +1903,7 @@ namespace VisionApplication
             }
         } 
        
-        private void CaliperControlVisSet(int iTuneType)
-        {
-            if(iTuneType==0)
-            {
-                label70.Visible = false;
-                cmbCLPPol2.Visible = false; 
-                label62.Visible = true;
-                nudCLPCaliperNum.Visible = true;
-                label56.Visible = true;
-                nudCLPRemovePoint.Visible = true;  
-            }
-            else if (iTuneType == 1)
-            {
-                label56.Visible = false;
-                nudCLPRemovePoint.Visible = false;
-                label62.Visible = false;
-                nudCLPCaliperNum.Visible = false;
-                label70.Visible = false;
-                cmbCLPPol2.Visible = false;
 
-            }
-        }
         
         #endregion
 

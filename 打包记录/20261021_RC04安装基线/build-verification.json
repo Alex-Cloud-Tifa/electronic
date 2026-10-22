@@ -1,0 +1,23 @@
+﻿{
+    "InitialFullBuildWarnings":  81,
+    "Errors":  0,
+    "Projects":  [
+                     "VisionApplication\\VisionApplication.csproj",
+                     "VisionControl\\VisionControl.csproj",
+                     "CommonCls\\CommonCls.csproj",
+                     "VisionApplication\\ParamSet.csproj",
+                     "VisionApplication\\LS_UartAssist.csproj",
+                     "VisionApplication\\PerMang.csproj",
+                     "VisionApplication\\CamDebug.csproj",
+                     "BJJCZ_BaseDevelop\\BJJCZ.csproj",
+                     "PipeChanel\\PipeChanel.csproj",
+                     "VisionApplication\\xbDet.csproj",
+                     "VisionApplication\\MarkManager.csproj"
+                 ],
+    "SameBatchReferences":  true,
+    "Configuration":  "Debug/x64",
+    "FullBuildExitCode":  0,
+    "CompilerInvocations":  11,
+    "ThreePrincipalProjectsSeparatelyBuilt":  true,
+    "Solution":  "VisionDection.sln"
+}

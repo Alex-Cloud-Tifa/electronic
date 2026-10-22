@@ -1,0 +1,28 @@
+PASS install-default-strict
+PASS actual-GPU-and-MVS-paths-generated
+PASS desktop-and-start-menu-dedicated-entry
+PASS restricted-token-filesystem-permissions
+PASS installed-launcher-precheck
+PASS installed-native-GPU-inference
+RC04启动/检查失败：Cannot find drive. A drive with the name 'Z' does not exist.
+PASS missing-CUDA-rejected
+PASS upgrade-default-strict
+PASS data-preserved-after-upgrade
+System.Management.Automation.RuntimeException: Update base release/hash mismatch. Use the correct update or full Setup.
+PASS update-wrong-base-rejected-before-write
+System.Management.Automation.RuntimeException: Update payload differs: Maintenance\UpdateSelfTest.txt
+PASS update-tamper-rejected-before-write
+PASS file-level-update-applied
+PASS explicit-update-rollback-restores-RC04
+RC04_TEST_ONLY_INTENTIONAL_RUNTIME_FAILURE
+At C:\Program Files\ElectrodeDet\Prerequisites\Configure-Runtime.ps1:8 char:1
++ throw 'RC04_TEST_ONLY_INTENTIONAL_RUNTIME_FAILURE'
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (RC04_TEST_ONLY_...RUNTIME_FAILURE:String) [], RuntimeException
+    + FullyQualifiedErrorId : RC04_TEST_ONLY_INTENTIONAL_RUNTIME_FAILURE
+ 
+System.Management.Automation.RuntimeException: Target runtime configuration failed
+PASS post-write-runtime-failure-automatically-rolled-back
+PASS data-preserved-after-updates-and-rollbacks
+PASS uninstall-removes-full-and-incremental-software
+RC04 installation and update mechanism tests completed. Full main application and hardware were not started.

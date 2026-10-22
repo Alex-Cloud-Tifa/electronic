@@ -1,0 +1,18 @@
+{
+  "Found": true,
+  "Directory": "C:\\Program Files (x86)\\Common Files\\MVS\\Runtime\\Win64_x64",
+  "File": "C:\\Program Files (x86)\\Common Files\\MVS\\Runtime\\Win64_x64\\MvCameraControl.dll",
+  "FileVersion": "4.8.0.3",
+  "ApiVersion": "4.8.0.3",
+  "SHA256": "8E4A875D0D0CBE38A4226A58E85D21C7100546DB27EB5472C914E568B8A78456",
+  "Signature": "Valid",
+  "Probe": [
+    "SdkVersion=4.8.0.3",
+    "VerifiedExports=198",
+    "NativePath=C:\\Program Files (x86)\\Common Files\\MVS\\Runtime\\Win64_x64\\MvCameraControl.dll",
+    "Boundary=Version and exports only; no enumeration, connection, acquisition or camera parameter writes."
+  ],
+  "Status": "KnownBaselineApiPassed",
+  "HardwareValidated": false,
+  "Rejections": []
+}

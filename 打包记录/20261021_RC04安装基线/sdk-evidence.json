@@ -1,0 +1,37 @@
+[
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\bin\\MvCameraControl.Net.dll",
+    "FileVersion": "3.4.0.1",
+    "SHA256": "A5442DF47BD66F3660540B0E2251B74E65CCD3CF0FCC728EC65F9102C79FA6C2",
+    "Signature": "NotSigned",
+    "Signer": null
+  },
+  {
+    "Path": "C:\\Program Files (x86)\\Common Files\\MVS\\Runtime\\Win64_x64\\MvCameraControl.dll",
+    "FileVersion": "4.8.0.3",
+    "SHA256": "8E4A875D0D0CBE38A4226A58E85D21C7100546DB27EB5472C914E568B8A78456",
+    "Signature": "Valid",
+    "Signer": "CN=\"Hangzhou Hikrobot Co., Ltd.\", O=\"Hangzhou Hikrobot Co., Ltd.\", L=Hangzhou, S=Zhejiang, C=CN"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\bin\\halcondotnet.dll",
+    "FileVersion": "12.0.0.0",
+    "SHA256": "3FD372A0113D9CC00AAF1F837392FA8EA6B8CEB741A8352F094A182E68872B56",
+    "Signature": "Valid",
+    "Signer": "E=info@mvtec.com, CN=MVTec Software GmbH, O=MVTec Software GmbH, L=Munich, S=Bavaria, C=DE"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\bin\\halcon.dll",
+    "FileVersion": "12.0",
+    "SHA256": "CDC17A4D76C09E7F631A1C1E354F50CF55293305AEBD651055F34E16901D883D",
+    "Signature": "HashMismatch",
+    "Signer": "E=info@mvtec.com, CN=MVTec Software GmbH, O=MVTec Software GmbH, L=Munich, S=Bavaria, C=DE"
+  },
+  {
+    "Path": "E:\\VB_Det_PACK\\20261020_50Series_RC03_Installer\\离线交付\\Prerequisites\\PendingVerification\\MVS_STD_5.0.1_260512.exe",
+    "FileVersion": "2026/05/12",
+    "SHA256": "6575FC922DD6EBF5C8BF2109AE5A903C761F0D6E6509BF8756917642757A73DA",
+    "Signature": "Valid",
+    "Signer": "CN=\"Hangzhou Hikrobot Co., Ltd.\", O=\"Hangzhou Hikrobot Co., Ltd.\", L=Hangzhou, S=Zhejiang, C=CN"
+  }
+]

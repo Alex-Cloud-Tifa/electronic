@@ -1,0 +1,178 @@
+VisionApplication/FrmMainUI.cs:219: tabControl1.TabPages.Remove(tabPageBase); // 主界面不显示未使用的模板匹配参数页
+VisionApplication/FrmMainUI.cs:8864: int index = cmbCLPEdgeInd.SelectedIndex + 1;
+VisionApplication/FrmMainUI.cs:8880: int index = cmbCLPEdgeInd.SelectedIndex + 1;
+VisionApplication/FrmMain_Laser.cs:1695: cmbPMATrainAlg.SelectedIndex = 2;
+VisionApplication/FrmMain_Laser.cs:1696: cmbPMARunAlg.SelectedIndex = 2;
+VisionApplication/FrmMain_Laser.cs:2956: pmaParam.TrainAlg = cmbPMATrainAlg.SelectedIndex;
+VisionApplication/FrmMain_Laser.cs:2957: pmaParam.TrainPolarity = chkIgnPolarity.Checked;
+VisionApplication/FrmMain_Laser.cs:2958: pmaParam.TrainEdgeThre = (double)nudPMATrainEdgeThre.Value;
+VisionApplication/FrmMain_Laser.cs:2959: pmaParam.TrainAutoEdgeThre = chkPMAAutoEdgeThre.Checked;
+VisionApplication/FrmMain_Laser.cs:2960: pmaParam.TrainCoarse = (double)nudPMACoarse.Value;
+VisionApplication/FrmMain_Laser.cs:2961: pmaParam.TrainFine = (double)nudPMAFine.Value;
+VisionApplication/FrmMain_Laser.cs:2962: pmaParam.TrainAutoGrun = chkPMAAutoGran.Checked;
+VisionApplication/FrmMain_Laser.cs:2970: pmaParam.RunAlg = cmbPMARunAlg.SelectedIndex;
+VisionApplication/FrmMain_Laser.cs:2971: pmaParam.RunArt = chkPMAArt.Checked;
+VisionApplication/FrmMain_Laser.cs:2972: pmaParam.RunEdgeThre = (double)nudPMARunEdgeThre.Value;
+VisionApplication/FrmMain_Laser.cs:2973: pmaParam.RunAutoEdgeThre = chkPMARunAutoEdgeThre.Checked;
+VisionApplication/FrmMain_Laser.cs:2974: pmaParam.RunConstractThre = (double)nudPMAConstractThre.Value;
+VisionApplication/FrmMain_Laser.cs:2975: pmaParam.RunSearchNum = (int)nudPMASearchNum.Value;
+VisionApplication/FrmMain_Laser.cs:2976: if((double)nudPMAScoreThre.Value<0.6)
+VisionApplication/FrmMain_Laser.cs:2977: pmaParam.RunScoreThre = (double)nudPMAScoreThre.Value;
+VisionApplication/FrmMain_Laser.cs:2979: pmaParam.RunScoreThre = (double)nudPMAScoreThre.Value-0.3;
+VisionApplication/FrmMain_Laser.cs:2980: pmaParam.RunEnableAngle = chkPMARunWithAngle.Checked;
+VisionApplication/FrmMain_Laser.cs:2981: pmaParam.RunAngleD = (double)nudPMARunAngleD.Value;
+VisionApplication/FrmMain_Laser.cs:2982: pmaParam.RunAngleU = (double)nudPMARunAngleU.Value;
+VisionApplication/FrmMain_Laser.cs:2999: if (pmaParam.TrainAlg >= 0 && pmaParam.TrainAlg <= cmbPMATrainAlg.Items.Count)
+VisionApplication/FrmMain_Laser.cs:3000: cmbPMATrainAlg.SelectedIndex = pmaParam.TrainAlg;
+VisionApplication/FrmMain_Laser.cs:3002: cmbPMATrainAlg.SelectedIndex = 2;
+VisionApplication/FrmMain_Laser.cs:3004: chkIgnPolarity.Checked = pmaParam.TrainPolarity;
+VisionApplication/FrmMain_Laser.cs:3005: if (pmaParam.TrainEdgeThre > (double)nudPMATrainEdgeThre.Maximum)
+VisionApplication/FrmMain_Laser.cs:3006: nudPMATrainEdgeThre.Value = nudPMATrainEdgeThre.Maximum;
+VisionApplication/FrmMain_Laser.cs:3007: else if (pmaParam.TrainEdgeThre < (double)nudPMATrainEdgeThre.Minimum)
+VisionApplication/FrmMain_Laser.cs:3008: nudPMATrainEdgeThre.Value = nudPMATrainEdgeThre.Minimum;
+VisionApplication/FrmMain_Laser.cs:3010: nudPMATrainEdgeThre.Value = (decimal)pmaParam.TrainEdgeThre;
+VisionApplication/FrmMain_Laser.cs:3011: chkPMAAutoEdgeThre.Checked = pmaParam.TrainAutoEdgeThre;
+VisionApplication/FrmMain_Laser.cs:3012: nudPMACoarse.Value = (decimal)pmaParam.TrainCoarse;
+VisionApplication/FrmMain_Laser.cs:3013: nudPMAFine.Value = (decimal)pmaParam.TrainFine;
+VisionApplication/FrmMain_Laser.cs:3024: if (pmaParam.RunAlg >= 0 && pmaParam.RunAlg <= cmbPMARunAlg.Items.Count)
+VisionApplication/FrmMain_Laser.cs:3025: cmbPMARunAlg.SelectedIndex = pmaParam.RunAlg;
+VisionApplication/FrmMain_Laser.cs:3027: cmbPMARunAlg.SelectedIndex = 2;
+VisionApplication/FrmMain_Laser.cs:3029: chkPMAArt.Checked = pmaParam.RunArt;
+VisionApplication/FrmMain_Laser.cs:3030: if (pmaParam.RunEdgeThre > (double)nudPMARunEdgeThre.Maximum)
+VisionApplication/FrmMain_Laser.cs:3031: nudPMARunEdgeThre.Value = nudPMARunEdgeThre.Maximum;
+VisionApplication/FrmMain_Laser.cs:3032: else if (pmaParam.RunEdgeThre < (double)nudPMARunEdgeThre.Minimum)
+VisionApplication/FrmMain_Laser.cs:3033: nudPMARunEdgeThre.Value = nudPMARunEdgeThre.Minimum;
+VisionApplication/FrmMain_Laser.cs:3035: nudPMARunEdgeThre.Value = (decimal)pmaParam.RunEdgeThre;
+VisionApplication/FrmMain_Laser.cs:3036: chkPMARunAutoEdgeThre.Checked = pmaParam.RunAutoEdgeThre;
+VisionApplication/FrmMain_Laser.cs:3038: if (pmaParam.RunConstractThre > (double)nudPMAConstractThre.Maximum)
+VisionApplication/FrmMain_Laser.cs:3039: nudPMAConstractThre.Value = nudPMAConstractThre.Maximum;
+VisionApplication/FrmMain_Laser.cs:3040: else if (pmaParam.RunConstractThre < (double)nudPMAConstractThre.Minimum)
+VisionApplication/FrmMain_Laser.cs:3041: nudPMAConstractThre.Value = nudPMAConstractThre.Minimum;
+VisionApplication/FrmMain_Laser.cs:3043: nudPMAConstractThre.Value = (decimal)pmaParam.RunConstractThre;
+VisionApplication/FrmMain_Laser.cs:3045: if (pmaParam.RunSearchNum > (double)nudPMASearchNum.Maximum)
+VisionApplication/FrmMain_Laser.cs:3046: nudPMASearchNum.Value = nudPMASearchNum.Maximum;
+VisionApplication/FrmMain_Laser.cs:3047: else if (pmaParam.RunSearchNum < (double)nudPMASearchNum.Minimum)
+VisionApplication/FrmMain_Laser.cs:3048: nudPMASearchNum.Value = nudPMASearchNum.Minimum;
+VisionApplication/FrmMain_Laser.cs:3050: nudPMASearchNum.Value = (decimal)pmaParam.RunSearchNum;
+VisionApplication/FrmMain_Laser.cs:3052: if (pmaParam.RunScoreThre+0.3 > (double)nudPMAScoreThre.Maximum)
+VisionApplication/FrmMain_Laser.cs:3053: nudPMAScoreThre.Value = nudPMAScoreThre.Maximum;
+VisionApplication/FrmMain_Laser.cs:3054: else if (pmaParam.RunScoreThre+0.3 < (double)nudPMAScoreThre.Minimum)
+VisionApplication/FrmMain_Laser.cs:3055: nudPMAScoreThre.Value = nudPMAScoreThre.Minimum;
+VisionApplication/FrmMain_Laser.cs:3057: nudPMAScoreThre.Value = (decimal)(pmaParam.RunScoreThre+0.3);
+VisionApplication/FrmMain_Laser.cs:3059: chkPMARunWithAngle.Checked = pmaParam.RunEnableAngle;
+VisionApplication/FrmMain_Laser.cs:3060: if (pmaParam.RunAngleD > (double)nudPMARunAngleD.Maximum)
+VisionApplication/FrmMain_Laser.cs:3061: nudPMARunAngleD.Value = nudPMARunAngleD.Maximum;
+VisionApplication/FrmMain_Laser.cs:3062: else if (pmaParam.RunAngleD < (double)nudPMARunAngleD.Minimum)
+VisionApplication/FrmMain_Laser.cs:3063: nudPMARunAngleD.Value = nudPMARunAngleD.Minimum;
+VisionApplication/FrmMain_Laser.cs:3065: nudPMARunAngleD.Value = (decimal)pmaParam.RunAngleD;
+VisionApplication/FrmMain_Laser.cs:3067: if (pmaParam.RunAngleU > (double)nudPMARunAngleU.Maximum)
+VisionApplication/FrmMain_Laser.cs:3068: nudPMARunAngleU.Value = nudPMARunAngleU.Maximum;
+VisionApplication/FrmMain_Laser.cs:3069: else if (pmaParam.RunAngleU < (double)nudPMARunAngleU.Minimum)
+VisionApplication/FrmMain_Laser.cs:3070: nudPMARunAngleU.Value = nudPMARunAngleU.Minimum;
+VisionApplication/FrmMain_Laser.cs:3072: nudPMARunAngleU.Value = (decimal)pmaParam.RunAngleU;
+VisionApplication/FrmMain_Laser.cs:3341: if (chkPMAAutoEdgeThre.Checked)
+VisionApplication/FrmMain_Laser.cs:3342: nudPMATrainEdgeThre.Enabled = false;
+VisionApplication/FrmMain_Laser.cs:3344: nudPMATrainEdgeThre.Enabled = true;
+VisionApplication/FrmMain_Laser.cs:3349: if (chkPMAAutoGran.Checked)
+VisionApplication/FrmMain_Laser.cs:3351: nudPMAFine.Enabled = false;
+VisionApplication/FrmMain_Laser.cs:3352: nudPMACoarse.Enabled = false;
+VisionApplication/FrmMain_Laser.cs:3356: nudPMAFine.Enabled = true;
+VisionApplication/FrmMain_Laser.cs:3357: nudPMACoarse.Enabled = true;
+VisionApplication/FrmMain_Laser.cs:3363: if (chkPMARunAutoEdgeThre.Checked)
+VisionApplication/FrmMain_Laser.cs:3364: nudPMARunEdgeThre.Enabled = false;
+VisionApplication/FrmMain_Laser.cs:3366: nudPMARunEdgeThre.Enabled = false; // 注意：原代码中 false 分支也是 false，可能是笔误，保留不动
+VisionApplication/FrmMain_Laser.cs:3371: if (chkPMARunWithAngle.Checked)
+VisionApplication/FrmMain_Laser.cs:3373: nudPMARunAngleD.Enabled = true;
+VisionApplication/FrmMain_Laser.cs:3374: nudPMARunAngleU.Enabled = true;
+VisionApplication/FrmMain_Laser.cs:3378: nudPMARunAngleD.Enabled = false;
+VisionApplication/FrmMain_Laser.cs:3379: nudPMARunAngleU.Enabled = false;
+VisionApplication/FrmMain_Laser.cs:3421: dgvMarkCood.Rows.Clear();
+VisionApplication/FrmMain_Laser.cs:3424: dgvMarkCood.Rows.Add();
+VisionApplication/FrmMain_Laser.cs:3425: dgvMarkCood.Rows[i].HeaderCell.Value = (i + 1).ToString();
+VisionApplication/FrmMain_Laser.cs:3426: dgvMarkCood.Rows[i].Cells[0].Value = dCalibPoint[i * 4].ToString("0.000");
+VisionApplication/FrmMain_Laser.cs:3427: dgvMarkCood.Rows[i].Cells[1].Value = dCalibPoint[i * 4 + 1].ToString("0.000");
+VisionApplication/FrmMain_Laser.cs:3428: dgvMarkCood.Rows[i].Cells[2].Value = dCalibPoint[i * 4 + 2];
+VisionApplication/FrmMain_Laser.cs:3429: dgvMarkCood.Rows[i].Cells[3].Value = dCalibPoint[i * 4 + 3];
+VisionApplication/FrmMain_Laser.cs:3435: int nP = dgvMarkCood.Rows.Count;
+VisionApplication/FrmMain_Laser.cs:3441: bNormal &= double.TryParse(dgvMarkCood.Rows[i].Cells[0].Value.ToString(), out dCalibPoint[i * 4]);
+VisionApplication/FrmMain_Laser.cs:3442: bNormal &= double.TryParse(dgvMarkCood.Rows[i].Cells[1].Value.ToString(), out dCalibPoint[i * 4 + 1]);
+VisionApplication/FrmMain_Laser.cs:3443: bNormal &= double.TryParse(dgvMarkCood.Rows[i].Cells[2].Value.ToString(), out dCalibPoint[i * 4 + 2]);
+VisionApplication/FrmMain_Laser.cs:3444: bNormal &= double.TryParse(dgvMarkCood.Rows[i].Cells[3].Value.ToString(), out dCalibPoint[i * 4 + 3]);
+VisionApplication/FrmMain_Laser.cs:3451: cmbPolarity.SelectedIndex = cbp.bPolarity ? 0 : 1;
+VisionApplication/FrmMain_Laser.cs:3452: cmbThreModel.SelectedIndex = cbp.iSegType;
+VisionApplication/FrmMain_Laser.cs:3453: numUDThre.Value = Math.Max(cbp.iThre,1);
+VisionApplication/FrmMain_Laser.cs:3454: numUDAreaMin.Value = Math.Max(cbp.iAreaMin, 2000);
+VisionApplication/FrmMain_Laser.cs:3455: numUDAreaMax.Value = Math.Max(cbp.iAreaMax,2000);
+VisionApplication/FrmMain_Laser.cs:3460: cbp.bPolarity = cmbPolarity.SelectedIndex == 0;
+VisionApplication/FrmMain_Laser.cs:3461: cbp.iSegType = cmbThreModel.SelectedIndex;
+VisionApplication/FrmMain_Laser.cs:3462: cbp.iThre = (int)numUDThre.Value;
+VisionApplication/FrmMain_Laser.cs:3463: cbp.iAreaMin = (int)numUDAreaMin.Value;
+VisionApplication/FrmMain_Laser.cs:3464: cbp.iAreaMax = (int)numUDAreaMax.Value;
+VisionApplication/FrmMain_Laser.cs:3469: tbCalibCentX.Text = cr.dTX.ToString("0.00");
+VisionApplication/FrmMain_Laser.cs:3470: tbCalibCentY.Text = cr.dTY.ToString("0.00");
+VisionApplication/FrmMain_Laser.cs:3471: tbCalibScale.Text = cr.dScale.ToString("0.00");
+VisionApplication/FrmMain_Laser.cs:3472: tbCalibXYRatio.Text = cr.dXYRatio.ToString("0.00");
+VisionApplication/FrmMain_Laser.cs:3473: tbCalibRotate.Text = cr.dTR.ToString("0.00");
+VisionApplication/FrmMain_Laser.cs:3474: tbCalibSkew.Text = cr.dSkew.ToString("0.00");
+VisionApplication/FrmMain_Laser.cs:3475: tbCalibErr.Text = cr.dErr.ToString("0.00");
+VisionApplication/FrmMain_Laser.cs:3487: numUDThre.Value = trackBarThre.Value;
+VisionApplication/FrmMain_Laser.cs:3492: trackBarThre.Value = (int)numUDThre.Value;
+VisionApplication/FrmMain_Laser.cs:3505: cup.calTP.iRow = (int)numUDRow.Value;
+VisionApplication/FrmMain_Laser.cs:3506: cup.calTP.iCol = (int)numUDCol.Value;
+VisionApplication/FrmMain_Laser.cs:3507: cup.calTP.dRadius = (double)numUDRad.Value;
+VisionApplication/FrmMain_Laser.cs:3508: cup.calTP.dDisX = (double)numUDDisX.Value;
+VisionApplication/FrmMain_Laser.cs:3509: cup.calTP.dDisY = (double)numUDDisY.Value;
+VisionApplication/FrmMain_Laser.cs:3510: cup.calTP.dCentX = (double)numUDCenX.Value;
+VisionApplication/FrmMain_Laser.cs:3511: cup.calTP.dCentY = (double)numUDCenY.Value;
+VisionApplication/FrmMain_Laser.cs:3536: numUDRow.Value = cup.calTP.iRow;
+VisionApplication/FrmMain_Laser.cs:3537: numUDCol.Value = cup.calTP.iCol;
+VisionApplication/FrmMain_Laser.cs:3538: numUDRad.Value = (decimal)cup.calTP.dRadius;
+VisionApplication/FrmMain_Laser.cs:3539: numUDDisX.Value = (decimal)cup.calTP.dDisX;
+VisionApplication/FrmMain_Laser.cs:3540: numUDDisY.Value = (decimal)cup.calTP.dDisY;
+VisionApplication/FrmMain_Laser.cs:3541: numUDCenX.Value = (decimal)cup.calTP.dCentX;
+VisionApplication/FrmMain_Laser.cs:3542: numUDCenY.Value = (decimal)cup.calTP.dCentY;
+VisionApplication/FrmMain_Laser.cs:3563: dgvMarkCood.Rows.Clear();
+VisionApplication/FrmMain_Laser.cs:3566: dgvMarkCood.Rows.Add();
+VisionApplication/FrmMain_Laser.cs:3567: dgvMarkCood.Rows[i].HeaderCell.Value = (i + 1).ToString();
+VisionApplication/FrmMain_Laser.cs:3568: dgvMarkCood.Rows[i].Cells[0].Value = dCalibPointIm[i * 2].ToString("0.000");
+VisionApplication/FrmMain_Laser.cs:3569: dgvMarkCood.Rows[i].Cells[1].Value = dCalibPointIm[i * 2 + 1].ToString("0.000");
+VisionApplication/FrmMain_Laser.cs:3570: dgvMarkCood.Rows[i].Cells[2].Value = dCalibPointLaser[i * 2];
+VisionApplication/FrmMain_Laser.cs:3571: dgvMarkCood.Rows[i].Cells[3].Value = dCalibPointLaser[i * 2 + 1];
+VisionApplication/FrmMain_Laser.cs:4108: int rows = (int)numUDRow.Value;
+VisionApplication/FrmMain_Laser.cs:4109: int cols = (int)numUDCol.Value;
+VisionApplication/FrmMain_Laser.cs:4110: double radius = (double)numUDRad.Value;
+VisionApplication/FrmMain_Laser.cs:4111: double spacingX = (double)numUDDisX.Value;
+VisionApplication/FrmMain_Laser.cs:4112: double spacingY = (double)numUDDisY.Value;
+VisionApplication/FrmMain_Laser.cs:4113: double centerX = (double)numUDCenX.Value;
+VisionApplication/FrmMain_Laser.cs:4114: double centerY = (double)numUDCenY.Value;
+VisionApplication/FrmMain_Laser.cs:4846: tabControl1.TabPages.Remove(tabPageEdge);
+VisionApplication/FrmMain_Laser.cs:4847: tabControl1.TabPages.Remove(tabPageCalib);
+VisionApplication/FrmMain_Laser.cs:4850: cmbPMATrainAlg.SelectedIndex = 2;
+VisionApplication/FrmMain_Laser.cs:4851: cmbPMARunAlg.SelectedIndex = 2;
+VisionApplication/FrmMain_Laser.cs:4864: rdBT_FindLine.Visible = false;
+VisionApplication/FrmMainUIExtention.cs:1618: rdBT_FindLine.Enabled = false;
+VisionApplication/FrmMainUIExtention.cs:1639: rdBT_FindLine.Enabled = true;
+VisionApplication/FrmMainUIExtention.cs:1658: rdBT_FindLine.Enabled = false;
+VisionApplication/FrmMainUIExtention.cs:1678: rdBT_FindLine.Enabled = true;
+VisionApplication/FrmMainUIExtention.cs:1872: rdBT_FindLine.Visible = false;
+VisionApplication/FrmMainUIExtention.cs:1909: nudCLPRemovePoint.Value = Math.Max((decimal)cflParam.iRemovePoint, 1);
+VisionApplication/FrmMainUIExtention.cs:1910: nudCLPCaliperNum.Value = Math.Max((decimal)cflParam.iCaliperNum, 1);
+VisionApplication/FrmMainUIExtention.cs:1916: cmbCLPPol2.SelectedIndex = cflParam.iCaliperNum;
+VisionApplication/FrmMainUIExtention.cs:1920: //    nudCLPRemovePoint.Value = (decimal)cflParam.iRemovePoint;
+VisionApplication/FrmMainUIExtention.cs:1921: //    nudCLPCaliperNum.Value = (decimal)cflParam.iCaliperNum;
+VisionApplication/FrmMainUIExtention.cs:1947: cflParam.iCaliperNum = (int)nudCLPCaliperNum.Value;
+VisionApplication/FrmMainUIExtention.cs:1950: cflParam.iRemovePoint = (int)nudCLPRemovePoint.Value;
+VisionApplication/FrmMainUIExtention.cs:1957: cflParam.iCaliperNum = cmbCLPPol2.SelectedIndex;
+VisionApplication/FrmMainUIExtention.cs:1961: //cflParam.iRemovePoint = (int)nudCLPRemovePoint.Value;
+VisionApplication/FrmMainUIExtention.cs:1981: label70.Visible = false;
+VisionApplication/FrmMainUIExtention.cs:1982: cmbCLPPol2.Visible = false;
+VisionApplication/FrmMainUIExtention.cs:1983: label62.Visible = true;
+VisionApplication/FrmMainUIExtention.cs:1984: nudCLPCaliperNum.Visible = true;
+VisionApplication/FrmMainUIExtention.cs:1985: label56.Visible = true;
+VisionApplication/FrmMainUIExtention.cs:1986: nudCLPRemovePoint.Visible = true;
+VisionApplication/FrmMainUIExtention.cs:1990: label56.Visible = false;
+VisionApplication/FrmMainUIExtention.cs:1991: nudCLPRemovePoint.Visible = false;
+VisionApplication/FrmMainUIExtention.cs:1992: label62.Visible = false;
+VisionApplication/FrmMainUIExtention.cs:1993: nudCLPCaliperNum.Visible = false;
+VisionApplication/FrmMainUIExtention.cs:1994: label70.Visible = false;
+VisionApplication/FrmMainUIExtention.cs:1995: cmbCLPPol2.Visible = false;

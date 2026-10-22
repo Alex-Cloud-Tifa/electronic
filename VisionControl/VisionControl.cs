@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Drawing;
@@ -224,6 +224,14 @@ namespace VisionControl
             }
 
             return fname;
+        }
+
+        private readonly bool initializeOnLoad = true;
+
+        public VisionControl(bool initializeOnLoad)
+        {
+            this.initializeOnLoad = initializeOnLoad;
+            InitializeComponent();
         }
 
         public VisionControl()
@@ -478,6 +486,11 @@ namespace VisionControl
         }
         private void VisionControl_Load(object sender, EventArgs e)
         {
+            if (!initializeOnLoad)
+            {
+                initVar();
+                return;
+            }
             // perform initialization to update the control gui - remainder of initialization
             // takes place in StartApplication
             /*if (mUsePasswords)

@@ -1,0 +1,6 @@
+{
+  "DefaultPathPassedReport": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261022_RC05界面清理\\RuntimeEvidence\\launch_20261022_125933_523_3444.json",
+  "DefaultPath": "C:/Program Files/ElectrodeDet",
+  "UnicodePathFailureEvidence": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261022_RC05界面清理\\unicode-path-trial",
+  "Boundary": "GPU diagnostic failed with 0xC0000374 in the Chinese audit installation directory; the same payload/environment passed in default Program Files. Chinese installation paths are not validated/supported by this release."
+}

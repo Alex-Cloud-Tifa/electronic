@@ -1,0 +1,151 @@
+PASS actual constructor does not load machine parameters
+PASS actual constructor does not read authorization
+PASS both PMA tool slots retained
+PASS only current parameter pages are constructed
+PASS legacy field absent: bt9PointParam
+PASS legacy field absent: btCalib
+PASS legacy field absent: btCalibBlobParam
+PASS legacy field absent: btGetPMAParam
+PASS legacy field absent: btMarkCross
+PASS legacy field absent: btMarkSquare
+PASS legacy field absent: btMarkTemplate
+PASS legacy field absent: btPMAExtractTrainImage
+PASS legacy field absent: btPMARun
+PASS legacy field absent: btPMASearchRegion
+PASS legacy field absent: btPMAlignParam
+PASS legacy field absent: btSaveVPP
+PASS legacy field absent: btSetPMAParam
+PASS legacy field absent: btTrainPMA
+PASS legacy field absent: btUpdateCalibDate
+PASS legacy field absent: button1
+PASS legacy field absent: button2
+PASS legacy field absent: button3
+PASS legacy field absent: button4
+PASS legacy field absent: button5
+PASS legacy field absent: chkIgnPolarity
+PASS legacy field absent: chkPMAArt
+PASS legacy field absent: chkPMAAutoEdgeThre
+PASS legacy field absent: chkPMAAutoGran
+PASS legacy field absent: chkPMARunAutoEdgeThre
+PASS legacy field absent: chkPMARunWithAngle
+PASS legacy field absent: cmbCLPEdgeInd
+PASS legacy field absent: cmbCLPEdgePol
+PASS legacy field absent: cmbCLPPol2
+PASS legacy field absent: cmbPMARunAlg
+PASS legacy field absent: cmbPMATrainAlg
+PASS legacy field absent: cmbPolarity
+PASS legacy field absent: cmbThreModel
+PASS legacy field absent: dgvMarkCood
+PASS legacy field absent: label13
+PASS legacy field absent: label26
+PASS legacy field absent: label27
+PASS legacy field absent: label28
+PASS legacy field absent: label29
+PASS legacy field absent: label30
+PASS legacy field absent: label31
+PASS legacy field absent: label32
+PASS legacy field absent: label33
+PASS legacy field absent: label34
+PASS legacy field absent: label35
+PASS legacy field absent: label36
+PASS legacy field absent: label37
+PASS legacy field absent: label41
+PASS legacy field absent: label42
+PASS legacy field absent: label43
+PASS legacy field absent: label44
+PASS legacy field absent: label45
+PASS legacy field absent: label46
+PASS legacy field absent: label47
+PASS legacy field absent: label49
+PASS legacy field absent: label50
+PASS legacy field absent: label51
+PASS legacy field absent: label52
+PASS legacy field absent: label53
+PASS legacy field absent: label54
+PASS legacy field absent: label55
+PASS legacy field absent: label56
+PASS legacy field absent: label58
+PASS legacy field absent: label59
+PASS legacy field absent: label62
+PASS legacy field absent: label64
+PASS legacy field absent: label65
+PASS legacy field absent: label66
+PASS legacy field absent: label67
+PASS legacy field absent: label68
+PASS legacy field absent: label69
+PASS legacy field absent: label70
+PASS legacy field absent: label71
+PASS legacy field absent: label73
+PASS legacy field absent: label74
+PASS legacy field absent: label75
+PASS legacy field absent: label76
+PASS legacy field absent: label77
+PASS legacy field absent: nudCLPCaliperNum
+PASS legacy field absent: nudCLPRadio
+PASS legacy field absent: nudCLPRemovePoint
+PASS legacy field absent: nudEdgeThre
+PASS legacy field absent: nudPMACoarse
+PASS legacy field absent: nudPMAConstractThre
+PASS legacy field absent: nudPMAFine
+PASS legacy field absent: nudPMARunAngleD
+PASS legacy field absent: nudPMARunAngleU
+PASS legacy field absent: nudPMARunEdgeThre
+PASS legacy field absent: nudPMAScoreThre
+PASS legacy field absent: nudPMASearchNum
+PASS legacy field absent: nudPMATrainEdgeThre
+PASS legacy field absent: numUDAreaMax
+PASS legacy field absent: numUDAreaMin
+PASS legacy field absent: numUDCenX
+PASS legacy field absent: numUDCenY
+PASS legacy field absent: numUDCol
+PASS legacy field absent: numUDDisX
+PASS legacy field absent: numUDDisY
+PASS legacy field absent: numUDRad
+PASS legacy field absent: numUDRow
+PASS legacy field absent: numUDThre
+PASS legacy field absent: numericUpDown1
+PASS legacy field absent: panel1
+PASS legacy field absent: panel4
+PASS legacy field absent: panel5
+PASS legacy field absent: panel7
+PASS legacy field absent: panel8
+PASS legacy field absent: panelCalibModel
+PASS legacy field absent: rdBT_FindLine
+PASS legacy field absent: tabPageBase
+PASS legacy field absent: tabPageCalib
+PASS legacy field absent: tabPageEdge
+PASS legacy field absent: tbCalibCentX
+PASS legacy field absent: tbCalibCentY
+PASS legacy field absent: tbCalibErr
+PASS legacy field absent: tbCalibRotate
+PASS legacy field absent: tbCalibScale
+PASS legacy field absent: tbCalibSkew
+PASS legacy field absent: tbCalibXYRatio
+PASS legacy field absent: trackBarThre
+PASS display shell has no VPP manager
+PASS unlicensed shows disabled business controls and reachable registration
+PASS unlicensed business guard rejects execution
+PASS unlicensed rejects camera entry before enumeration
+PASS unlicensed entries leave VPP unloaded
+PASS expired shows disabled business controls and reachable registration
+PASS expired business guard rejects execution
+PASS expired rejects camera entry before enumeration
+PASS expired entries leave VPP unloaded
+PASS first-password-cancelled shows disabled business controls and reachable registration
+PASS first-password-cancelled business guard rejects execution
+PASS first-password-cancelled rejects camera entry before enumeration
+PASS first-password-cancelled entries leave VPP unloaded
+PASS model-init-failed shows disabled business controls and reachable registration
+PASS model-init-failed business guard rejects execution
+PASS model-init-failed rejects camera entry before enumeration
+PASS model-init-failed entries leave VPP unloaded
+PASS actual expired-date validator uses isolated fixture
+PASS actual valid-date validator uses isolated fixture
+Isolated prompt=首次设置
+PASS actual first-password dialog cancellation rejects initialization
+PASS password cancellation preserves the isolated authorization fixture
+PASS configured isolated passwords pass without a dialog
+PASS initialized authorized state restores current controls
+PASS retired camera setting stays disabled after unlock
+PASS rendering the complete current UI does not load VPP
+CHECKS=149

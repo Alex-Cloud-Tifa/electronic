@@ -1173,18 +1173,7 @@ namespace VisionApplication
                         UpdateLaserStatusLabel(card);   // 立即更新状态
                     }
 
-                    if (received.ind3 == 1)  // 标刻模板（用于9点标定）
-                    {
-                        vpWin.bMainTaskFinished = true;
-                        //2026年6月19日，此处是否需要设置参数，采集图像
-                        vpWin.SetCalibBlobParam(cbp,iJobIndex);
-                        CaptureCalibImage();
-                    }
-                    if (received.ind3 == 2)   // 标刻十字（用于十字标定）
-                    {
-                        vpWin.bMainTaskFinished = true;
-                        CaptureCrossImage();
-                    }
+
                     break;
 
                 case 11: // 停止激光加工
@@ -1684,28 +1673,9 @@ namespace VisionApplication
             else
                 UpdateLaserButtonStates();
 
-            if (jobIndex >= 0 && jobIndex < 2)
-                InitParamUIWithCardSwitch();
+
         }
-        private void InitParamUIWithCardSwitch()
-        {
-            cmbCLPEdgeLeft.SelectedIndex = iJobIndex;
 
-
-            cmbPMATrainAlg.SelectedIndex = 2;
-            cmbPMARunAlg.SelectedIndex = 2;
-
-            if (rts.initStatus.bVPPInit && IsValidSinglePMAJob(iJobIndex))
-            {
-                UpdateLaserVisionCalibTemplate2UIFromVar();
-                UpdateLaserVisionCalibParam2UIFromVP();
-                vpWin.GetPMAParam(ref pmaParam, iJobIndex);
-                UpdateUIFromPMAParam();
-                
-            }
-        //    UpdateCamParam2UI();
-         //   ViewLayout();
-        }
         private int CaptureVisionExecutionJobIndex()
         {
             if (vpWin == null)
@@ -2890,54 +2860,7 @@ namespace VisionApplication
         /// <summary>
         /// 采集十字图像（用于标定验证）
         /// </summary>
-        private void CaptureCrossImage()
-        {
-            // 检查相机是否可用
-            if (cbDeviceList.SelectedIndex < 0)
-            {
-                operLog.iEventStatus = -1;
-                operLog.strFailReason = "没有选择相机";
-                AddLog();
-                return;
-            }
 
-            operLog.strOperEvent = "采集十字图像";
-
-            if (cup.p_VPPRTP.bAcqFromCam && !rts.initStatus.bCamInit)
-            {
-                operLog.iEventStatus = -1;
-                operLog.strFailReason = "相机未初始化";
-                AddLog();
-                return;
-            }
-
-            // 使用当前工位索引而不是固定值
-            vpWin._iTaskType = 0;
-            rts.iTaskType = vpWin._iTaskType;
-
-            vpWin.bMainTaskFinished = false;
-
-            if (cup.p_VPPRTP.bAcqFromCam)
-            {
-                // 使用当前选中的工位采集图像
-                int currentJobIndex = iJobIndex;  // 当前工位索引
-                bool bRet = vpWin.PreViewCrossImage(currentJobIndex,cup.p_CD.camInd[currentJobIndex]);
-
-                if (!bRet)
-                {
-                    operLog.iEventStatus = -1;
-                    operLog.strFailReason = "采集图像失败";
-                }
-                else
-                {
-                    operLog.iEventStatus = 0;
-                }
-
-                vpWin.bMainTaskFinished = true;
-            }
-
-            AddLog();
-        }
         #endregion
 
         // ============================================================
@@ -2950,435 +2873,43 @@ namespace VisionApplication
         /// 从UI界面更新训练参数到VP中PMA（当前iJobIndex对应板卡）
         /// </summary>
        
-        private void UpdatePMATrainParamFromUI()
-        {
-            //训练参数
-            pmaParam.TrainAlg = cmbPMATrainAlg.SelectedIndex;
-            pmaParam.TrainPolarity = chkIgnPolarity.Checked;
-            pmaParam.TrainEdgeThre = (double)nudPMATrainEdgeThre.Value;
-            pmaParam.TrainAutoEdgeThre = chkPMAAutoEdgeThre.Checked;
-            pmaParam.TrainCoarse = (double)nudPMACoarse.Value;
-            pmaParam.TrainFine = (double)nudPMAFine.Value;
-            pmaParam.TrainAutoGrun = chkPMAAutoGran.Checked;
-        }
+
         /// <summary>
         /// 从UI界面更新运行参数到VP中PMA（当前iJobIndex对应板卡）
         /// </summary>
-        private void UpdatePMARunParamFromUI()
-        {
-            //运行参数
-            pmaParam.RunAlg = cmbPMARunAlg.SelectedIndex;
-            pmaParam.RunArt = chkPMAArt.Checked;
-            pmaParam.RunEdgeThre = (double)nudPMARunEdgeThre.Value;
-            pmaParam.RunAutoEdgeThre = chkPMARunAutoEdgeThre.Checked;
-            pmaParam.RunConstractThre = (double)nudPMAConstractThre.Value;
-            pmaParam.RunSearchNum = (int)nudPMASearchNum.Value;
-            if((double)nudPMAScoreThre.Value<0.6)
-                pmaParam.RunScoreThre = (double)nudPMAScoreThre.Value;
-            else
-                pmaParam.RunScoreThre = (double)nudPMAScoreThre.Value-0.3;
-            pmaParam.RunEnableAngle = chkPMARunWithAngle.Checked;
-            pmaParam.RunAngleD = (double)nudPMARunAngleD.Value;
-            pmaParam.RunAngleU = (double)nudPMARunAngleU.Value;
-        }
 
-        private void UpdatePMAParamFromUI()
-        {
-            //训练参数
-            UpdatePMATrainParamFromUI();
 
-            //运行参数
-            UpdatePMARunParamFromUI();
-        }
 
-        private void UpdatePMATrainParam2UIFromPAMParam()
-        {
-            try
-            {
-                //训练参数
-                if (pmaParam.TrainAlg >= 0 && pmaParam.TrainAlg <= cmbPMATrainAlg.Items.Count)
-                    cmbPMATrainAlg.SelectedIndex = pmaParam.TrainAlg;
-                else
-                    cmbPMATrainAlg.SelectedIndex = 2;
 
-                chkIgnPolarity.Checked = pmaParam.TrainPolarity;
-                if (pmaParam.TrainEdgeThre > (double)nudPMATrainEdgeThre.Maximum)
-                    nudPMATrainEdgeThre.Value = nudPMATrainEdgeThre.Maximum;
-                else if (pmaParam.TrainEdgeThre < (double)nudPMATrainEdgeThre.Minimum)
-                    nudPMATrainEdgeThre.Value = nudPMATrainEdgeThre.Minimum;
-                else
-                    nudPMATrainEdgeThre.Value = (decimal)pmaParam.TrainEdgeThre;
-                chkPMAAutoEdgeThre.Checked = pmaParam.TrainAutoEdgeThre;
-                nudPMACoarse.Value = (decimal)pmaParam.TrainCoarse;
-                nudPMAFine.Value = (decimal)pmaParam.TrainFine; 
-            }
-            catch
-            {
-            }
-        }
-        private void UpdatePMARunParam2UIFromPAMParam()
-        {
-            try
-            {                
-                //运行参数
-                if (pmaParam.RunAlg >= 0 && pmaParam.RunAlg <= cmbPMARunAlg.Items.Count)
-                    cmbPMARunAlg.SelectedIndex = pmaParam.RunAlg;
-                else
-                    cmbPMARunAlg.SelectedIndex = 2;
 
-                chkPMAArt.Checked = pmaParam.RunArt;
-                if (pmaParam.RunEdgeThre > (double)nudPMARunEdgeThre.Maximum)
-                    nudPMARunEdgeThre.Value = nudPMARunEdgeThre.Maximum;
-                else if (pmaParam.RunEdgeThre < (double)nudPMARunEdgeThre.Minimum)
-                    nudPMARunEdgeThre.Value = nudPMARunEdgeThre.Minimum;
-                else
-                    nudPMARunEdgeThre.Value = (decimal)pmaParam.RunEdgeThre;
-                chkPMARunAutoEdgeThre.Checked = pmaParam.RunAutoEdgeThre;
 
-                if (pmaParam.RunConstractThre > (double)nudPMAConstractThre.Maximum)
-                    nudPMAConstractThre.Value = nudPMAConstractThre.Maximum;
-                else if (pmaParam.RunConstractThre < (double)nudPMAConstractThre.Minimum)
-                    nudPMAConstractThre.Value = nudPMAConstractThre.Minimum;
-                else
-                    nudPMAConstractThre.Value = (decimal)pmaParam.RunConstractThre;
-
-                if (pmaParam.RunSearchNum > (double)nudPMASearchNum.Maximum)
-                    nudPMASearchNum.Value = nudPMASearchNum.Maximum;
-                else if (pmaParam.RunSearchNum < (double)nudPMASearchNum.Minimum)
-                    nudPMASearchNum.Value = nudPMASearchNum.Minimum;
-                else
-                    nudPMASearchNum.Value = (decimal)pmaParam.RunSearchNum;
-
-                if (pmaParam.RunScoreThre+0.3 > (double)nudPMAScoreThre.Maximum)
-                    nudPMAScoreThre.Value = nudPMAScoreThre.Maximum;
-                else if (pmaParam.RunScoreThre+0.3 < (double)nudPMAScoreThre.Minimum)
-                    nudPMAScoreThre.Value = nudPMAScoreThre.Minimum;
-                else
-                    nudPMAScoreThre.Value = (decimal)(pmaParam.RunScoreThre+0.3);
-
-                chkPMARunWithAngle.Checked = pmaParam.RunEnableAngle;
-                if (pmaParam.RunAngleD > (double)nudPMARunAngleD.Maximum)
-                    nudPMARunAngleD.Value = nudPMARunAngleD.Maximum;
-                else if (pmaParam.RunAngleD < (double)nudPMARunAngleD.Minimum)
-                    nudPMARunAngleD.Value = nudPMARunAngleD.Minimum;
-                else
-                    nudPMARunAngleD.Value = (decimal)pmaParam.RunAngleD;
-
-                if (pmaParam.RunAngleU > (double)nudPMARunAngleU.Maximum)
-                    nudPMARunAngleU.Value = nudPMARunAngleU.Maximum;
-                else if (pmaParam.RunAngleU < (double)nudPMARunAngleU.Minimum)
-                    nudPMARunAngleU.Value = nudPMARunAngleU.Minimum;
-                else
-                    nudPMARunAngleU.Value = (decimal)pmaParam.RunAngleU;
-            }
-            catch
-            {
-            }
-        }
         /// <summary>
         /// 从VP中PMA更新参数到UI界面
         /// </summary>
-        private void UpdateUIFromPMAParam()
-        {
-            UpdatePMATrainParam2UIFromPAMParam();
-            UpdatePMARunParam2UIFromPAMParam();
-        }
-
-        private void btGetPMAParam_Click(object sender, EventArgs e)
-        {
-            if (!vpWin.bMainTaskFinished)
-            {
-                operLog.iEventStatus = -1;
-                operLog.strOperEvent = "获取PMA参数";
-                operLog.strFailReason = "当前任务没有结束";
-                AddLog();
-                ShowCurrentTaskNotFinishedWarning();
-                return;
-            }
-            int pmaJobIndex;
-            if (!TryGetSelectedPMAJob("获取PMA参数", out pmaJobIndex))
-                return;
-            vpWin.GetPMAParam(ref pmaParam, pmaJobIndex);
-            UpdateUIFromPMAParam();
-        }
-
-        private void btSetPMAParam_Click(object sender, EventArgs e)
-        {
-            if (!vpWin.bMainTaskFinished)
-            {
-                operLog.iEventStatus = -1;
-                operLog.strOperEvent = "设置PMA参数";
-                operLog.strFailReason = "当前任务没有结束";
-                AddLog();
-                ShowCurrentTaskNotFinishedWarning();
-                return;
-            }
-            int pmaJobIndex;
-            if (!TryGetSelectedPMAJob("设置PMA参数", out pmaJobIndex))
-                return;
-            UpdatePMAParamFromUI();
-            vpWin.SetPMAParam(pmaParam, pmaJobIndex);
-            bVPPParamChanged = true;
-        }
-
-        private async void btPMAlignParam_Click(object sender, EventArgs e)
-        {
-            {
-                if (vpWin._iTaskType != 5 && !vpWin.bMainTaskFinished)
-                {
-                    operLog.iEventStatus = -1;
-                    operLog.strOperEvent = "模板定位";
-                    operLog.strFailReason = "当前任务未结束";
-                    AddLog();
-                    ShowCurrentTaskNotFinishedWarning();
-                    return;
-                }
-                if (rts.iModelRole < 3)
-                {
-                    operLog.iEventStatus = -1;
-                    operLog.strOperEvent = "模板定位";
-                    operLog.strFailReason = "用户权限不够";
-                    AddLog();
-                    return;
-                }
-                if (rts.initStatus.iVPPStatus != 0)
-                {
-                    operLog.iEventStatus = -1;
-                    operLog.strOperEvent = "模板定位";
-                    operLog.strFailReason = "流程文件初始化失败";
-                    return;
-                }
-                int pmaJobIndex;
-                if (!TryGetSelectedPMAJob("模板定位", out pmaJobIndex))
-                    return;
-                operLog.strOperEvent = "模板定位";
-
-                bPMAEdit = !bPMAEdit;
-                if (bPMAEdit)
-                {
-                    iTmpType = vpWin._iTaskType;
-                   if (pmaV2[pmaJobIndex]==null)
-                        pmaV2[pmaJobIndex] = new CogPMAlignEditV2();
-                    pmaV2[pmaJobIndex].Subject = vpWin._pmaMT;
-                    
-                    splitContainer2.Panel1.Controls.Add(pmaV2[pmaJobIndex]);
-                    pmaV2[pmaJobIndex].Dock = DockStyle.Fill;
-                    vpWin.Visible = false;
-                    vpWin._iTaskType = 5;
-                    vpWin.bEnableActivate = false;
-                    operLog.iEventStatus = 0;
-                    ((Button)sender).FlatStyle = FlatStyle.Flat;
-                    vpWin.bMainTaskFinished = false;
-
-                    bVPPParamChanged = true;
-                }
-                else
-                {
-                    bool bSetPMA = vpWin.setPMA(pmaV2[pmaJobIndex].Subject,pmaJobIndex);
-                    vpWin.SaveTrainImage(pmaJobIndex, pmaV2[pmaJobIndex].Subject);  //保存模板图像
-
-                    splitContainer2.Panel1.Controls.Remove(pmaV2[pmaJobIndex]);
-                    
 
 
-                    vpWin._iTaskType = iTmpType;
-                    vpWin.bEnableActivate = true;
-                    ((Button)sender).FlatStyle = FlatStyle.Popup;
-                    vpWin.bMainTaskFinished = true;
 
-                    vpWin.Visible = true;
-                    if (!bSetPMA)
-                    {
-                        string pmaFailReason = "PMA模板写回未确认，继续发送对齐参数";
-                        if (vpWin.strErrInfo != null &&
-                            pmaJobIndex >= 0 &&
-                            pmaJobIndex < vpWin.strErrInfo.Length &&
-                            !string.IsNullOrWhiteSpace(vpWin.strErrInfo[pmaJobIndex]))
-                        {
-                            pmaFailReason += ": " + vpWin.strErrInfo[pmaJobIndex];
-                        }
 
-                        operLog.iEventStatus = 0;
-                        operLog.strOperEvent = "模板定位";
-                        operLog.strFailReason = pmaFailReason;
-                        AddLog();
-                    }
 
-                    int jobIndex = iJobIndex;
-                    if (jobIndex >= 0 && jobIndex < MaxLaserCards)
-                    {
-                        bReLoadBGImg = true;
-                        int card = GetCardSNByJob(jobIndex);
-                       
-                        vpWin.GetAlignRegion(ref alImParam[card], card);
-                        await SendAlignParamToJCZServer(card);
 
-                        // ★★★ 训练完成后，执行一次静默运行，刷新状态 ★★★
-                        await RunSilentOnceForJob(pmaJobIndex);
-                    }
-                 //   pmaV2.Dispose();
-                }
-            }
-        }
+
        
       
       
-        private bool CheckPMATrainedWithPrompt(int jobIndex)
-        {
-            if (vpWin.CheckPMATrained(jobIndex))
-                return true;
 
-            string errInfo = "PMA pattern is not trained. Retrain and save VPP";
-            if (vpWin.strErrInfo != null &&
-                jobIndex >= 0 &&
-                jobIndex < vpWin.strErrInfo.Length &&
-                !string.IsNullOrWhiteSpace(vpWin.strErrInfo[jobIndex]))
-            {
-                errInfo = vpWin.strErrInfo[jobIndex];
-            }
-
-            MessageBox.Show(errInfo, "PMA Not Trained", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-            return false;
-        }
         //重新训练PMA模板 
-        private async void btTrainPMA_Click(object sender, EventArgs e)
-        {
-            try
-            {
-                int pmaJobIndex;
-                if (!TryGetSelectedPMAJob("训练PMA模板", out pmaJobIndex))
-                    return;
-                //从界面更新参数到pmaParam
-                UpdatePMATrainParamFromUI();
-                //从pmaParam更新参数到VP中的PMA工具
-                vpWin.SetPMATrainParam(pmaParam, pmaJobIndex);
-                //从新训练PMA模板
-                vpWin.ReTrainPMA(pmaJobIndex);
-                if (!CheckPMATrainedWithPrompt(pmaJobIndex))
-                    return;
-                int jobIndex = pmaJobIndex;
-                
-                if (jobIndex >= 0 && jobIndex < MaxLaserCards)
-                {
-                    bReLoadBGImg = true;
-                    int card = GetCardSNByJob(jobIndex);
-                    vpWin.GetAlignRegion(ref alImParam[card], card);
-                    await SendAlignParamToJCZServer(card);
-                }
 
-                // ★★★ 训练完成后，执行一次静默运行，刷新状态 ★★★
-                await RunSilentOnceForJob(pmaJobIndex);
 
-                bVPPParamChanged = true;
-            }
-            catch { }
-        }
-        private void btPMARun_Click(object sender, EventArgs e)
-        {
-            try
-            {
-                int pmaJobIndex;
-                if (!TryGetSelectedPMAJob("定位测试", out pmaJobIndex))
-                    return;
-                //从界面更新参数到pmaParam
-                UpdatePMARunParamFromUI();
-                //从pmaParam更新参数到VP中的PMA工具
-                vpWin.SetPMARunParam(pmaParam, pmaJobIndex);
-                if (!CheckPMATrainedWithPrompt(pmaJobIndex))
-                {
-                    bVPPParamChanged = true;
-                    return;
-                }
-                //从新训练PMA模板
-                bool bLocate= vpWin.ReRunPMA(pmaJobIndex);
-                bVPPParamChanged = true;
-                if (bLocate)
-                {
-                    operLog.iEventStatus = 2;
-                    operLog.strOperEvent = "定位测试";
-                    pmaRes[pmaJobIndex] = vpWin.GetJobResult(pmaJobIndex);
-                    operLog.strFailReason = "分数:" + pmaRes[pmaJobIndex].dPMAScore.ToString("0.00")
-                   + "，X:" + pmaRes[pmaJobIndex].dTX.ToString("0.00") + "，Y:" + pmaRes[pmaJobIndex].dTY.ToString("0.00")
-                   + "，R:" + pmaRes[pmaJobIndex].dTR.ToString("0.00");
-                  //  operLog.strFailReason = "";
-                   AddLog();
-                }
-                else {
-                    operLog.iEventStatus = -1;
-                    operLog.strOperEvent = "定位测试";
-                    operLog.strFailReason = "定位失败";
-                    AddLog();
-                }
-            }
-            catch { }
-        }
-        private void btPMASearchRegion_Click(object sender, EventArgs e)
-        {
-            try { 
-            int pmaJobIndex;
-            if (!TryGetSelectedPMAJob("提取PMA测试图像", out pmaJobIndex))
-                return;
-            vpWin.SetPMASearchRegion(pmaJobIndex);
-            bVPPParamChanged = true;
-            }
-            catch { }
-        }
-        private void btPMAExtractTrainImage_Click(object sender, EventArgs e)
-        {
-            try
-            {
-                int pmaJobIndex;
-                if (!TryGetSelectedPMAJob("提取PMA训练图像", out pmaJobIndex))
-                    return;
-                bVPPParamChanged = true;
-                vpWin.ExtraTrainImage(pmaJobIndex, rts.onLS.bAcqFromCam, rts.onLS.bLock);
-            }
-            catch { }
-        } 
 
-        private void chkPMAAutoEdgeThre_CheckedChanged(object sender, EventArgs e)
-        {
-            if (chkPMAAutoEdgeThre.Checked)
-                nudPMATrainEdgeThre.Enabled = false;
-            else
-                nudPMATrainEdgeThre.Enabled = true;
-        }
+ 
 
-        private void chkPMAAutoGran_CheckedChanged(object sender, EventArgs e)
-        {
-            if (chkPMAAutoGran.Checked)
-            {
-                nudPMAFine.Enabled = false;
-                nudPMACoarse.Enabled = false;
-            }
-            else
-            {
-                nudPMAFine.Enabled = true;
-                nudPMACoarse.Enabled = true;
-            }
-        }
 
-        private void chkPMARunAutoEdgeThre_CheckedChanged(object sender, EventArgs e)
-        {
-            if (chkPMARunAutoEdgeThre.Checked)
-                nudPMARunEdgeThre.Enabled = false;
-            else
-                nudPMARunEdgeThre.Enabled = false; // 注意：原代码中 false 分支也是 false，可能是笔误，保留不动
-        }
 
-        private void chkPMARunWithAngle_CheckedChanged(object sender, EventArgs e)
-        {
-            if (chkPMARunWithAngle.Checked)
-            {
-                nudPMARunAngleD.Enabled = true;
-                nudPMARunAngleU.Enabled = true;
-            }
-            else
-            {
-                nudPMARunAngleD.Enabled = false;
-                nudPMARunAngleU.Enabled = false;
-            }
-        }
+
+
+
+
+
 
       
 
@@ -3391,238 +2922,49 @@ namespace VisionApplication
         #region  //9点标定模板分割 
 
         // 从VP获取标定参数并更新UI
-        private void UpdateLaserVisionCalibParam2UIFromVP()
-        {
-            vpWin.GetCalibPoint(ref dCalibPoint, iJobIndex);
-            Update9PointCalibPoint2UIFromVar();
-            vpWin.GetCalibBlobParam(ref cbp, iJobIndex);
-            Update9PointBlobParam2UIFromVar();
-            vpWin.Get9PointCalibRes(ref cr, iJobIndex);
-            UpdateCalibResult2UIFromVar(cr);
-        }
 
-        private void UpdateBlobParam2VPFromUI(int jobIndex)
-        {
-            UpdateCalibBlobParam2VarFromUI();
-            vpWin.SetCalibBlobParam(cbp, jobIndex);
-        }
-        private bool UpdateLaserVisionCalibParam2VPFromUI(int jobIndex)
-        {
-            bool bNormal = true;
-            bNormal &= Update9PointCalibPoint2VarFromUI(); //从界面获取9点标定数据
-            vpWin.SetCalibPoint2NPointTool(dCalibPoint, jobIndex); //将标定数据更新到NPoint标定工具
-            UpdateCalibBlobParam2VarFromUI();
-            vpWin.SetCalibBlobParam(cbp, jobIndex);
-            return bNormal;
-        }
 
-        private void Update9PointCalibPoint2UIFromVar()
-        {
-            dgvMarkCood.Rows.Clear();
-            for (int i = 0; i < dCalibPoint.Length / 4; i++)
-            {
-                dgvMarkCood.Rows.Add();
-                dgvMarkCood.Rows[i].HeaderCell.Value = (i + 1).ToString();
-                dgvMarkCood.Rows[i].Cells[0].Value = dCalibPoint[i * 4].ToString("0.000");
-                dgvMarkCood.Rows[i].Cells[1].Value = dCalibPoint[i * 4 + 1].ToString("0.000");
-                dgvMarkCood.Rows[i].Cells[2].Value = dCalibPoint[i * 4 + 2];
-                dgvMarkCood.Rows[i].Cells[3].Value = dCalibPoint[i * 4 + 3];
-            }
-        }
 
-        private bool Update9PointCalibPoint2VarFromUI()
-        {
-            int nP = dgvMarkCood.Rows.Count;
-            if (dCalibPoint == null || dCalibPoint.Length != nP * 4)
-                dCalibPoint = new double[nP * 4];
-            bool bNormal = true;
-            for (int i = 0; i < nP; i++)
-            {
-                bNormal &= double.TryParse(dgvMarkCood.Rows[i].Cells[0].Value.ToString(), out dCalibPoint[i * 4]);
-                bNormal &= double.TryParse(dgvMarkCood.Rows[i].Cells[1].Value.ToString(), out dCalibPoint[i * 4 + 1]);
-                bNormal &= double.TryParse(dgvMarkCood.Rows[i].Cells[2].Value.ToString(), out dCalibPoint[i * 4 + 2]);
-                bNormal &= double.TryParse(dgvMarkCood.Rows[i].Cells[3].Value.ToString(), out dCalibPoint[i * 4 + 3]);
-            }
-            return bNormal;
-        }
 
-        private void Update9PointBlobParam2UIFromVar()
-        {
-            cmbPolarity.SelectedIndex = cbp.bPolarity ? 0 : 1;
-            cmbThreModel.SelectedIndex = cbp.iSegType;
-            numUDThre.Value = Math.Max(cbp.iThre,1);
-            numUDAreaMin.Value = Math.Max(cbp.iAreaMin, 2000);
-            numUDAreaMax.Value = Math.Max(cbp.iAreaMax,2000);
-        }
 
-        private void UpdateCalibBlobParam2VarFromUI()
-        {
-            cbp.bPolarity = cmbPolarity.SelectedIndex == 0;
-            cbp.iSegType = cmbThreModel.SelectedIndex;
-            cbp.iThre = (int)numUDThre.Value;
-            cbp.iAreaMin = (int)numUDAreaMin.Value;
-            cbp.iAreaMax = (int)numUDAreaMax.Value;
-        }
 
-        private void UpdateCalibResult2UIFromVar(CalibRes cr)
-        {
-            tbCalibCentX.Text = cr.dTX.ToString("0.00");
-            tbCalibCentY.Text = cr.dTY.ToString("0.00");
-            tbCalibScale.Text = cr.dScale.ToString("0.00");
-            tbCalibXYRatio.Text = cr.dXYRatio.ToString("0.00");
-            tbCalibRotate.Text = cr.dTR.ToString("0.00");
-            tbCalibSkew.Text = cr.dSkew.ToString("0.00");
-            tbCalibErr.Text = cr.dErr.ToString("0.00");
-        }
+
+
+
+
+
+
+
+
 
         #region blob 参数修改
-        private void cmbPolarity_SelectedIndexChanged(object sender, EventArgs e) { 
-            UpdateBlobParam2VPFromUI(iJobIndex);
-        }
-        private void cmbThreModel_SelectedIndexChanged(object sender, EventArgs e) {
-            UpdateBlobParam2VPFromUI(iJobIndex);
-        }
-        private void trackBarThre_ValueChanged(object sender, EventArgs e)
-        {
-            numUDThre.Value = trackBarThre.Value;
-            UpdateBlobParam2VPFromUI(iJobIndex);
-        }
-        private void numUDThre_ValueChanged(object sender, EventArgs e)
-        {            
-            trackBarThre.Value = (int)numUDThre.Value;
-            UpdateBlobParam2VPFromUI(iJobIndex);
-        }
-        private void numUDAreaMin_ValueChanged(object sender, EventArgs e) {
-            UpdateBlobParam2VPFromUI(iJobIndex);
-        }
-        private void numUDAreaMax_ValueChanged(object sender, EventArgs e) {
-            UpdateBlobParam2VPFromUI(iJobIndex);
-        }
+
+
+
+
+
+
         #endregion
 
-        private void UpdateCalibTemplate2VarFromUI()
-        {
-            cup.calTP.iRow = (int)numUDRow.Value;
-            cup.calTP.iCol = (int)numUDCol.Value;
-            cup.calTP.dRadius = (double)numUDRad.Value;
-            cup.calTP.dDisX = (double)numUDDisX.Value;
-            cup.calTP.dDisY = (double)numUDDisY.Value;
-            cup.calTP.dCentX = (double)numUDCenX.Value;
-            cup.calTP.dCentY = (double)numUDCenY.Value;
 
-            if (icamSelectInd < 0) return;
-            int count = cup.calTP.iRow * cup.calTP.iCol;
-            featurePointNum = count;
-            if (dCalibPointLaser.Length != count * 2)
-                dCalibPointLaser = new double[count * 2];
-            int ind = 0;
-            for (double i = -(cup.calTP.iRow - 1) / 2; i <= (cup.calTP.iRow - 1) / 2; i++)
-            {
-                for (double j = -(cup.calTP.iCol - 1) / 2; j <= (cup.calTP.iCol - 1) / 2; j++)
-                {
-                    dCalibPointLaser[ind * 2] = j * cup.calTP.dDisX;
-                    dCalibPointLaser[ind * 2 + 1] = i * cup.calTP.dDisY;
-              /*      if (cup.p_Cam[icamSelectInd].iFlipType == 1)
-                        dCalibPointLaser[ind * 2] = -j * cup.calTP.dDisX;
-                    if (cup.p_Cam[icamSelectInd].iFlipType == 2)
-                        dCalibPointLaser[ind * 2 + 1] = -i * cup.calTP.dDisY;*/
-                    ind++;
-                }
-            }
-        }
 
-        private void UpdateLaserVisionCalibTemplate2UIFromVar()
-        {
-            numUDRow.Value = cup.calTP.iRow;
-            numUDCol.Value = cup.calTP.iCol;
-            numUDRad.Value = (decimal)cup.calTP.dRadius;
-            numUDDisX.Value = (decimal)cup.calTP.dDisX;
-            numUDDisY.Value = (decimal)cup.calTP.dDisY;
-            numUDCenX.Value = (decimal)cup.calTP.dCentX;
-            numUDCenY.Value = (decimal)cup.calTP.dCentY;
-        }
+
 
         #region 模板参数修改事件
-        private void numUDRow_ValueChanged(object sender, EventArgs e) { UpdateCalibTemplate2VarFromUI(); }
-        private void numUDCol_ValueChanged(object sender, EventArgs e) { UpdateCalibTemplate2VarFromUI(); }
-        private void numUDRad_ValueChanged(object sender, EventArgs e) { UpdateCalibTemplate2VarFromUI(); }
-        private void numUDCenX_ValueChanged(object sender, EventArgs e) { UpdateCalibTemplate2VarFromUI(); }
-        private void numUDCenY_ValueChanged(object sender, EventArgs e) { UpdateCalibTemplate2VarFromUI(); }
-        private void numUDDisX_ValueChanged(object sender, EventArgs e) { UpdateCalibTemplate2VarFromUI(); }
-        private void numUDDisY_ValueChanged(object sender, EventArgs e) { UpdateCalibTemplate2VarFromUI(); }
+
+
+
+
+
+
+
         #endregion
 
         //2026年6月17日 
-        private void UpdateCalibPointTableFromVar()
-        {
-       //     if((dCalibPointLaser[0]== dCalibPointLaser[2]) &&
-         //       (dCalibPointLaser[1] == dCalibPointLaser[3]))
-            {
-                CalcuLaserCoord();
-            } 
-            dgvMarkCood.Rows.Clear();
-            for (int i = 0; i < featurePointNum; i++)
-            {
-                dgvMarkCood.Rows.Add();
-                dgvMarkCood.Rows[i].HeaderCell.Value = (i + 1).ToString();
-                dgvMarkCood.Rows[i].Cells[0].Value = dCalibPointIm[i * 2].ToString("0.000");
-                dgvMarkCood.Rows[i].Cells[1].Value = dCalibPointIm[i * 2 + 1].ToString("0.000");
-                dgvMarkCood.Rows[i].Cells[2].Value = dCalibPointLaser[i * 2];
-                dgvMarkCood.Rows[i].Cells[3].Value = dCalibPointLaser[i * 2 + 1];
-            }
-        }
+
 
         #region blob工具高级设置
-        private void btCalibBlobParam_Click(object sender, EventArgs e)
-        {
-            if (vpWin._iTaskType != 5 && !vpWin.bMainTaskFinished)
-            {
-                operLog.iEventStatus = -1;
-                operLog.strOperEvent = "高级设置";
-                operLog.strFailReason = "当前任务没有结束";
-                AddLog();
-                ShowCurrentTaskNotFinishedWarning();
-                return;
-            }
-            if (rts.iModelRole < 3)
-            {
-                operLog.iEventStatus = -1;
-                operLog.strOperEvent = "模板定位";
-                operLog.strFailReason = "用户权限不够";
-                AddLog();
-                return;
-            }
-            bBlobEdit = !bBlobEdit;
-            if (bBlobEdit)
-            {
-                iTmpType = vpWin._iTaskType;
-                blobV2 = new CogBlobEditV2();
-                blobV2.Subject = vpWin._blobCalib;
-                splitContainer2.Panel1.Controls.Add(blobV2);
-                blobV2.Dock = DockStyle.Fill;
-                vpWin.Visible = false;
-                bVPPParamChanged = true;
 
-                vpWin._iTaskType = 5;
-                vpWin.bEnableActivate = false;
-                operLog.iEventStatus = 0;
-                ((Button)sender).FlatStyle = FlatStyle.Flat;
-                vpWin.bMainTaskFinished = false;
-            }
-            else
-            {
-                vpWin.setBlob(blobV2.Subject, iJobIndex);
-                splitContainer3.Panel1.Controls.Remove(blobV2);
-                blobV2.Dispose();
-
-                vpWin._iTaskType = iTmpType;
-                vpWin.bEnableActivate = true;
-                ((Button)sender).FlatStyle = FlatStyle.Popup;
-                vpWin.bMainTaskFinished = true;
-
-                vpWin.Visible = true;
-            }
-        }
         #endregion
 
         /// <summary>
@@ -3642,430 +2984,37 @@ namespace VisionApplication
         /// <summary>
         /// 获取生成后的标定模板路径。
         /// </summary>
-        private string GetCalibTemplatePath()
-        {
-            string configuredPath = cup.p_Paf.strExportPath;
-            if (!string.IsNullOrWhiteSpace(configuredPath))
-            {
-                configuredPath = configuredPath.Trim();
-                string extension = Path.GetExtension(configuredPath);
-                bool looksLikeDirectory =
-                    configuredPath.EndsWith(Path.DirectorySeparatorChar.ToString()) ||
-                    configuredPath.EndsWith(Path.AltDirectorySeparatorChar.ToString()) ||
-                    Directory.Exists(configuredPath) ||
-                    string.IsNullOrEmpty(extension);
 
-                if (looksLikeDirectory)
-                    return Path.Combine(configuredPath, "calibTemplate.ezd");
-
-                return configuredPath;
-            }
-
-            return Path.Combine(cup.p_Paf.ManuMarkPath, "calibTemplate.ezd");
-        }
 
         /// <summary>
         /// 获取空白标定模板路径。
         /// 优先使用输出文件同目录下的 *_base.ezd，便于保留“空模板 + 生成模板”两个文件。
         /// </summary>
-        private string GetCalibTemplateBasePath(string templatePath)
-        {
-            if (string.IsNullOrEmpty(templatePath))
-                return Path.Combine(cup.p_Paf.ManuMarkPath, "calibTemplate_base.ezd");
 
-            string directory = Path.GetDirectoryName(templatePath);
-            if (string.IsNullOrEmpty(directory))
-                directory = cup.p_Paf.ManuMarkPath;
-
-            string extension = Path.GetExtension(templatePath);
-            if (string.IsNullOrEmpty(extension))
-                extension = ".ezd";
-
-            string fileName = Path.GetFileNameWithoutExtension(templatePath);
-            if (string.IsNullOrEmpty(fileName))
-                fileName = "calibTemplate";
-
-            string sameFolderBasePath = Path.Combine(directory, fileName + "_base" + extension);
-            if (File.Exists(sameFolderBasePath))
-                return sameFolderBasePath;
-
-            string defaultBasePath = Path.Combine(cup.p_Paf.ManuMarkPath, "calibTemplate_base.ezd");
-            if (File.Exists(defaultBasePath))
-                return defaultBasePath;
-
-            return sameFolderBasePath;
-        }
 
         /// <summary>
         /// 加载标定模板
         /// </summary>
-        private async Task<LCZControlParam> LoadCalibTemplateAsync(LaserCommandDispatcher dispatcher, int card, string templatePath)
-        {
-            var loadParam = new LCZControlParam
-            {
-                cmdType = 4,
-                cardSN = card,
-                strFileName = templatePath,
-                ind3 = 1
-            };
-            return await dispatcher.SendCommandAsync(loadParam, 5000);
-        }
+
         /// <summary>
         /// 创建十字线文件（用于标定）
         /// </summary>
-        private async Task<bool> CreateCrossTemplateAsync()
-        {
-            int card = currentCardSN;
-            var dispatcher = laserDispatchers[card];
-            if (dispatcher == null) return false;
 
-            string crossPath = Path.Combine(cup.p_Paf.ManuMarkPath, "Cross.ezd");
-
-            try
-            {
-                // 十字线参数（可从UI获取或使用默认值）
-                double crossLength = 10.0;   // 十字线长度
-                double lineWidth = 0.1;      // 线宽（如果服务端支持）
-
-                // 添加水平线
-                var addHLineParam = new LCZControlParam
-                {
-                    cmdType = 35,                            // 添加线段
-                    cardSN = card,
-                    dParam1 = -crossLength / 2,              // 起点X
-                    dParam2 = 0,                             // 起点Y
-                    dParam3 = crossLength / 2,               // 终点X
-                    dParam4 = 0,                             // 终点Y
-                    strEntyName = "水平线",
-                    ind1 = 2                                 // 笔号
-                };
-
-                var hResult = await dispatcher.SendCommandAsync(addHLineParam, 5000);
-                if (hResult.nErr != 0) return false;
-
-                // 添加垂直线
-                var addVLineParam = new LCZControlParam
-                {
-                    cmdType = 35,
-                    cardSN = card,
-                    dParam1 = 0,
-                    dParam2 = -crossLength / 2,
-                    dParam3 = 0,
-                    dParam4 = crossLength / 2,
-                    strEntyName = "垂直线",
-                    ind1 = 2
-                };
-
-                var vResult = await dispatcher.SendCommandAsync(addVLineParam, 5000);
-                if (vResult.nErr != 0) return false;
-
-                // 保存文件
-                var saveParam = new LCZControlParam
-                {
-                    cmdType = 5,
-                    cardSN = card,
-                    strFileName = crossPath
-                };
-
-                var saveResult = await dispatcher.SendCommandAsync(saveParam, 5000);
-                return saveResult.nErr == 0;
-            }
-            catch
-            {
-                return false;
-            }
-        }
 
         /// <summary>
         /// 创建方框文件（用于视野标定）
         /// </summary>
-        private async Task<bool> CreateSquareTemplateAsync()
-        {
-            int card = currentCardSN;
-            var dispatcher = laserDispatchers[card];
-            if (dispatcher == null) return false;
 
-            string squarePath = Path.Combine(cup.p_Paf.ManuMarkPath, "Square.ezd");
-
-            try
-            {
-                double squareSize = 20.0;  // 方框边长
-
-                // 通过4条线段组成方框
-                double half = squareSize / 2;
-
-                // 上边线
-                var topLine = new LCZControlParam
-                {
-                    cmdType = 35,
-                    cardSN = card,
-                    dParam1 = -half,
-                    dParam2 = -half,
-                    dParam3 = half,
-                    dParam4 = -half,
-                    strEntyName = "上边线",
-                    ind1 = 2
-                };
-                await dispatcher.SendCommandAsync(topLine, 5000);
-
-                // 下边线
-                var bottomLine = new LCZControlParam
-                {
-                    cmdType = 35,
-                    cardSN = card,
-                    dParam1 = -half,
-                    dParam2 = half,
-                    dParam3 = half,
-                    dParam4 = half,
-                    strEntyName = "下边线",
-                    ind1 = 2
-                };
-                await dispatcher.SendCommandAsync(bottomLine, 5000);
-
-                // 左边线
-                var leftLine = new LCZControlParam
-                {
-                    cmdType = 35,
-                    cardSN = card,
-                    dParam1 = -half,
-                    dParam2 = -half,
-                    dParam3 = -half,
-                    dParam4 = half,
-                    strEntyName = "左边线",
-                    ind1 = 2
-                };
-                await dispatcher.SendCommandAsync(leftLine, 5000);
-
-                // 右边线
-                var rightLine = new LCZControlParam
-                {
-                    cmdType = 35,
-                    cardSN = card,
-                    dParam1 = half,
-                    dParam2 = -half,
-                    dParam3 = half,
-                    dParam4 = half,
-                    strEntyName = "右边线",
-                    ind1 = 2
-                };
-                await dispatcher.SendCommandAsync(rightLine, 5000);
-
-                // 保存文件
-                var saveParam = new LCZControlParam
-                {
-                    cmdType = 5,
-                    cardSN = card,
-                    strFileName = squarePath
-                };
-
-                var saveResult = await dispatcher.SendCommandAsync(saveParam, 5000);
-                return saveResult.nErr == 0;
-            }
-            catch
-            {
-                return false;
-            }
-        }
 
         //2026年6月17日
-        private void CalcuLaserCoord()
-        {
-            int featureCount = cup.calTP.iRow * cup.calTP.iCol;
-            featurePointNum = featureCount;
-            dCalibPointLaser = new double[featureCount * 2];
-            int ind = 0;
-            for (double i = -(cup.calTP.iRow - 1) / 2; i <= (cup.calTP.iRow - 1) / 2; i++)
-            {
-                for (double j = -(cup.calTP.iCol - 1) / 2; j <= (cup.calTP.iCol - 1) / 2; j++)
-                {
-                    dCalibPointLaser[ind * 2] = j * cup.calTP.dDisX;
-                    dCalibPointLaser[ind * 2 + 1] = i * cup.calTP.dDisY;
 
-                    // 根据相机镜像设置调整坐标方向
-                /*    if (cup.p_Cam[iJobIndex].iFlipType == 1)
-                        dCalibPointLaser[ind * 2] = -j * cup.calTP.dDisX;
-                    if (cup.p_Cam[iJobIndex].iFlipType == 2)
-                        dCalibPointLaser[ind * 2 + 1] = -i * cup.calTP.dDisY;*/
-                    ind++;
-                }
-            }
-        }
         /// <summary>
          /// 创建9点标定模板（动态生成方形阵列填充圆）
          /// </summary>
-        private async Task<bool> CreateCalibTemplateAsync()
-        {
-            int card = currentCardSN;
-            var dispatcher = laserDispatchers[card];
-            if (dispatcher == null)
-            {
-                operLog.iEventStatus = -1;
-                operLog.strOperEvent = "创建标定模板";
-                operLog.strFailReason = "激光调度器未初始化";
-                AddLog();
-                return false;
-            }
 
-            string templatePath = GetCalibTemplatePath();
-            string baseTemplatePath = GetCalibTemplateBasePath(templatePath);
 
-            try
-            {
-                operLog.strOperEvent = "创建标定模板";
-
-                if (string.IsNullOrEmpty(templatePath))
-                {
-                    operLog.iEventStatus = -1;
-                    operLog.strFailReason = "生成模板路径为空";
-                    AddLog();
-                    return false;
-                }
-
-                string templateFullPath = Path.GetFullPath(templatePath);
-                string baseTemplateFullPath = Path.GetFullPath(baseTemplatePath);
-                if (string.Equals(templateFullPath, baseTemplateFullPath, StringComparison.OrdinalIgnoreCase))
-                {
-                    operLog.iEventStatus = -1;
-                    operLog.strFailReason = $"基础模板路径不能与生成模板路径相同: {templateFullPath}";
-                    AddLog();
-                    return false;
-                }
-
-                if (!File.Exists(baseTemplateFullPath))
-                {
-                    operLog.iEventStatus = -1;
-                    operLog.strFailReason = $"未找到空白标定模板: {baseTemplateFullPath}";
-                    AddLog();
-                    return false;
-                }
-
-                string templateDirectory = Path.GetDirectoryName(templateFullPath);
-                if (!string.IsNullOrEmpty(templateDirectory) && !Directory.Exists(templateDirectory))
-                    Directory.CreateDirectory(templateDirectory);
-
-                // 1. 从UI更新模板参数
-                UpdateCalibTemplate2VarFromUI();
-
-              
-
-                // 2. 先加载空白模板，确保基础文件保留不变，并清空当前实体库。
-                var loadBaseResult = await LoadCalibTemplateAsync(dispatcher, card, baseTemplateFullPath);
-                if (loadBaseResult.nErr != 0)
-                {
-                    operLog.iEventStatus = -1;
-                    operLog.strFailReason = $"加载空白模板失败: {baseTemplateFullPath} -> {GetErrorText(loadBaseResult.nErr)}";
-                    AddLog();
-                    return false;
-                }
-
-                // 3. 重新计算激光坐标点
-                CalcuLaserCoord();
-                int featureCount = cup.calTP.iRow * cup.calTP.iCol;
-              /*  featurePointNum = featureCount;
-                dCalibPointLaser = new double[featureCount * 2];
-                int ind = 0;
-                for (double i = -(cup.calTP.iRow - 1) / 2; i <= (cup.calTP.iRow - 1) / 2; i++)
-                {
-                    for (double j = -(cup.calTP.iCol - 1) / 2; j <= (cup.calTP.iCol - 1) / 2; j++)
-                    {
-                        dCalibPointLaser[ind * 2] = j * cup.calTP.dDisX;
-                        dCalibPointLaser[ind * 2 + 1] = i * cup.calTP.dDisY;
-
-                        // 根据相机镜像设置调整坐标方向
-                        if (cup.p_Cam[icamSelectInd].iFlipType == 1)
-                            dCalibPointLaser[ind * 2] = -j * cup.calTP.dDisX;
-                        if (cup.p_Cam[icamSelectInd].iFlipType == 2)
-                            dCalibPointLaser[ind * 2 + 1] = -i * cup.calTP.dDisY;
-                        ind++;
-                    }
-                }*/
-
-                // 4. 依次创建每个填充圆对象
-
-                for (int i = 0; i < featureCount; i++)
-                {
-                    // 添加圆对象
-                    var addCircleParam = new LCZControlParam
-                    {
-                        cmdType = 34,                           // 添加圆对象
-                        cardSN = card,
-                        dParam1 = dCalibPointLaser[i * 2],      // X坐标
-                        dParam2 = dCalibPointLaser[i * 2 + 1],  // Y坐标
-                        dParam3 = cup.calTP.dRadius,            // 半径
-                        strEntyName = "特征圆" + (i + 1).ToString(),
-                        ind1 = 2                                 // 笔号
-                    };
-
-                    var addResult = await dispatcher.SendCommandAsync(addCircleParam, 5000);
-                    if (addResult.nErr != 0)
-                    {
-                        operLog.iEventStatus = -1;
-                        operLog.strOperEvent = "创建标定模板";
-                        operLog.strFailReason = $"添加圆 {i + 1} 失败: 坐标({dCalibPointLaser[i * 2]:F3},{dCalibPointLaser[i * 2 + 1]:F3}) 半径({cup.calTP.dRadius:F3}) -> {GetErrorText(addResult.nErr)}";
-                        AddLog();
-                        return false;
-                    }
-
-                    // 设置圆填充（命令码38，启用填充）
-                    var fillParam = new LCZControlParam
-                    {
-                        cmdType = 38,                           // 设置填充
-                        cardSN = card,
-                        strEntyName = "特征圆" + (i + 1).ToString(),
-                        ind1 = 1                                 // 1=启用填充, 0=不填充
-                    };
-
-                    try
-                    {
-                        await dispatcher.SendCommandAsync(fillParam, 3000);
-                    }
-                    catch (TimeoutException)
-                    {
-                        // 填充设置失败不影响主要功能，继续执行
-                    }
-                }
-
-                // 5. 保存模板文件
-                var saveParam = new LCZControlParam
-                {
-                    cmdType = 5,                                // 保存文件
-                    cardSN = card,
-                    strFileName = templateFullPath
-                };
-
-                var saveResult = await dispatcher.SendCommandAsync(saveParam, 5000);
-                if (saveResult.nErr != 0)
-                {
-                    operLog.iEventStatus = -1;
-                    operLog.strOperEvent = "创建标定模板";
-                    operLog.strFailReason = $"保存模板文件失败: {templateFullPath} -> {GetErrorText(saveResult.nErr)}";
-                    AddLog();
-                    return false;
-                }
-
-                operLog.iEventStatus = 0;
-                operLog.strOperEvent = "创建标定模板";
-                operLog.strFailReason = $"基础模板: {baseTemplateFullPath} -> 生成模板: {templateFullPath}，共 {featureCount} 个填充圆";
-                AddLog();
-
-                return true;
-            }
-            catch (Exception ex)
-            {
-                operLog.iEventStatus = -1;
-                operLog.strOperEvent = "创建标定模板";
-                operLog.strFailReason = ex.Message;
-                AddLog();
-                return false;
-            }
-        }
-        private void MarkCalibTemplate() { }
        
-        private void LoadNewTemplate()
-        {
-            UpdateCalibTemplate2VarFromUI();
 
-        }
 
         /// <summary>
         /// 标刻9点标定模板（方形阵列圆点）
@@ -4081,273 +3030,21 @@ namespace VisionApplication
         /// 标刻9点标定模板（动态生成阵列填充圆并标刻）
         /// 对应 JCZServer 中的命令 44
         /// </summary>
-        private async void btMarkCalib_Click(object sender, EventArgs e)
-        {
-            // 1. 激光条件检查
-            if (!LaserCondiction(1))
-            {
-                operLog.iEventStatus = -1;
-                operLog.strOperEvent = "标刻标定模板";
-                operLog.strFailReason = "激光不满足标刻条件";
-                AddLog();
-                return;
-            }
 
-            int card = currentCardSN;
-            var dispatcher = laserDispatchers[card];
-            if (dispatcher == null)
-            {
-                operLog.iEventStatus = -1;
-                operLog.strOperEvent = "标刻标定模板";
-                operLog.strFailReason = "激光调度器未初始化";
-                AddLog();
-                return;
-            }
-
-            // 2. 从 UI 获取标定模板参数（行、列、半径、间距、中心等）
-            int rows = (int)numUDRow.Value;
-            int cols = (int)numUDCol.Value;
-            double radius = (double)numUDRad.Value;
-            double spacingX = (double)numUDDisX.Value;
-            double spacingY = (double)numUDDisY.Value;
-            double centerX = (double)numUDCenX.Value;
-            double centerY = (double)numUDCenY.Value;
-            string namePrefix = "CalibPoint";           // 对象名前缀，可自定义
-            string savePath = GetCalibTemplatePath();   // 保存生成的模板文件路径
-            string savecalilbPath=Path.Combine(cup.p_Paf.ManuMarkPath, "calibTemplate.ezd");
-            // 3. 设置激光工作状态
-            iLaserWorkingTypes[card] = 1;
-            UpdateButtonStyle(btFunMark, true);
-
-            try
-            {
-                // 4. 构建命令参数（命令 44）
-                var param = new LCZControlParam
-                {
-                    cmdType = 45,                       // 生成阵列填充圆模板并标刻
-                    cardSN = card,
-                    ind1 = rows,
-                    ind2 = cols,
-                    dParam1 = centerX,
-                    dParam2 = centerY,
-                    dParam3 = radius,
-                    dParam4 = spacingX,
-                    dParam5 = spacingY,
-                    strEntyName = namePrefix,
-                    strFileName = savecalilbPath,
-                    bOpen = true,                       // 生成后直接加工
-                    ind3 = 1                            // 标记为标定模板标刻
-                };
-
-                operLog.strOperEvent = "标刻标定模板";
-                operLog.iEventStatus = 0;
-                AddLog();
-
-                // 5. 发送命令并等待完成（服务端会生成模板并标刻）
-                await ShowLoadingFormAsync(async () =>
-                {
-                    var result = await dispatcher.SendCommandAsync(param, 20000);
-
-                    if (result.nErr != 0)
-                    {
-                        throw new Exception($"标刻失败: {GetErrorText(result.nErr)}");
-                    }
-                });
-
-                // 6. 标刻完成后，等待激光稳定时间适当长点，否则有亮光
-                await Task.Delay(500);
-
-                // 7. 采集图像并分析（Blob 提取特征点坐标）
-                bool blobSuccess = await CaptureAndAnalyzeCalibImageAsync();
-
-                if (blobSuccess)
-                {
-                    operLog.iEventStatus = 0;
-                    operLog.strOperEvent = "标刻标定模板";
-                    operLog.strFailReason = $"成功获取 {dCalibPointIm.Length / 2} 个标定点";
-                    AddLog();
-                }
-                else
-                {
-                    operLog.iEventStatus = -1;
-                    operLog.strOperEvent = "标刻标定模板";
-                    operLog.strFailReason = "Blob 分析未检测到足够标定点";
-                    AddLog();
-                }
-            }
-            catch (TimeoutException)
-            {
-                operLog.iEventStatus = -1;
-                operLog.strOperEvent = "标刻标定模板";
-                operLog.strFailReason = "标刻超时";
-                AddLog();
-            }
-            catch (Exception ex)
-            {
-                operLog.iEventStatus = -1;
-                operLog.strOperEvent = "标刻标定模板";
-                operLog.strFailReason = ex.Message;
-                AddLog();
-            }
-            finally
-            {
-                vpWin.bMainTaskFinished = true;
-                SafeCloseLoadingForm();
-                iLaserWorkingTypes[card] = 0;
-                UpdateButtonStyle(btFunMark, false);
-
-                // 标刻完成后重新加载当前板卡对应的标准模板文件（routeX.ezd）
-                await ReloadCurrentRouteTemplateAsync();
-            }
-        }
         /// <summary>
         /// 显示等待窗体并执行异步操作
         /// </summary>
-        private async Task ShowLoadingFormAsync(Func<Task> asyncAction)
-        {
-            var tcs = new TaskCompletionSource<bool>();
 
-            this.Invoke(new Action(() =>
-            {
-                loadingForm = new LoadingForm();
-                loadingForm.Shown += async (s, args) =>
-                {
-                    try
-                    {
-                        await asyncAction();
-                        tcs.SetResult(true);
-                    }
-                    catch (Exception ex)
-                    {
-                        tcs.SetException(ex);
-                    }
-                    finally
-                    {
-                        SafeCloseLoadingForm();
-                    }
-                };
-                loadingForm.Show();
-            }));
-
-            await tcs.Task;
-        }
 
         /// <summary>
         /// 采集并分析标定图像（异步版本）
         /// </summary>
-        private async Task<bool> CaptureAndAnalyzeCalibImageAsync()
-        {
-            var tcs = new TaskCompletionSource<bool>();
 
-            this.Invoke(new Action(() =>
-            {
-                try
-                {
-                    // 采集图像
-                    CaptureCalibImage();
 
-                    //更新图像坐标（包括激光坐标和图像坐标）
-                    bool success = UpdateCalibData();
-                    if(success)
-                        success &= ExeNPointCalib();
 
-                    tcs.SetResult(success);
-                }
-                catch (Exception ex)
-                {
-                    tcs.SetException(ex);
-                }
-            }));
 
-            return await tcs.Task;
-        }
-        private bool UpdateCalibData()
-        {
-            bool success = vpWin.GetCalibBlobCoord(cup.calTP.iRow, cup.calTP.iCol, ref dCalibPointIm, iJobIndex);
 
-            if (success)
-            {
-                //更新图像和激光坐标到Table中
-                UpdateCalibPointTableFromVar();
-                bVPPParamChanged = true; 
-            }
-            else
-            {
-                operLog.iEventStatus = -1;
-                operLog.strOperEvent = "标刻标定模板";
-                operLog.strFailReason = "Blob分析失败，未检测到足够的标定点";
-                AddLog();
-            }
-            return success;
-        }
-        private void btUpdateCalibData_Click(object sender, EventArgs e)
-        {
-            var tcs = new TaskCompletionSource<bool>();
-            if (!vpWin.bMainTaskFinished)
-            {
-                operLog.iEventStatus = -1;
-                operLog.strOperEvent = "更新标定数据";
-                operLog.strFailReason = "当前任务没有结束";
-                AddLog();
-                ShowCurrentTaskNotFinishedWarning();
-                return;
-            }
-            if(rts.onLS.bLock)  //是否重新采集图像，提取坐标
-                CaptureCalibImage();
 
-            bool bSucc = UpdateCalibData();
-            if (bSucc)
-                bSucc &= ExeNPointCalib();
-            tcs.SetResult(bSucc);
-            if (bSucc)
-                operLog.iEventStatus = 0;
-            else
-                operLog.iEventStatus = -1;
-            operLog.strOperEvent = "更新标定数据";
-            operLog.strFailReason = "标定失败";
-            AddLog();
-
-            /* vpWin.GetCalibBlobCoord(cup.calTP.iRow, cup.calTP.iCol, ref dCalibPointIm, iJobIndex);
-             UpdateCalibPointTable();*/
-        }
-
-        private void btCalib_Click(object sender, EventArgs e)
-        {
-            if (!vpWin.bMainTaskFinished)
-            {
-                operLog.iEventStatus = -1;
-                operLog.strOperEvent = "标定";
-                operLog.strFailReason = "当前任务没有结束";
-                AddLog();
-                ShowCurrentTaskNotFinishedWarning();
-                return;
-            }
-            bool bSucc=ExeNPointCalib();
-            if (bSucc)
-                operLog.iEventStatus = 0;
-            else
-                operLog.iEventStatus = -1;
-            operLog.strOperEvent = "更新标定数据";
-            operLog.strFailReason = "标定失败";
-            AddLog();
-        }
-        private bool ExeNPointCalib()
-        {
-            //更新数据到NPoint工具
-            bool bNormal = UpdateLaserVisionCalibParam2VPFromUI();
-            if (bNormal)
-            {
-                bVPPParamChanged = true;
-                cr = vpWin._9PointCalib(dCalibPoint, iJobIndex);
-                UpdateCalibResult2UIFromVar(cr);
-
-                bNormal=vpWin.ReTrainPMAWithUpdateCS(iJobIndex);
-
-                // ★★★ 标定完成后，执行一次静默运行，刷新状态 ★★★
-                RunSilentOnceForJob(iJobIndex);
-            }
-            return bNormal;
-        }
 
 
         /// <summary>
@@ -4358,241 +3055,22 @@ namespace VisionApplication
        
 
        
-        private async Task RunSilentOnceForJob(int jobIndex)
-        {
-            if (vpWin == null || jobIndex < 0 || jobIndex >= maxCameraNum)
-                return;
 
-            // 如果视觉任务正忙，跳过（防止冲突）
-            if (!vpWin.bMainTaskFinished)
-                return;
 
-            // 设置静默标志
-            _skipStatUpdateForCurrentRun = true;
-            vpWin.SkipImageUpdateForCurrentRun = true;   // 新增
-            try
-            {
-                vpWin._iTaskType = 2;          // 单次运行模式
-                vpWin.bMainTaskFinished = false;
 
-                // 调用现有的单次运行方法（注意：RunOneTimeSplite 是同步方法，但内部有线程等待）
-                if (vpWin.RunOneTimeSplite(jobIndex))
-                {
-                    // 等待运行完成（超时保护）
-                    int count = 0;
-                    while (vpWin._bRunOneTimeFinished[jobIndex] != 2 && count < 200)
-                    {
-                        await Task.Delay(10);
-                        count++;
-                    }
-                }
-
-                vpWin.bMainTaskFinished = true;
-
-                // 强制更新 UI（内部会触发 UpdateUIExeForJob，此时标志为 true，跳过累加）
-                if (this.InvokeRequired)
-                    this.Invoke(new Action(() => UpdateUIExeForJob(jobIndex)));
-                else
-                    UpdateUIExeForJob(jobIndex);
-            }
-            catch (Exception ex)
-            {
-                // 异常时也要重置标志
-                _skipStatUpdateForCurrentRun = false;
-                vpWin.SkipImageUpdateForCurrentRun = false;
-                operLog.iEventStatus = -1;
-                operLog.strOperEvent = $"静默运行异常(工位{jobIndex + 1})";
-                operLog.strFailReason = ex.Message;
-                AddLog();
-            }
-            finally
-            {
-                // 双重保险：确保标志被复位（防止因异常导致卡死）
-                _skipStatUpdateForCurrentRun = false;
-                vpWin.SkipImageUpdateForCurrentRun = false;
-            }
-        }
-
-        private bool UpdateLaserVisionCalibParam2VPFromUI()
-        {
-            bool bNormal = true;
-            bNormal &= Update9PointCalibPoint2VarFromUI();
-            vpWin.SetCalibPoint2NPointTool(dCalibPoint,iJobIndex);           
-            return bNormal;
-        }
 
         /// <summary>
         /// 标刻十字并采集图像
         /// </summary>
         /// <param name="sender"></param>
         /// <param name="e"></param>
-        private async void btMarkCross_Click(object sender, EventArgs e)
-        {
-            if (!LaserCondiction(1))
-            {
-                operLog.iEventStatus = -1;
-                operLog.strOperEvent = "标刻十字";
-                operLog.strFailReason = "激光不满足标刻条件";
-                AddLog();
-                return;
-            }
 
-            int card = currentCardSN;
-            var dispatcher = laserDispatchers[card];
-            if (dispatcher == null)
-            {
-                operLog.iEventStatus = -1;
-                operLog.strOperEvent = "标刻十字";
-                operLog.strFailReason = "激光调度器未初始化";
-                AddLog();
-                return;
-            }
-
-            iLaserWorkingTypes[card] = 1;
-            UpdateButtonStyle(btFunMark, true);
-
-            try
-            {
-                string crossPath = Path.Combine(cup.p_Paf.ManuMarkPath, "Cross.ezd");
-                if (!File.Exists(crossPath))
-                {
-                    iLaserWorkingTypes[currentCardSN] = 0;
-                    operLog.iEventStatus = -1;
-                    operLog.strOperEvent = "标刻十字";
-                    operLog.strFailReason = "十字线文件不存在";
-                    AddLog();
-                    return;
-                }
-
-                // 加载文件
-                var loadParam = new LCZControlParam
-                {
-                    cmdType = 4,
-                    cardSN = card,
-                    strFileName = crossPath,
-                    ind3 = 2
-                };
-                var loadResult = await dispatcher.SendCommandAsync(loadParam, 5000);
-               
-                if (loadResult.nErr != 0)
-                {
-
-                    operLog.iEventStatus = -1;
-                    operLog.strOperEvent = "标刻十字";
-                    operLog.strFailReason = $"加载十字线文件失败: {GetErrorText(loadResult.nErr)}";
-                    AddLog();
-                    return;
-                }
-
-                // 执行标刻并等待完成
-                await ShowLoadingFormAsync(async () =>
-                {
-                    var markParam = new LCZControlParam
-                    {
-                        cmdType = 110,      // 使用110命令
-                        cardSN = card,
-                        ind3 = 2
-                    };
-                    var markResult = await dispatcher.SendCommandAsync(markParam, 3000);
-                    if (markResult.nErr != 0)
-                    {
-                        throw new Exception($"标刻失败: {GetErrorText(markResult.nErr)}");
-                    }
-                });
-
-                // 等待激光稳定后采集图像
-                iLaserWorkingTypes[currentCardSN] = 0;
-                await Task.Delay(200);
-                CaptureCrossImage();
-
-                operLog.iEventStatus = 0;
-                operLog.strOperEvent = "标刻十字";
-                AddLog();
-            }
-            catch (TimeoutException)
-            {
-                operLog.iEventStatus = -1;
-                operLog.strOperEvent = "标刻十字";
-                operLog.strFailReason = "标刻超时";
-                AddLog();
-            }
-            catch (Exception ex)
-            {
-                operLog.iEventStatus = -1;
-                operLog.strOperEvent = "标刻十字";
-                operLog.strFailReason = ex.Message;
-                AddLog();
-            }
-            finally
-            {
-                SafeCloseLoadingForm();
-                iLaserWorkingTypes[card] = 0;
-                UpdateButtonStyle(btFunMark, false);
-                // ✅ 标刻完成后重新加载标准模板
-                await ReloadCurrentRouteTemplateAsync();
-            }
-        }
 
         /// <summary>
         /// 重新加载当前板卡对应的标准模板文件（routeX.ezd）
         /// </summary>
-        private async Task ReloadCurrentRouteTemplateAsync()
-        {
-            int card = currentCardSN;
-            var dispatcher = laserDispatchers[card];
-            if (dispatcher == null) return;
 
-            string templatePath = GetLaserTemplatePath(card);
 
-            if (!File.Exists(templatePath))
-            {
-                operLog.iEventStatus = -1;
-                operLog.strOperEvent = $"重新加载激光模板(卡{card + 1})";
-                operLog.strFailReason = $"文件不存在: {templatePath}";
-                AddLog();
-                return;
-            }
-
-            var param = new LCZControlParam
-            {
-                cmdType = 4,          // 加载文件命令
-                cardSN = card,
-                strFileName = templatePath,
-                ind3 = 0
-            };
-
-            try
-            {
-                await dispatcher.SendCommandAsync(param);
-                operLog.iEventStatus = 0;
-                operLog.strOperEvent = $"重新加载激光模板(卡{card + 1})成功";
-                AddLog();
-            }
-            catch (Exception ex)
-            {
-                operLog.iEventStatus = -1;
-                operLog.strOperEvent = $"重新加载激光模板(卡{card + 1})失败";
-                operLog.strFailReason = ex.Message;
-                AddLog();
-            }
-        }
-        private void SafeCloseLoadingForm()
-        {
-            if (loadingForm != null && loadingForm.IsHandleCreated && !loadingForm.IsDisposed)
-            {
-                try
-                {
-                    loadingForm.Invoke((MethodInvoker)delegate { loadingForm.Close(); });
-                }
-                catch (InvalidOperationException)
-                {
-                    // 句柄未创建，尝试直接关闭
-                    loadingForm.Close();
-                }
-                
-            }
-            loadingForm = null;
-        }
 
         /// <summary>
         /// 标刻正方形并采集图像（用于9点标定）
@@ -4602,275 +3080,35 @@ namespace VisionApplication
         /// <summary>
         /// 标刻正方形并采集图像（用于视野标定）
         /// </summary>
-        private async void btMarkSquare_Click(object sender, EventArgs e)
-        {
-            // 1. 检查标刻条件
-            if (!LaserCondiction(1))
-            {
-                operLog.iEventStatus = -1;
-                operLog.strOperEvent = "标刻方框";
-                operLog.strFailReason = "激光不满足标刻条件";
-                AddLog();
-                return;
-            }
 
-            int card = currentCardSN;
-            var dispatcher = laserDispatchers[card];
-            if (dispatcher == null)
-            {
-                operLog.iEventStatus = -1;
-                operLog.strOperEvent = "标刻方框";
-                operLog.strFailReason = "激光调度器未初始化";
-                AddLog();
-                return;
-            }
-
-            // 2. 更新UI状态
-            iLaserWorkingTypes[card] = 1;
-            UpdateButtonStyle(btFunMark, true);
-
-            try
-            {
-                // 3. 获取方框文件路径
-                string squarePath = Path.Combine(cup.p_Paf.ManuMarkPath, "Square.ezd");
-
-                if (!File.Exists(squarePath))
-                {
-                    operLog.iEventStatus = -1;
-                    operLog.strOperEvent = "标刻方框";
-                    operLog.strFailReason = "方框文件不存在";
-                    AddLog();
-                    return;
-                }
-
-                // 4. 发送加载文件命令
-                var loadParam = new LCZControlParam
-                {
-                    cmdType = 4,
-                    cardSN = card,
-                    strFileName = squarePath,
-                    ind3 = 3  // 标记为方框标刻
-                };
-
-                var loadResult = await dispatcher.SendCommandAsync(loadParam, 5000);
-                if (loadResult.nErr != 0)
-                {
-                    iLaserWorkingTypes[currentCardSN] = 0;
-                    operLog.iEventStatus = -1;
-                    operLog.strOperEvent = "标刻方框";
-                    operLog.strFailReason = $"加载方框文件失败: {GetErrorText(loadResult.nErr)}";
-                    AddLog();
-                    return;
-                }
-
-                // 5. 执行标刻并等待完成（使用异步等待，而非固定延时）
-                await ShowLoadingFormAsync(async () =>
-                {
-                    var markParam = new LCZControlParam
-                    {
-                        cmdType = 110,      // 使用110命令（先清除旋转平移）
-                        cardSN = card,
-                        ind3 = 3            // 标记为方框标刻
-                    };
-
-                    // ✅ 关键：等待标刻完成的响应
-                    var markResult = await dispatcher.SendCommandAsync(markParam, 3000);
-
-                    if (markResult.nErr != 0)
-                    {
-                        
-                        throw new Exception($"标刻失败: {GetErrorText(markResult.nErr)}");
-                    }
-                });
-
-                // 6. 标刻完成后，等待激光稳定（短时间内置延时是合理的）
-                iLaserWorkingTypes[currentCardSN] = 0;
-                await Task.Delay(500);
-
-                // 7. 采集图像（如果需要）
-                // 注意：方框标定通常不需要自动采集图像，如果不需要可以注释
-                 CaptureSquareImage();
-
-                operLog.iEventStatus = 0;
-                operLog.strOperEvent = "标刻方框";
-                operLog.strFailReason = "标刻完成";
-                AddLog();
-            }
-            catch (TimeoutException)
-            {
-                operLog.iEventStatus = -1;
-                operLog.strOperEvent = "标刻方框";
-                operLog.strFailReason = "标刻超时";
-                AddLog();
-            }
-            catch (Exception ex)
-            {
-                operLog.iEventStatus = -1;
-                operLog.strOperEvent = "标刻方框";
-                operLog.strFailReason = ex.Message;
-                AddLog();
-            }
-            finally
-            {
-                SafeCloseLoadingForm();
-                iLaserWorkingTypes[card] = 0;
-                UpdateButtonStyle(btFunMark, false);
-                // ✅ 标刻完成后重新加载标准模板
-                await ReloadCurrentRouteTemplateAsync();
-            }
-        }
         /// <summary>
         /// 采集方框标定图像
         /// </summary>
-        private void CaptureSquareImage()
-        {
-            operLog.strOperEvent = "采集方框标定图像";
 
-            if (!vpWin.bMainTaskFinished)
-            {
-                operLog.iEventStatus = -1;
-                operLog.strFailReason = "当前任务没有结束";
-                AddLog();
-                ShowCurrentTaskNotFinishedWarning();
-                return;
-            }
-
-            if (cup.p_VPPRTP.bAcqFromCam && !rts.initStatus.bCamInit)
-            {
-                operLog.iEventStatus = -1;
-                operLog.strFailReason = "相机未初始化";
-                AddLog();
-                return;
-            }
-
-            if (cup.p_VPPRTP.bAcqFromCam && cbDeviceList.SelectedIndex < 0)
-            {
-                operLog.iEventStatus = -1;
-                operLog.strFailReason = "没有选择相机";
-                AddLog();
-                return;
-            }
-
-            vpWin._iTaskType = 0;
-            rts.iTaskType = vpWin._iTaskType;
-            bool bRet = false;
-
-            vpWin.bMainTaskFinished = false;
-            if (cup.p_VPPRTP.bAcqFromCam)
-            {
-                bRet = vpWin.PreViewCrossImage(iJobIndex,cup.p_CD.camInd[iJobIndex]);
-                vpWin.bMainTaskFinished = true;
-            }
-
-            if (!bRet)
-            {
-                operLog.iEventStatus = -1;
-                operLog.strFailReason = "采集图像失败";
-                AddLog();
-            }
-        }
         /// <summary>
         /// 采集9点标定图像，输入给blob工具
         /// </summary>
-        private void CaptureCalibImage()
-        {
-            operLog.strOperEvent = "采集标定图像";
-            operLog.iEventStatus = 0;
-            if (!vpWin.bMainTaskFinished)
-            {
-                operLog.iEventStatus = -1;
-                operLog.strFailReason = "当前任务没有结束";
-                AddLog();
-                ShowCurrentTaskNotFinishedWarning();
-                return;
-            }
-            if (cup.p_VPPRTP.bAcqFromCam && !rts.initStatus.bCamInit)
-            {
-                operLog.iEventStatus = -1;
-                operLog.strFailReason = "相机未初始化";
-                AddLog();
-                return;
-            }
-            if (cup.p_VPPRTP.bAcqFromCam && iJobIndex < 0)
-            {
-                operLog.iEventStatus = -1;
-                operLog.strFailReason = "没有选择工位";
-                AddLog();
-                return;
-            }
 
-            vpWin._iTaskType = 0;
-            rts.iTaskType = vpWin._iTaskType;
-            bool bRet = false;
-
-            vpWin.bMainTaskFinished = false;
-            if (cup.p_VPPRTP.bAcqFromCam)
-            {
-                //采集标定板图像，并输入给blob工具，并执行一直运行
-                bRet = vpWin.PreViewCalibImage(iJobIndex,cup.p_CD.camInd[iJobIndex]);
-                if (!bRet) 
-                {
-                    
-                    //  operLog.strOperEvent = "采集标定图像";
-                    operLog.iEventStatus = -1;
-                    operLog.strFailReason = "采集异常错误";
-                }
-                else
-                { bVPPParamChanged = true; }
-                vpWin.bMainTaskFinished = true;
-            }
-            else
-            {
-                bRet = vpWin.PreViewOneCalibImageFromFile(iJobIndex);
-                vpWin.bMainTaskFinished = true;
-                if (!bRet) {
-                    //  operLog.strOperEvent = "回放标定图像";
-                    operLog.iEventStatus = -1;
-                    operLog.strFailReason = "回放异常错误";
-
-                }
-                else
-                { bVPPParamChanged = true; }
-
-            }
-            AddLog();
-
-        }
 
         /// <summary>
         /// 初始化激光视觉标定参数UI
         /// </summary>
         private void InitParamUI()
         {
-            //隐藏不必要的参数界面
-            tabControl1.TabPages.Remove(tabPageEdge);
-            tabControl1.TabPages.Remove(tabPageCalib);
-
-
-            cmbPMATrainAlg.SelectedIndex = 2;
-            cmbPMARunAlg.SelectedIndex = 2;
-
-            if (rts.initStatus.bVPPInit && IsValidSinglePMAJob(iJobIndex))
+            initializingParameterUi = true;
+            try
             {
-               // UpdateLaserVisionCalibTemplate2UIFromVar();
-              //  UpdateLaserVisionCalibParam2UIFromVP();
-                vpWin.GetPMAParam(ref pmaParam, iJobIndex);
-                UpdateUIFromPMAParam();
+                UpdateCamParam2UI();
+                cup.p_VPPRTP.iXBType = 1;
+                rdBT_Caliper.Checked = true;
+                cmbCLPEdgeLeft.SelectedIndex = 0;
+                ViewLayout();
+                SyncCurrentCardSelection(true);
+                toolBtSta_MarkAfterLocated.Checked = rts.onLS.bLock;
             }
-            UpdateCamParam2UI();
-           
-            // 长度由边缘1、边缘2两侧卡尺的间距计算。
-            cup.p_VPPRTP.iXBType = 1;
-            rdBT_FindLine.Visible = false;
-            rdBT_Caliper.Checked = true;
-            CaliperControlVisSet(1);
-            cmbCLPEdgeLeft.SelectedIndex = 0;
-            if (IsValidSinglePMAJob(iJobIndex)) rdBT_FindLine_Click(null, null);
-
-          //  menuWSJobS_Click(menuWS_Job1, null);
-            ViewLayout();
-            SyncCurrentCardSelection(true);
-            toolBtSta_MarkAfterLocated.Checked= rts.onLS.bLock;
+            finally { initializingParameterUi = false; }
+            if (rts.initStatus.bVPPInit && IsValidSinglePMAJob(iJobIndex))
+                rdBT_FindLine_Click(null, null);
         }
 
         private bool IsValidSinglePMAJob(int jobIndex)
@@ -4882,6 +3120,8 @@ namespace VisionApplication
 
         private bool TryGetSelectedPMAJob(string operation, out int jobIndex)
         {
+            if (!EnsureBusinessReady(operation)) { jobIndex = iJobIndex; return false; }
+
             jobIndex = iJobIndex;
             if (!IsValidSinglePMAJob(jobIndex))
             {
@@ -4987,6 +3227,8 @@ namespace VisionApplication
         /// <param name="faceIndex">工位索引：0 = A面，1 = B面</param>
         private async Task RunOneTimeForFace(int faceIndex, bool singleJobIOCycle = true)
         {
+            if (!EnsureBusinessReady("单工位检测")) return;
+
             string ioFeedbackReason;
             long ioFeedbackCycleToken = 0;
 

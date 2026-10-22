@@ -1,0 +1,8 @@
+{
+  "Passed": true,
+  "ChangedPayloadHashesChecked": 8,
+  "TargetManifestChecked": true,
+  "RemovedJsonMatchesPlan": true,
+  "TestOnlyFilesExcluded": true,
+  "DeliveryManifestFilesChecked": 7
+}

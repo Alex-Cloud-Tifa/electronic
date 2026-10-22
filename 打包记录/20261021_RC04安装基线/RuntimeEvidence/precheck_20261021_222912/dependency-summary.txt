@@ -1,0 +1,5 @@
+ElectrodeDet RC04 dependency check
+Missing: MVS x64 4.8.x native runtime: signature, dependencies and wrapper exports
+MVS status: MissingOrRejected
+HALCON native runtime: optional for current A/B flow.
+Boundary: File and API checks do not replace real device acceptance.

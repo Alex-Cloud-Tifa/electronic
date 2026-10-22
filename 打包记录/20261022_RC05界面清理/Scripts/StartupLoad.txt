@@ -1,0 +1,103 @@
+        private void FrmMainUI_Load(object sender, EventArgs e)
+        {
+            // BuildCurrentUI has already completed in the constructor, before any authorization IO.
+            UIStartThread = new Thread(StartWelcome);
+            UIStartThread.Start();
+            while (iProcess < 10) Thread.Sleep(20);
+            try
+            {
+                fw.SetProgress(10, "正在进行机器合法性验证");
+                RoleCheck();
+                if (!rts.initStatus.bModelRoleCert || rts.iModelRole < 0)
+                {
+                    SetBusinessControlsEnabled(false, "未授权或授权已过期，请通过管理菜单进行软件授权。");
+                    return;
+                }
+                if (!EnsureInitialPasswords())
+                {
+                    SetBusinessControlsEnabled(false, "首次密码设置未完成，请完成设置后重启软件。");
+                    return;
+                }
+
+                fw.SetProgress(15, "正在加载用户参数");
+                ApplicationPaths.PrepareMachineData();
+                int authorizedRole = rts.iModelRole;
+                InitUserParam();
+                // Historical RTS data must never replace this startup's validated authorization.
+                rts.iModelRole = authorizedRole;
+                rts.initStatus.bModelRoleCert = true;
+                rts.initStatus.bVPPInit = false;
+                rts.initStatus.bDLModelInit = false;
+                parametersLoaded = true;
+                if (userParameterSaveBlocked) throw new InvalidOperationException("用户参数文件异常，初始化已停止。");
+
+                iProcess = 20;
+                fw.SetProgress(20, "正在加载深度推理环境");
+                rts.initStatus.bDLModelInit = false;
+                if (cup.p_VPPRTP.bDeepInfer)
+                {
+                    menuTask_DeepInfer.Checked = true;
+                    menuTask_VisionInfer.Checked = false;
+                    WriteStartupLog("[Startup] DeepInfer init start");
+                    int dlInitRet = InitDL();
+                    WriteStartupLog("[Startup] DeepInfer InitDL returned=" + dlInitRet);
+                }
+                else
+                {
+                    menuTask_VisionInfer.Checked = true;
+                    menuTask_DeepInfer.Checked = false;
+                }
+
+                iProcess = 30;
+                fw.SetProgress(30, "正在加载机器视觉环境");
+                LoadVPFile(false);
+                iProcess = 50;
+                fw.SetProgress(50, "正在搜索并初始化相机");
+                SearchCam();
+                if (cup.p_RTSP.bAutoConnCam) InitCam();
+                if (cup.p_VPPRTP.bDeepInfer && rts.initStatus.bDLModelInit)
+                {
+                    fw.SetProgress(55, "正在预热深度推理");
+                    WarmupDL();
+                }
+                iProcess = 60;
+                fw.SetProgress(60, "正在搜索并初始化串口");
+                if (cup.p_RTSP.bAutoConnSerial) InitSerial();
+                InitTimer();
+                if (cup.p_VPPRTP.bDeepInfer || rts.initStatus.bVPPInit) InitVisionControl();
+                iProcess = 70;
+                fw.SetProgress(70, "正在进行历史数据加载");
+                InitRecord();
+                InitLocalFile();
+                iProcess = 80;
+                fw.SetProgress(80, "正在检查初始化状态");
+                btFunSet.Visible = cup.p_VPPRTP.bVisionInfer;
+                InitCheckStatus();
+                businessInitialized = cup.p_VPPRTP.bVisionInfer
+                    ? rts.initStatus.bVPPInit : cup.p_VPPRTP.bDeepInfer && rts.initStatus.bDLModelInit;
+                if (!businessInitialized)
+                    throw new InvalidOperationException("当前检测模式初始化失败，请检查VPP、模型及启动日志。");
+                SetBusinessControlsEnabled(true, "");
+                fw.SetProgress(95, "正在加载界面参数");
+                InitParamUI();
+                if (cup.p_RTSP.bAutoConnCam) StartGrab();
+                InitAddLog();
+            }
+            catch (Exception ex)
+            {
+                businessInitialized = false;
+                SetBusinessControlsEnabled(false, "初始化失败：" + ex.Message);
+                operLog.iEventStatus = -1;
+                operLog.strOperEvent = "启动初始化";
+                operLog.strFailReason = ex.ToString();
+                AddLog();
+            }
+            finally
+            {
+                iProcess = 100;
+                if (fw != null) fw.Close();
+                WindowState = FormWindowState.Maximized;
+                bLoadFinish = true;
+                timer1.Enabled = true;
+            }
+        }

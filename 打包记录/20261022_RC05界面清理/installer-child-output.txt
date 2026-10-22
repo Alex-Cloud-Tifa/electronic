@@ -1,0 +1,57 @@
+﻿PASS: 83 RC04 release files match SHA256.
+正在检查运行环境，请稍候...
+PASS: CUDA12.8 / cuDNN9.14及MVS原生运行库接口校验通过。记录：C:\ProgramData\ElectrodeDet\Logs\Launcher\launch_20261022_125416_233_2140.json
+
+PASS: 83 RC04 release files match SHA256.
+正在检查运行环境，请稍候...
+PASS: CUDA12.8 / cuDNN9.14及MVS原生运行库接口校验通过。记录：C:\ProgramData\ElectrodeDet\Logs\Launcher\launch_20261022_125923_012_12948.json
+
+PASS: 83 RC04 release files match SHA256.
+正在检查运行环境，请稍候...
+PASS: 实际CUDA12.8、cuDNN9.14组件路径一致，推理成功且无版本不匹配警告。记录：C:\ProgramData\ElectrodeDet\Logs\Launcher\launch_20261022_125933_523_3444.json
+
+powershell.exe : System.Management.Automation.RuntimeException: Update base release/hash mismatch. Use the correct upda
+te or full Setup.
+At E:\jieyawenjian\VB_Det\打包记录\20261022_RC05界面清理\Scripts\Test-InstallerUpdate.ps1:42 char:17
++ ...     $output=& $ps -NoProfile -ExecutionPolicy Bypass -File $script @a ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (System.Manageme... or full Setup.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+powershell.exe : System.Management.Automation.RuntimeException: Update payload differs: App\电极帽缺陷检测.exe
+At E:\jieyawenjian\VB_Det\打包记录\20261022_RC05界面清理\Scripts\Test-InstallerUpdate.ps1:42 char:17
++ ...     $output=& $ps -NoProfile -ExecutionPolicy Bypass -File $script @a ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (System.Manageme...App\电极帽缺陷检测.exe:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+
+
+PASS: 83 RC04 release files match SHA256.
+Update completed. Recovery backup: 20261022_130227_92c6cf98
+
+PASS: 84 RC04 release files match SHA256.
+Update completed. Recovery backup: 20261022_130401_ebe65e2b
+
+PASS: 83 RC04 release files match SHA256.
+Update completed. Recovery backup: 20261022_130422_1ba4f773
+
+
+
+powershell.exe : RC05_TEST_ONLY_INTENTIONAL_POSTCHECK_FAILURE
+At E:\jieyawenjian\VB_Det\打包记录\20261022_RC05界面清理\Scripts\Test-InstallerUpdate.ps1:42 char:17
++ ...     $output=& $ps -NoProfile -ExecutionPolicy Bypass -File $script @a ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (RC05_TEST_ONLY_...STCHECK_FAILURE:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+At C:\Program Files\ElectrodeDet\Prerequisites\Configure-Runtime.ps1:8 char:1
++ throw 'RC05_TEST_ONLY_INTENTIONAL_POSTCHECK_FAILURE'
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (RC05_TEST_ONLY_...STCHECK_FAILURE:String) [], RuntimeException
+    + FullyQualifiedErrorId : RC05_TEST_ONLY_INTENTIONAL_POSTCHECK_FAILURE
+ 
+System.Management.Automation.RuntimeException: Target runtime configuration failed
+

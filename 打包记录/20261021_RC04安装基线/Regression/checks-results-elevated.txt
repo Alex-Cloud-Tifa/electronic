@@ -1,0 +1,6 @@
+PASS saved actual camera dimensions Job0
+PASS saved actual camera dimensions Job1
+System.Exception: FAIL original A frame reproduces caliper2 failure
+   在 CalibrationAndChecks.Check(Boolean ok, String name)
+   在 CalibrationAndChecks.Run()
+   在 CalibrationAndChecks.Main(String[] args)

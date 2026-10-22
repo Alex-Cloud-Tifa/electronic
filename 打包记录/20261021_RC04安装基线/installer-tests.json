@@ -1,0 +1,103 @@
+[
+  {
+    "Test": "install-default-strict",
+    "Passed": true,
+    "Evidence": {
+      "AllowMissingDependencies": false,
+      "ExitCode": 0
+    }
+  },
+  {
+    "Test": "actual-GPU-and-MVS-paths-generated",
+    "Passed": true,
+    "Evidence": {
+      "SchemaVersion": 2,
+      "CudaRoot": "D:\\NVIDIAGPU",
+      "CudnnBin": "C:\\Program Files\\NVIDIA\\CUDNN\\v9.14\\bin\\12.9",
+      "MvsBin": "C:\\Program Files (x86)\\Common Files\\MVS\\Runtime\\Win64_x64",
+      "MvsVersion": "4.8.0.3",
+      "MvsSHA256": "8E4A875D0D0CBE38A4226A58E85D21C7100546DB27EB5472C914E568B8A78456",
+      "LogDirectory": "C:\\ProgramData\\ElectrodeDet\\Logs\\Launcher"
+    }
+  },
+  {
+    "Test": "desktop-and-start-menu-dedicated-entry",
+    "Passed": true,
+    "Evidence": true
+  },
+  {
+    "Test": "restricted-token-filesystem-permissions",
+    "Passed": true,
+    "Evidence": "Medium integrity; program files read-only; ProgramData Launcher writable. Separate real account not tested."
+  },
+  {
+    "Test": "installed-launcher-precheck",
+    "Passed": true,
+    "Evidence": true
+  },
+  {
+    "Test": "installed-native-GPU-inference",
+    "Passed": true,
+    "Evidence": "Independent memory-image probe; no camera, serial or main application."
+  },
+  {
+    "Test": "missing-CUDA-rejected",
+    "Passed": true,
+    "Evidence": true
+  },
+  {
+    "Test": "upgrade-default-strict",
+    "Passed": true,
+    "Evidence": {
+      "AllowMissingDependencies": false,
+      "ExitCode": 0
+    }
+  },
+  {
+    "Test": "data-preserved-after-upgrade",
+    "Passed": true,
+    "Evidence": 19
+  },
+  {
+    "Test": "update-wrong-base-rejected-before-write",
+    "Passed": true,
+    "Evidence": true
+  },
+  {
+    "Test": "update-tamper-rejected-before-write",
+    "Passed": true,
+    "Evidence": true
+  },
+  {
+    "Test": "file-level-update-applied",
+    "Passed": true,
+    "Evidence": {
+      "BackupId": "20261021_223902_e736ab43",
+      "ZipBytes": 7384,
+      "Changed": 2
+    }
+  },
+  {
+    "Test": "explicit-update-rollback-restores-RC04",
+    "Passed": true,
+    "Evidence": true
+  },
+  {
+    "Test": "post-write-runtime-failure-automatically-rolled-back",
+    "Passed": true,
+    "Evidence": true
+  },
+  {
+    "Test": "data-preserved-after-updates-and-rollbacks",
+    "Passed": true,
+    "Evidence": 19
+  },
+  {
+    "Test": "uninstall-removes-full-and-incremental-software",
+    "Passed": true,
+    "Evidence": {
+      "PreservedFieldFiles": 19,
+      "ExitCode": 0
+    }
+  }
+]

@@ -1,0 +1,97 @@
+﻿[
+  {
+    "Path": "C:\\ProgramData\\ElectrodeDet\\Logs\\Camera\\CameraLog_20261020.txt",
+    "SHA256": "5A4C831C1F69D44595400993552F063A5B921FF0F0A62162E4A68BFB6A78BA5A",
+    "Bytes": 3842
+  },
+  {
+    "Path": "C:\\ProgramData\\ElectrodeDet\\Logs\\Error\\ErrorLog_20261020.txt",
+    "SHA256": "FBAE25B22FE37160FAAA5C7686B8625EBA6AF9B364330EDE844D00F6076A7C74",
+    "Bytes": 4351
+  },
+  {
+    "Path": "C:\\ProgramData\\ElectrodeDet\\Logs\\Model\\dl_init_debug_20261020.log",
+    "SHA256": "BF58A6FDE3F6335DC52E610B440C1346113F7AD2362A3B2B6F9453B826B4B4DE",
+    "Bytes": 1407
+  },
+  {
+    "Path": "C:\\ProgramData\\ElectrodeDet\\Logs\\Oper\\Oper_20261020.txt",
+    "SHA256": "4883AD1EC974F00AD72ED9C4BA6A323089FE20A8C57A7A98FD5E60B6FA045634",
+    "Bytes": 6332
+  },
+  {
+    "Path": "C:\\ProgramData\\ElectrodeDet\\Logs\\Runtime\\RTS_0000.txt",
+    "SHA256": "1914E09DB44C0F0EF25B230A453B4A191FA1A52EF1F4958C88FB432C66BE50DD",
+    "Bytes": 1719
+  },
+  {
+    "Path": "C:\\ProgramData\\ElectrodeDet\\UserData\\serUserParam.json",
+    "SHA256": "C701CFB7F1A12C39F840ED5ED30FB081528A89722E90C4F68DAF8877206F832A",
+    "Bytes": 17342
+  },
+  {
+    "Path": "C:\\ProgramData\\ElectrodeDet\\UserData\\serUserParam.json.bak",
+    "SHA256": "C701CFB7F1A12C39F840ED5ED30FB081528A89722E90C4F68DAF8877206F832A",
+    "Bytes": 17342
+  },
+  {
+    "Path": "C:\\ProgramData\\ElectrodeDet\\Workspaces\\Default\\VPP\\LD.vpp",
+    "SHA256": "12ADD109D39538F985F08E7F943FFF51A6B0F586BDF5D78B66B4B230ACC26973",
+    "Bytes": 161194277
+  },
+  {
+    "Path": "C:\\Users\\Administrator\\AppData\\Roaming\\GearDet\\authentication.20260927_155644.bak",
+    "SHA256": "E72C47DC2564B05451B53A43D0064E4CDEDFE935DE995CAE50979CC4A1AC05D2",
+    "Bytes": 141
+  },
+  {
+    "Path": "C:\\Users\\Administrator\\AppData\\Roaming\\GearDet\\authentication.txt",
+    "SHA256": "9C493857E4F485A73603E8BCED42D77D2BE89511E0631114F2931C30F7AE8D05",
+    "Bytes": 831
+  },
+  {
+    "Path": "C:\\Users\\Administrator\\AppData\\Roaming\\GearDet\\authentication.txt.bak",
+    "SHA256": "73609618C1AE48CB88C97785D0A7747D495C94470EF46B1A69FC01E78F46BC19",
+    "Bytes": 831
+  },
+  {
+    "Path": "D:\\data\\inference_model\\.success",
+    "SHA256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "Bytes": 0
+  },
+  {
+    "Path": "D:\\data\\inference_model\\model.pdiparams",
+    "SHA256": "A012FAE75AD79DDF7C767165D763CB4E36FD71D5CBADF7D17ED59A2DDB923702",
+    "Bytes": 217052894
+  },
+  {
+    "Path": "D:\\data\\inference_model\\model.pdiparams.info",
+    "SHA256": "7499ED1A1DC5E078DFB3B5920163A422A55AC27F9929DFF681F38931F672B71B",
+    "Bytes": 48554
+  },
+  {
+    "Path": "D:\\data\\inference_model\\model.pdmodel",
+    "SHA256": "E3BC644969601710F01D089B52E354B10FEDC7FB084804D41073ADF7EAB84BB2",
+    "Bytes": 4024448
+  },
+  {
+    "Path": "D:\\data\\inference_model\\model.yml",
+    "SHA256": "B6B09825311109D5E9369051E50B8238F16C3983B238390218D989FEFA080B97",
+    "Bytes": 1267
+  },
+  {
+    "Path": "D:\\data\\inference_model\\pipeline.yml",
+    "SHA256": "88C7FC9029C353B935041D661CE3623DD85A814B60883752F3BD16A5CEB299E1",
+    "Bytes": 404
+  },
+  {
+    "Path": "D:\\data\\inference_model\\predefined_classes.txt",
+    "SHA256": "98F61F4A2CF2144EA5A602772C29EE35E661F228DCDB09E450A00FE3970EFF8B",
+    "Bytes": 26
+  },
+  {
+    "Path": "E:\\VB_Det_PACK\\20261021_LengthMeasure_RC01\\05_Workspace\\LD.vpp",
+    "SHA256": "3DCA97BC8B1FA2EC8161E6CA3013AF6829BAA3D610D7E15D8C25BEE7F1A4A518",
+    "Bytes": 161191028
+  }
+]
