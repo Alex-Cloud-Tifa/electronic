@@ -1,0 +1,278 @@
+[
+  {
+    "Path": "C:\\ProgramData\\ElectrodeDet\\Authorization\\authentication.txt",
+    "SHA256": "1473A4F513161B17740E9444C2BFF9EA9E4778AC27CF1430F790587EE8131C8D"
+  },
+  {
+    "Path": "C:\\ProgramData\\ElectrodeDet\\UserData\\serUserParam.json",
+    "SHA256": "042F91587643A92832025DF7E9F67191F586C3879011C4E74089D9B352CAA471"
+  },
+  {
+    "Path": "C:\\ProgramData\\ElectrodeDet\\Workspaces\\Default\\VPP\\LD.vpp",
+    "SHA256": "12ADD109D39538F985F08E7F943FFF51A6B0F586BDF5D78B66B4B230ACC26973"
+  },
+  {
+    "Path": "C:\\Users\\Administrator\\AppData\\Roaming\\GearDet\\authentication.txt",
+    "SHA256": "454BE475EA42E7FDF5BDB4EE66DF88DAE8827F2BFB57F8BB3E2C975A6EF88AFF"
+  },
+  {
+    "Path": "D:\\data\\LD.vpp",
+    "SHA256": "84B0B16D5AA2587581BA1464709086C1541F1549B655A3EA949D87EA8A90FC86"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\CommonCls\\app.config",
+    "SHA256": "D629CEF0B4EBD6DE488435AB4A49FA5ACEF6F89D43E292D3E381450153398554"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\CommonCls\\ClsList.designer.cs",
+    "SHA256": "C670EADB3A280C642AC1FD5E2A914666AFAD2F51819E3FDD56FB8AC6071BCA62"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\CommonCls\\CommonCls.csproj",
+    "SHA256": "C76E6394ACBCC87050FDCC4812981F7C665429DA0AD8EC21140280B01B48A450"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\CommonCls\\packages.config",
+    "SHA256": "E6587B7E03FFA0CDDFABB7248B30D0A77666D87905B85294C8B7DF1CAD13B1C1"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\app.config",
+    "SHA256": "89E6A1307E22B908688861F05D89F13B0C7FF5300663B5742D323D5FEF774133"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\CamDebug.csproj",
+    "SHA256": "046AAB717181FA85DF1C8C5ECEB57D3570545DFF6BB674C19E6681BDB874EB21"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\ClientTools.csproj",
+    "SHA256": "50E313A0041F0D7A6FB555B8C68D34B445848794E07C28ECA4F80FE26A4AAE3E"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\ClsList.Designer.cs",
+    "SHA256": "9687E4F8590EB7BF8469BD998CEE2194630A7BC4ACDDDA1DDD2F8153DCDE0083"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\CmpJPGandXML.csproj",
+    "SHA256": "B5392FAFA48889B6B3879E2FF62D849147B0E1073C8183A095A3E21B05C816FF"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\DataBaseEdit.Designer.cs",
+    "SHA256": "45E623A17A26E63F52244AA434BF1BFA0607B552BEF2FB586AF4BEB3398CF5AA"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\DataBaseSelectFrm.Designer.cs",
+    "SHA256": "9A29209F7BF653DF72AB938609F4EF2537A47F8D2582077DE2C31B99F9240983"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\DateChoose.Designer.cs",
+    "SHA256": "2DDDBC3C806D37C3475D3237EF9032CB2D7505E05C02C1974C3F04E71A86A658"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\Frm_OCRTool.designer.cs",
+    "SHA256": "8E6773CF87A23107CD9778BF19B5902ED6448B1139FA69172A8CB109A1650E11"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\Frm_RuntimeSet.Designer.cs",
+    "SHA256": "E4F1F501E082D61207B23F66B92FA6EBAC75D051504CC23174B54625AD5EBEF7"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\frm_Serial.designer.cs",
+    "SHA256": "758868E5C9ECA4E52747DAEA94AB2D4A8CF34CC5334D53A7B090FC3AA92B1F39"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\Frm_Welcome.Designer.cs",
+    "SHA256": "C9F5D63CCD5FD5A18BF073BCB3402D881B85DD06A75F6379CDE36019ED5129C1"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\FrmCam_Debug.designer.cs",
+    "SHA256": "1AE49E35A5F5E364CE50FE1B538F3C98D0CF5FC175A812BB10A75260AF0FEFD0"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\FrmCam_Set.designer.cs",
+    "SHA256": "EE5CD744DBFB2BBD66672B8C5EED64EC5ACC912A3B2EC4ACCF58E62F7090247E"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\FrmDataClear.Designer.cs",
+    "SHA256": "8C8C5B1584260A5A28AC4030DF62226D6ED2E038B488E7B8BC4118D12488D351"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\FrmDL.designer.cs",
+    "SHA256": "2A6F25B96EEEC819216355CF47AB91B117AA06F9AE6E0039833811C514202812"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\FrmDL1.designer.cs",
+    "SHA256": "72100DE81CF32C0DB95AA1E41A5D219BD988025BA2EF2ABE353709D870D33951"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\FrmDLWithHDev.designer.cs",
+    "SHA256": "B2095F02090FC937458ACAFF77CA3D6A7BD0FFDD17E720AF88D9EBE1C42FF071"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\FrmErrorLogViewer.Designer.cs",
+    "SHA256": "928D85B7F8BEA14BC50272A9AFF25B73170CCD0678E082715AAAF47EFC058C58"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\FrmExpiration.Designer.cs",
+    "SHA256": "3B55AF13B17A62A038B154C97E7BCF9317C608E6D112561AC704495FEB658C73"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\FrmFileManager.Designer.cs",
+    "SHA256": "03BED1B95E3962A58D75B159C8D6F315E1983AA46B21C44FD233378CBC7199E3"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\FrmHatch.Designer.cs",
+    "SHA256": "1F21E9A9D24D13CDE577D97994EF6078E40ECDB65C1397CA0C223A4A32F08CE2"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\FrmIamgeGroup.designer.cs",
+    "SHA256": "68FFE7998C5D195F31C141AD0B8F1C5A01EED940E993FF5FA9A1F3D5365E26A9"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\FrmJCZLaserTool.Designer.cs",
+    "SHA256": "430CC9D80FAC87E97E7E59034F8ED08A14E1E88D1765C2072DF4C86C2D74EE47"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\FrmLabelImg.designer.cs",
+    "SHA256": "A4CA8AAD8FAC6921FF219E756D9C944D899C72263E289DD46F6AC1BA80C59DC5"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\FrmMainUI.cs",
+    "SHA256": "7943731241C35AFCCF9792C5821672B54002D44CF8CAD5A625C3967DD136D834"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\FrmMainUI.designer.cs",
+    "SHA256": "853768B112EC1BBEDD8601CBDAA2203A436A218BB8F97DE994F94CDEDA50A9AE"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\FrmManager.Designer.cs",
+    "SHA256": "0C4F80219234B610A2685860AD895D58A7E5D17151FE368E7FD648AE444AA199"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\FrmSampleExpand.Designer.cs",
+    "SHA256": "2A8FABCCB1EDB743E4C07A6A8E3EB5AF3BF73FD430736FB0BA8689774B67D3CF"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\ImageViewer.csproj",
+    "SHA256": "BCDE605FDF87A0567492BF0CF6386E0CFB03B5BFCA78DB658F8AD762ED9962F7"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\JPGXML.Designer.cs",
+    "SHA256": "784F9E6D62555E547E8A05C889B4C065752D2FB8A3D58F78DBD267049D4DE79D"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\Laser.Designer.cs",
+    "SHA256": "81604C80F03CCB362563C160526C7D1861A22DC3A40061FC12DCC5E240FF515F"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\LineParam.Designer.cs",
+    "SHA256": "E0BEED7CE6436CCB08C3E2F3A14091C335C22CC037C7D6305C92B675E4733B35"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\Login.Designer.cs",
+    "SHA256": "530B681A7B77F19792E589C7D0E7090A6B6CFF27D7E8BE91B2EF09B09EE4C2CE"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\LoginSM.Designer.cs",
+    "SHA256": "F29F4696204C8CABD7DD69964364921D2D61F096FB96DA3C729DFE90C5CFCC49"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\LS_UartAssist.csproj",
+    "SHA256": "68444DDA8E285F788EB03CB223D3106AEF4FE5A9F46633EDB4B736385A2A0C00"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\MarkManager.csproj",
+    "SHA256": "59A264FBCE654778FCA7F439AF11762386ABA0D0E821C4B240EEEFE66B39791A"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\MultiSelectedTreeView.Designer.cs",
+    "SHA256": "FE57872D1A4F33707935F2B2AC44ECFE9FFFF92B7A3BD5FD547855D7F10D344B"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\MultiTreeViewLine.Designer.cs",
+    "SHA256": "731A03B8B13B5C40A855CC2A44C7AB9ED619CCCEDB7C5B9F9250AC79DB8E022E"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\packages.config",
+    "SHA256": "2BAF0A52544139D9C3D8DB1D0BB02CA60E449ABCAD0CF8831D9E13F1B4003C7A"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\ParamSet.csproj",
+    "SHA256": "86935BEC1B67EF04D3C924637B04C13D26F44FC5FD261F0035131217DD1B8828"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\PerMang.csproj",
+    "SHA256": "ABE1DD8E81CFD37DA9FCC46A1BA85B1BD9C9EA5F1BF3BB8D25B8817B6996D94F"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\Properties\\bak\\Resources.Designer.cs",
+    "SHA256": "2575EBFA72AA3D5BAAF73CC34EB4B1077CFD8D0DEF1827BF33660CD03CFB1D05"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\Properties\\bak\\Settings.Designer.cs",
+    "SHA256": "FEE6940742A9C2FF177F2614F70344FDAB268142DF7DAF089918DD985E86EDA5"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\Properties\\Resources.Designer.cs",
+    "SHA256": "7E0B0B1E598FD6CA8EF4685BAB2DE416024CC04B0B9D9D9277E078F2B34A8505"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\Properties\\Settings.Designer.cs",
+    "SHA256": "FEE6940742A9C2FF177F2614F70344FDAB268142DF7DAF089918DD985E86EDA5"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\Resources\\Resources.Designer.cs",
+    "SHA256": "5C2F93C666CDA408681B23D97747F84D8836C7B3B184D5C9565F965AFE8EE776"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\Resources\\Settings.Designer.cs",
+    "SHA256": "FEE6940742A9C2FF177F2614F70344FDAB268142DF7DAF089918DD985E86EDA5"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\SqlServerManage.Designer.cs",
+    "SHA256": "EF3CD541CBDF6E697CDCDB91438F54DC210206210486F6C08D8259809C55C6C0"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\SystemManage.csproj",
+    "SHA256": "DB3F8793396F258B564B2FE2D315C3725035EBCC03088B164A1E127964F32106"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\UserEdit.Designer.cs",
+    "SHA256": "189C30DCEB7475763085A5BCA24E954FAA9917A2A66D12DA8DF981B8DA97DB4D"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\UserManage.Designer.cs",
+    "SHA256": "8A873FBB4EBF6053494D7A3CC6D4ED0194EFE91F3492874E96E853AFB1B86DD0"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\VisionApplication.csproj",
+    "SHA256": "CB1B490F0C21469922B4D0DC5C4157348A45AC4E878C07C67C063624CBE67D1C"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionApplication\\xbDet.csproj",
+    "SHA256": "2F6E1BFFDEB353BE66F5F9B7B3927DB45582B8B9897BC18435265BD81D2A89CE"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionControl\\app.config",
+    "SHA256": "3CA98FED4B4FF3936A38D24081036F6CACF1A2C69406FA9191B106AA38A3507A"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionControl\\packages.config",
+    "SHA256": "B3C504C6240B0C9EA9B81089116298977911FFDB192C8E6FC258F684DD9909CA"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionControl\\VisionControl_Laser.Designer.cs",
+    "SHA256": "D2CE4562B262A725AC2114932F195A45779453914C54D5C0D7F39CE2D61B98BE"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionControl\\VisionControl.csproj",
+    "SHA256": "D5398B00AA14DA50541758D3D71EA686FE7DE9173EDF10939591094AB05E3177"
+  },
+  {
+    "Path": "E:\\jieyawenjian\\VB_Det\\VisionControl\\VisionControl.Designer.cs",
+    "SHA256": "C716F2C144739DC265E3F7923A799E5316A72C7ACF404B3B91A2EAEE3B72FECB"
+  },
+  {
+    "Path": "E:\\VB_Det_PACK\\20261021_LengthMeasure_RC01\\05_Workspace\\LD.vpp",
+    "SHA256": "C577AA92570112CE6E93B0374FAAAAC46D9A9A8FB191FE39F6357E2F5301EF16"
+  }
+]

@@ -4894,12 +4894,13 @@ namespace VisionApplication
                  jczPipThread.Start();
              }*/
 
-            toolBtSta_LockImage.Checked = !toolBtSta_LockImage.Checked;
+            bool lockImage = !toolBtSta_LockImage.Checked;
+            if (lockImage && !LockWithFromCam()) return;
+            toolBtSta_LockImage.Checked = lockImage;
             if (toolBtSta_LockImage.Checked)
             {
                 toolBtSta_LockImage.Image = global::VisionApplication.Properties.Resources.Lock;
                 //  toolTip1.SetToolTip(toolBtSta_LockImage, "自动运行模式");
-                LockWithFromCam();
             }
             else
             {
@@ -5035,8 +5036,17 @@ namespace VisionApplication
                 AddLog();
                 return;
             }
-            //toolBtSta_FromCam.Checked = !toolBtSta_FromCam.Checked;
-            cup.p_VPPRTP.bAcqFromCam = !cup.p_VPPRTP.bAcqFromCam;
+            bool fromCam = !cup.p_VPPRTP.bAcqFromCam;
+            string error;
+            if (vpWin != null && !vpWin.SetFromCam(fromCam || !cup.p_VPPRTP.bAcqFromIDB, out error))
+            {
+                operLog.iEventStatus = -1;
+                operLog.strOperEvent = "修改数据源";
+                operLog.strFailReason = error;
+                AddLog();
+                return;
+            }
+            cup.p_VPPRTP.bAcqFromCam = fromCam;
             toolBtSta_FromCam.Checked = cup.p_VPPRTP.bAcqFromCam;
             if (!cup.p_VPPRTP.bAcqFromCam)   //回放状态
             {
@@ -5052,15 +5062,21 @@ namespace VisionApplication
             }
 
             rts.onLS.bAcqFromCam = cup.p_VPPRTP.bAcqFromCam;
-            if (vpWin != null)
-                vpWin.SetFromCam(cup.p_VPPRTP.bAcqFromCam || !cup.p_VPPRTP.bAcqFromIDB);
-
             InitLocalFile();
             InitRecord();
         }
 
-        private void LockWithFromCam()
+        private bool LockWithFromCam()
         {
+            string error;
+            if (vpWin != null && !vpWin.SetFromCam(true, out error))
+            {
+                operLog.iEventStatus = -1;
+                operLog.strOperEvent = "锁定相机数据源";
+                operLog.strFailReason = error;
+                AddLog();
+                return false;
+            }
             cup.p_VPPRTP.bAcqFromCam = true;
             toolBtSta_FromCam.Checked = cup.p_VPPRTP.bAcqFromCam;
             
@@ -5069,8 +5085,7 @@ namespace VisionApplication
                
             }
             rts.onLS.bAcqFromCam = cup.p_VPPRTP.bAcqFromCam;
-            if (vpWin != null)
-                vpWin.SetFromCam(cup.p_VPPRTP.bAcqFromCam);
+            return true;
         }
 
         private void toolBtSta_SaveRes_Click(object sender, EventArgs e)

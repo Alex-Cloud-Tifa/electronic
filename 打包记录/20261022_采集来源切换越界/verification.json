@@ -1,0 +1,126 @@
+﻿{
+    "Solution":  "VisionDection.sln",
+    "Configuration":  "Debug/x64",
+    "Projects":  11,
+    "FreshCompilerCommands":  11,
+    "SolutionBuild":  "Passed, fresh empty output and final solution Build",
+    "PrincipalBuilds":  [
+                            "CommonCls",
+                            "VisionControl",
+                            "VisionApplication"
+                        ],
+    "BuildWarnings":  "Fresh full Build: 80 existing warnings / 0 errors; final solution Build: 46 existing warnings / 0 errors",
+    "PrincipalAssemblies":  [
+                                {
+                                    "File":  "电极帽缺陷检测.exe",
+                                    "AssemblyVersion":  "1.0.0.0",
+                                    "References":  [
+                                                       {
+                                                           "Name":  "CommonCls",
+                                                           "Reference":  "1.0.0.0",
+                                                           "Actual":  "1.0.0.0"
+                                                       },
+                                                       {
+                                                           "Name":  "xbVP_Control",
+                                                           "Reference":  "1.0.9791.37243",
+                                                           "Actual":  "1.0.9791.37243"
+                                                       },
+                                                       {
+                                                           "Name":  "PipeChanel",
+                                                           "Reference":  "1.0.0.0",
+                                                           "Actual":  "1.0.0.0"
+                                                       }
+                                                   ]
+                                },
+                                {
+                                    "File":  "xbVP_Control.dll",
+                                    "AssemblyVersion":  "1.0.9791.37243",
+                                    "References":  [
+                                                       {
+                                                           "Name":  "CommonCls",
+                                                           "Reference":  "1.0.0.0",
+                                                           "Actual":  "1.0.0.0"
+                                                       }
+                                                   ]
+                                },
+                                {
+                                    "File":  "CommonCls.dll",
+                                    "AssemblyVersion":  "1.0.0.0",
+                                    "References":  [
+
+                                                   ]
+                                },
+                                {
+                                    "File":  "PipeChanel.dll",
+                                    "AssemblyVersion":  "1.0.0.0",
+                                    "References":  [
+
+                                                   ]
+                                }
+                            ],
+    "Dependencies":  [
+                         {
+                             "File":  "E:\\jieyawenjian\\VB_Det\\bin\\System.Memory.dll",
+                             "AssemblyVersion":  "4.0.1.2"
+                         },
+                         {
+                             "File":  "E:\\jieyawenjian\\VB_Det\\bin\\System.Runtime.CompilerServices.Unsafe.dll",
+                             "AssemblyVersion":  "6.0.0.0"
+                         },
+                         {
+                             "File":  "E:\\jieyawenjian\\VB_Det\\bin\\System.Buffers.dll",
+                             "AssemblyVersion":  "4.0.3.0"
+                         },
+                         {
+                             "File":  "E:\\jieyawenjian\\VB_Det\\bin\\System.Numerics.Vectors.dll",
+                             "AssemblyVersion":  "4.1.4.0"
+                         },
+                         {
+                             "File":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261022_采集来源切换越界\\Build\\Output\\System.Memory.dll",
+                             "AssemblyVersion":  "4.0.1.2"
+                         },
+                         {
+                             "File":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261022_采集来源切换越界\\Build\\Output\\System.Runtime.CompilerServices.Unsafe.dll",
+                             "AssemblyVersion":  "6.0.0.0"
+                         },
+                         {
+                             "File":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261022_采集来源切换越界\\Build\\Output\\System.Buffers.dll",
+                             "AssemblyVersion":  "4.0.3.0"
+                         },
+                         {
+                             "File":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261022_采集来源切换越界\\Build\\Output\\System.Numerics.Vectors.dll",
+                             "AssemblyVersion":  "4.1.4.0"
+                         }
+                     ],
+    "BindingRedirects":  [
+                             "E:\\jieyawenjian\\VB_Det\\bin\\电极帽缺陷检测.exe.config",
+                             "E:\\jieyawenjian\\VB_Det\\打包记录\\20261022_采集来源切换越界\\Build\\Output\\电极帽缺陷检测.exe.config"
+                         ],
+    "ProtectedFiles":  342,
+    "PublicBinFiles":  273,
+    "ProtectedHashes":  "Unchanged",
+    "PublicBinFileSet":  "Unchanged",
+    "ActualAssemblyChecks":  46,
+    "ChecksFile":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261022_采集来源切换越界\\Checks\\checks.txt",
+    "Vpp":  "Original bin/VPP/LD.vpp loaded in memory only",
+    "Compatibility":  "Original VPP has no legacy bAcqFromCam terminals; external image source preserved. Legacy Boolean terminals tested in memory.",
+    "SavedFrameMeasurement":  "Both A/B passed after source change; see checks.txt",
+    "SourceChanges":  [
+                          "VisionControl/VisionControlExtention.cs",
+                          "VisionApplication/FrmMainUI.cs"
+                      ],
+    "SourceHashes":  [
+                         {
+                             "Path":  "E:\\jieyawenjian\\VB_Det\\VisionControl\\VisionControlExtention.cs",
+                             "SHA256":  "8CD8B2ECB4EB48D7A65F622DD3FB61699FF8DDE969586ED6A683F92E0CA7AF26"
+                         },
+                         {
+                             "Path":  "E:\\jieyawenjian\\VB_Det\\VisionApplication\\FrmMainUI.cs",
+                             "SHA256":  "7943731241C35AFCCF9792C5821672B54002D44CF8CAD5A625C3967DD136D834"
+                         }
+                     ],
+    "Deployed":  false,
+    "InstallerCreated":  false,
+    "FieldValidation":  "Not performed: real camera frames, peripherals, full interactive mode switch and long-term stability",
+    "Environment":  "Sandbox x86 resource host stalled and was cancelled; final Build and VisionPro checks passed outside sandbox using local installed SDK/license"
+}

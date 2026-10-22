@@ -40,6 +40,7 @@ Global
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
 		{0135AB58-3551-425B-BF24-CF40606AEA54}.Debug|Any CPU.ActiveCfg = Debug|x64
+		{0135AB58-3551-425B-BF24-CF40606AEA54}.Debug|Any CPU.Build.0 = Debug|x64
 		{0135AB58-3551-425B-BF24-CF40606AEA54}.Debug|ARM.ActiveCfg = Debug|x64
 		{0135AB58-3551-425B-BF24-CF40606AEA54}.Debug|ARM64.ActiveCfg = Debug|x64
 		{0135AB58-3551-425B-BF24-CF40606AEA54}.Debug|x64.ActiveCfg = Debug|x64

@@ -1044,9 +1044,83 @@ namespace VisionControl
         //是否使用相机数据
         public void SetFromCam(bool bAcqFromCam)
         {
-            if(cup.p_VPPRTP.bVisionInfer)
-                (mJM.Job(iJobIndex).VisionTool as CogToolGroup).SetScriptTerminalData("bAcqFromCam", bAcqFromCam);
+            string error;
+            if (!SetFromCam(bAcqFromCam, out error))
+                OnVisionError(-1, error);
+        }
 
+        public bool SetFromCam(bool bAcqFromCam, out string error)
+        {
+            error = null;
+            int jobIndex = -1;
+            int jobCount = -1;
+            var groups = new CogToolGroup[maxJobNum];
+            var previous = new bool[maxJobNum];
+            int lastAttemptedJob = -1;
+            try
+            {
+                if (cup == null)
+                    throw new InvalidOperationException("用户参数未初始化");
+                if (!cup.p_VPPRTP.bVisionInfer)
+                    return true;
+                if (mJM == null)
+                    throw new InvalidOperationException("视觉工程未初始化");
+                jobCount = mJM.JobCount;
+                if (cup.p_CD.bListProcess == null || cup.p_CD.bListProcess.Length < maxJobNum)
+                    throw new InvalidOperationException("工位启用状态数组无效");
+
+                // 数据源为全局设置，先校验全部启用工位，不使用显示选择中的 -1/预留索引。
+                bool hasEnabledJob = false;
+                for (jobIndex = 0; jobIndex < maxJobNum; jobIndex++)
+                {
+                    if (!cup.p_CD.bListProcess[jobIndex]) continue;
+                    hasEnabledJob = true;
+                    if (jobIndex >= jobCount)
+                        throw new InvalidOperationException("视觉工程缺少已启用工位的Job");
+                    groups[jobIndex] = mJM.Job(jobIndex).VisionTool as CogToolGroup;
+                    if (groups[jobIndex] == null)
+                        throw new InvalidOperationException("Job的VisionTool不是CogToolGroup");
+                    object value = null;
+                    if (!groups[jobIndex].GetScriptTerminalData("bAcqFromCam", ref value))
+                    {
+                        // 当前长度VPP由外部SetVPPImage提供图像，兼容不含旧数据源端子的工程。
+                        groups[jobIndex] = null;
+                        continue;
+                    }
+                    if (!(value is bool))
+                        throw new InvalidOperationException("bAcqFromCam端子不是Boolean类型");
+                    previous[jobIndex] = (bool)value;
+                }
+                if (!hasEnabledJob)
+                    throw new InvalidOperationException("没有已启用的Job0/Job1");
+
+                for (jobIndex = 0; jobIndex < maxJobNum; jobIndex++)
+                {
+                    if (groups[jobIndex] == null) continue;
+                    lastAttemptedJob = jobIndex;
+                    if (!groups[jobIndex].SetScriptTerminalData("bAcqFromCam", bAcqFromCam))
+                        throw new InvalidOperationException("写入bAcqFromCam端子失败");
+                }
+                return true;
+            }
+            catch (Exception ex)
+            {
+                error = $"修改数据源失败：jobIndex={jobIndex}, jobCount={jobCount}, selectedJobIndex={iJobIndex}, {ex}";
+                for (int rollbackJob = 0; rollbackJob <= lastAttemptedJob; rollbackJob++)
+                {
+                    if (groups[rollbackJob] == null) continue;
+                    try
+                    {
+                        if (!groups[rollbackJob].SetScriptTerminalData("bAcqFromCam", previous[rollbackJob]))
+                            throw new InvalidOperationException("恢复bAcqFromCam端子失败");
+                    }
+                    catch (Exception rollbackError)
+                    {
+                        error += $"\n恢复数据源失败：jobIndex={rollbackJob}, {rollbackError}";
+                    }
+                }
+                return false;
+            }
         }
         public int iModelRole = -1;
      

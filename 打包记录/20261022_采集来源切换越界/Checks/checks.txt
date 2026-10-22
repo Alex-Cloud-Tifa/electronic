@@ -1,0 +1,50 @@
+﻿PASS 1 actual VPP contains Job0 and Job1
+PASS 2 original Job(-1) access reproduces the reported exception
+PASS 3 actual VPP without legacy source terminals remains compatible
+MEASUREMENT Job0: 边缘1=(-140.07,59.95)，边缘2=(972.55,-8.74)，长度=1112.62px，阈值=950.00px，OK
+PASS 4 actual unchanged VPP saved-frame length remains valid after source change for Job0
+MEASUREMENT Job1: 边缘1=(-658.12,9.32)，边缘2=(541.69,-39.70)，长度=1199.81px，阈值=950.00px，OK
+PASS 5 actual unchanged VPP saved-frame length remains valid after source change for Job1
+PASS 6 actual VPP without legacy terminals also accepts camera source
+PASS 7 define legacy Boolean terminal in memory for Job0
+PASS 8 define legacy Boolean terminal in memory for Job1
+PASS 9 global source updates both enabled Jobs with selection=0, value=False
+PASS 10 source update preserves workstation selection=0
+PASS 11 global source updates both enabled Jobs with selection=0, value=True
+PASS 12 source update preserves workstation selection=0
+PASS 13 global source updates both enabled Jobs with selection=1, value=False
+PASS 14 source update preserves workstation selection=1
+PASS 15 global source updates both enabled Jobs with selection=1, value=True
+PASS 16 source update preserves workstation selection=1
+PASS 17 global source updates both enabled Jobs with selection=-1, value=False
+PASS 18 source update preserves workstation selection=-1
+PASS 19 global source updates both enabled Jobs with selection=-1, value=True
+PASS 20 source update preserves workstation selection=-1
+PASS 21 global source updates both enabled Jobs with selection=2, value=False
+PASS 22 source update preserves workstation selection=2
+PASS 23 global source updates both enabled Jobs with selection=2, value=True
+PASS 24 source update preserves workstation selection=2
+PASS 25 disabled B Job is untouched
+PASS 26 B-only update leaves A Job untouched
+PASS 27 no enabled Jobs returns a diagnosed failure
+PASS 28 null enable array is rejected safely
+PASS 29 short enable array is rejected safely
+PASS 30 optional missing B terminal does not prevent A update
+PASS 31 missing B group leaves A unchanged with index/count/full stack
+PASS 32 empty Job manager returns failure without indexing it
+PASS 33 uninitialized VPP returns failure
+PASS 34 deep inference source switch does not access VPP
+PASS 35 missing parameters return failure
+PASS 36 actual form parameter persistence remains disabled during tests
+PASS 37 actual click cancels camera source in synchronous mode
+PASS 38 actual click restores camera source and icon
+PASS 39 failed cancellation preserves parameter/RTS/check/icon
+PASS 40 failed camera enable preserves parameter/RTS/check/icon
+PASS 41 failed automatic source lock leaves all lock/source states unchanged
+PASS 42 successful automatic lock commits source and trigger states
+PASS 43 automatic mode retains its existing source-change prohibition
+PASS 44 unlock preserves camera source and clears automatic state
+PASS 45 existing non-IDB argument expression is preserved
+PASS 46 actual deep inference click succeeds without VPP
+CHECKS=46
+

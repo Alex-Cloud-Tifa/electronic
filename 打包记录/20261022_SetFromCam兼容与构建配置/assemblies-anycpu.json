@@ -1,0 +1,48 @@
+﻿[
+    {
+        "File":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261022_SetFromCam兼容与构建配置\\AnyCPU\\Output\\电极帽缺陷检测.exe",
+        "AssemblyVersion":  "1.0.0.0",
+        "References":  [
+                           {
+                               "Name":  "CommonCls",
+                               "ReferencedVersion":  "1.0.0.0",
+                               "ActualVersion":  "1.0.0.0"
+                           },
+                           {
+                               "Name":  "xbVP_Control",
+                               "ReferencedVersion":  "1.0.9791.38077",
+                               "ActualVersion":  "1.0.9791.38077"
+                           },
+                           {
+                               "Name":  "PipeChanel",
+                               "ReferencedVersion":  "1.0.0.0",
+                               "ActualVersion":  "1.0.0.0"
+                           }
+                       ]
+    },
+    {
+        "File":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261022_SetFromCam兼容与构建配置\\AnyCPU\\Output\\xbVP_Control.dll",
+        "AssemblyVersion":  "1.0.9791.38077",
+        "References":  [
+                           {
+                               "Name":  "CommonCls",
+                               "ReferencedVersion":  "1.0.0.0",
+                               "ActualVersion":  "1.0.0.0"
+                           }
+                       ]
+    },
+    {
+        "File":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261022_SetFromCam兼容与构建配置\\AnyCPU\\Output\\CommonCls.dll",
+        "AssemblyVersion":  "1.0.0.0",
+        "References":  [
+
+                       ]
+    },
+    {
+        "File":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261022_SetFromCam兼容与构建配置\\AnyCPU\\Output\\PipeChanel.dll",
+        "AssemblyVersion":  "1.0.0.0",
+        "References":  [
+
+                       ]
+    }
+]

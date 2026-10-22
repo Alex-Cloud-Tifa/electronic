@@ -1,0 +1,48 @@
+﻿[
+    {
+        "File":  "E:\\jieyawenjian\\VB_Det\\bin\\电极帽缺陷检测.exe",
+        "AssemblyVersion":  "1.0.0.0",
+        "References":  [
+                           {
+                               "Name":  "CommonCls",
+                               "ReferencedVersion":  "1.0.0.0",
+                               "ActualVersion":  "1.0.0.0"
+                           },
+                           {
+                               "Name":  "xbVP_Control",
+                               "ReferencedVersion":  "1.0.9791.38123",
+                               "ActualVersion":  "1.0.9791.38123"
+                           },
+                           {
+                               "Name":  "PipeChanel",
+                               "ReferencedVersion":  "1.0.0.0",
+                               "ActualVersion":  "1.0.0.0"
+                           }
+                       ]
+    },
+    {
+        "File":  "E:\\jieyawenjian\\VB_Det\\bin\\xbVP_Control.dll",
+        "AssemblyVersion":  "1.0.9791.38123",
+        "References":  [
+                           {
+                               "Name":  "CommonCls",
+                               "ReferencedVersion":  "1.0.0.0",
+                               "ActualVersion":  "1.0.0.0"
+                           }
+                       ]
+    },
+    {
+        "File":  "E:\\jieyawenjian\\VB_Det\\bin\\CommonCls.dll",
+        "AssemblyVersion":  "1.0.0.0",
+        "References":  [
+
+                       ]
+    },
+    {
+        "File":  "E:\\jieyawenjian\\VB_Det\\bin\\PipeChanel.dll",
+        "AssemblyVersion":  "1.0.0.0",
+        "References":  [
+
+                       ]
+    }
+]

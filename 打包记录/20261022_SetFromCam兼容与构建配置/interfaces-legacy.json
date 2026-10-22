@@ -1,0 +1,20 @@
+﻿{
+    "Directory":  "E:\\jieyawenjian\\VB_Det\\bin",
+    "ControlAssembly":  "xbVP_Control, Version=1.0.9791.38123, Culture=neutral, PublicKeyToken=null",
+    "Signatures":  [
+                       "Void SetFromCam(Boolean)",
+                       "Boolean SetFromCam(Boolean, System.String ByRef)"
+                   ],
+    "Calls":  [
+                  {
+                      "File":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261022_SetFromCam兼容与构建配置\\Before\\bin\\电极帽缺陷检测.exe",
+                      "Method":  "toolBtSta_FromCam_Click",
+                      "ResolvedCall":  "Void SetFromCam(Boolean)"
+                  },
+                  {
+                      "File":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261022_SetFromCam兼容与构建配置\\Before\\bin\\电极帽缺陷检测.exe",
+                      "Method":  "LockWithFromCam",
+                      "ResolvedCall":  "Void SetFromCam(Boolean)"
+                  }
+              ]
+}

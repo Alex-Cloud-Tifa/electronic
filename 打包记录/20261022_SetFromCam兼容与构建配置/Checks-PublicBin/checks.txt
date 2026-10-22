@@ -1,0 +1,55 @@
+﻿PASS 1 actual VPP contains Job0 and Job1
+PASS 2 original Job(-1) access reproduces the reported exception
+PASS 3 actual VPP without legacy source terminals remains compatible
+MEASUREMENT Job0: 边缘1=(-140.07,59.95)，边缘2=(972.55,-8.74)，长度=1112.62px，阈值=950.00px，OK
+PASS 4 actual unchanged VPP saved-frame length remains valid after source change for Job0
+MEASUREMENT Job1: 边缘1=(-658.12,9.32)，边缘2=(541.69,-39.70)，长度=1199.81px，阈值=950.00px，OK
+PASS 5 actual unchanged VPP saved-frame length remains valid after source change for Job1
+PASS 6 actual VPP without legacy terminals also accepts camera source
+PASS 7 define legacy Boolean terminal in memory for Job0
+PASS 8 define legacy Boolean terminal in memory for Job1
+PASS 9 old void SetFromCam(Boolean) binary signature is preserved
+PASS 10 caller compiled against original DLL switches both Jobs off in synchronous mode
+PASS 11 caller compiled against original DLL switches both Jobs on in synchronous mode
+PASS 12 global source updates both enabled Jobs with selection=0, value=False
+PASS 13 source update preserves workstation selection=0
+PASS 14 global source updates both enabled Jobs with selection=0, value=True
+PASS 15 source update preserves workstation selection=0
+PASS 16 global source updates both enabled Jobs with selection=1, value=False
+PASS 17 source update preserves workstation selection=1
+PASS 18 global source updates both enabled Jobs with selection=1, value=True
+PASS 19 source update preserves workstation selection=1
+PASS 20 global source updates both enabled Jobs with selection=-1, value=False
+PASS 21 source update preserves workstation selection=-1
+PASS 22 global source updates both enabled Jobs with selection=-1, value=True
+PASS 23 source update preserves workstation selection=-1
+PASS 24 global source updates both enabled Jobs with selection=2, value=False
+PASS 25 source update preserves workstation selection=2
+PASS 26 global source updates both enabled Jobs with selection=2, value=True
+PASS 27 source update preserves workstation selection=2
+PASS 28 disabled B Job is untouched
+PASS 29 B-only update leaves A Job untouched
+PASS 30 no enabled Jobs returns a diagnosed failure
+PASS 31 null enable array is rejected safely
+PASS 32 short enable array is rejected safely
+PASS 33 optional missing B terminal does not prevent A update
+PASS 34 missing B group leaves A unchanged with index/count/full stack
+PASS 35 empty Job manager returns failure without indexing it
+PASS 36 uninitialized VPP returns failure
+PASS 37 legacy caller reports global failure with a full stack through the existing event
+PASS 38 deep inference source switch does not access VPP
+PASS 39 legacy caller deep inference path succeeds without VPP
+PASS 40 missing parameters return failure
+PASS 41 actual form parameter persistence remains disabled during tests
+PASS 42 actual click cancels camera source in synchronous mode
+PASS 43 actual click restores camera source and icon
+PASS 44 failed cancellation preserves parameter/RTS/check/icon
+PASS 45 failed camera enable preserves parameter/RTS/check/icon
+PASS 46 failed automatic source lock leaves all lock/source states unchanged
+PASS 47 successful automatic lock commits source and trigger states
+PASS 48 automatic mode retains its existing source-change prohibition
+PASS 49 unlock preserves camera source and clears automatic state
+PASS 50 existing non-IDB argument expression is preserved
+PASS 51 actual deep inference click succeeds without VPP
+CHECKS=51
+
