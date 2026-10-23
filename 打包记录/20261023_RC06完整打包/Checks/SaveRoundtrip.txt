@@ -1,0 +1,8 @@
+﻿PASS Get/Set/readback Job0 side0
+PASS Get/Set/readback Job0 side1
+PASS Get/Set/readback Job1 side0
+PASS Get/Set/readback Job1 side1
+PASS actual SaveVPP atomic replacement and backup
+PASS read-only save rejected with complete error
+PASS real saved VPP reload preserves changed length threshold
+

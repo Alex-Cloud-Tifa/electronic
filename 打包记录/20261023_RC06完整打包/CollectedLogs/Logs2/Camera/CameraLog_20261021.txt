@@ -1,0 +1,491 @@
+2026-10-21 10:56:26.218 | 手动连接 | status=-1 | 未发现在线相机
+2026-10-21 10:56:57.060 | 手动连接 | status=-1 | 未发现在线相机
+2026-10-21 10:57:17.681 | 手动连接 | status=0 | 枚举设备 cameraIndex=0, serial=DA8696079, info=U3V: Hikrobot MV-CU060-10UC DA8696079
+2026-10-21 10:57:17.681 | 手动连接 | status=0 | 枚举设备 cameraIndex=1, serial=DA8654562, info=U3V: Hikrobot MV-CU060-10UC DA8654562
+2026-10-21 10:57:17.697 | 手动连接 | status=-1 | 工位Job0未找到唯一绑定相机，serial=DA8696070
+2026-10-21 10:57:17.697 | 手动连接 | status=-1 | 工位Job1未找到唯一绑定相机，serial=DA8696075
+2026-10-21 10:57:17.697 | 手动连接 | status=-1 | 连接结果: 成功=0, 启用工位=2, 枚举设备=2, 映射有效=False
+2026-10-21 10:57:42.922 | 手动连接 | status=0 | 枚举设备 cameraIndex=0, serial=DA8696079, info=U3V: Hikrobot MV-CU060-10UC DA8696079
+2026-10-21 10:57:42.922 | 手动连接 | status=0 | 枚举设备 cameraIndex=1, serial=DA8654562, info=U3V: Hikrobot MV-CU060-10UC DA8654562
+2026-10-21 10:57:43.165 | 启动相机采集-Cam0 | status=0 | cameraIndex=0, serial=U3V: Hikrobot MV-CU060-10UC DA8696079, StartGrabbing SDK=0x00000000
+2026-10-21 10:57:43.165 | 手动连接 | status=0 | 连接成功 Job0, cameraIndex=0, serial=DA8696079, CreateDevice=0x00000000, OpenDevice=0x00000000
+2026-10-21 10:57:43.241 | 启动相机采集-Cam1 | status=0 | cameraIndex=1, serial=U3V: Hikrobot MV-CU060-10UC DA8654562, StartGrabbing SDK=0x00000000
+2026-10-21 10:57:43.241 | 手动连接 | status=0 | 连接成功 Job1, cameraIndex=1, serial=DA8654562, CreateDevice=0x00000000, OpenDevice=0x00000000
+2026-10-21 10:57:43.241 | 手动连接 | status=0 | 连接结果: 成功=2, 启用工位=2, 枚举设备=2, 映射有效=True
+2026-10-21 10:57:54.098 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=40，等待首帧
+2026-10-21 10:57:54.102 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=40: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 10:57:54.139 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=40: 预览首帧取帧成功时间=2026-10-21 10:57:54.139
+2026-10-21 10:57:54.399 | 实时预览 | status=0 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 10:57:55.574 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=40: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 10:57:54.139, successfulFrames=8, subsequentFrames=7, displayedFrames=8, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 10:57:55.566, lastDisplay=2026-10-21 10:57:55.574
+2026-10-21 10:57:57.380 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=41，等待首帧
+2026-10-21 10:57:57.386 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=41: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 10:57:57.386 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=41: 预览首帧取帧成功时间=2026-10-21 10:57:57.386
+2026-10-21 10:57:57.395 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: Preview线程已启动，ThreadId=42，等待首帧
+2026-10-21 10:57:57.399 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=42: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 10:57:57.400 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=42: 预览首帧取帧成功时间=2026-10-21 10:57:57.400
+2026-10-21 10:57:57.400 | 实时预览 | status=0 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 10:57:57.661 | 实时预览 | status=0 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 10:58:00.607 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=41: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 10:57:57.386, successfulFrames=20, subsequentFrames=19, displayedFrames=20, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 10:58:00.600, lastDisplay=2026-10-21 10:58:00.607
+2026-10-21 10:58:00.659 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=42: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 10:57:57.400, successfulFrames=158, subsequentFrames=157, displayedFrames=158, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 10:58:00.652, lastDisplay=2026-10-21 10:58:00.659
+2026-10-21 10:58:17.389 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=42，等待首帧
+2026-10-21 10:58:17.392 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=42: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 10:58:17.393 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=42: 预览首帧取帧成功时间=2026-10-21 10:58:17.393
+2026-10-21 10:58:17.404 | 实时预览 | status=0 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 10:58:17.409 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: Preview线程已启动，ThreadId=43，等待首帧
+2026-10-21 10:58:17.412 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=43: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 10:58:17.412 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=43: 预览首帧取帧成功时间=2026-10-21 10:58:17.412
+2026-10-21 10:58:17.569 | 实时预览 | status=0 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 10:58:18.225 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=42: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 10:58:17.393, successfulFrames=5, subsequentFrames=4, displayedFrames=5, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 10:58:18.218, lastDisplay=2026-10-21 10:58:18.225
+2026-10-21 10:58:18.263 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=43: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 10:58:17.412, successfulFrames=19, subsequentFrames=18, displayedFrames=19, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 10:58:18.256, lastDisplay=2026-10-21 10:58:18.263
+2026-10-21 11:05:15.771 | 实时预览 | status=-1 | Job0, Cam0: 相机索引无效
+2026-10-21 11:05:34.392 | 手动连接 | status=0 | 枚举设备 cameraIndex=0, serial=DA8696079, info=U3V: Hikrobot MV-CU060-10UC DA8696079
+2026-10-21 11:05:34.392 | 手动连接 | status=0 | 枚举设备 cameraIndex=1, serial=DA8654562, info=U3V: Hikrobot MV-CU060-10UC DA8654562
+2026-10-21 11:05:34.592 | 启动相机采集-Cam0 | status=0 | cameraIndex=0, serial=U3V: Hikrobot MV-CU060-10UC DA8696079, StartGrabbing SDK=0x00000000
+2026-10-21 11:05:34.592 | 手动连接 | status=0 | 连接成功 Job0, cameraIndex=0, serial=DA8696079, CreateDevice=0x00000000, OpenDevice=0x00000000
+2026-10-21 11:05:34.678 | 启动相机采集-Cam1 | status=0 | cameraIndex=1, serial=U3V: Hikrobot MV-CU060-10UC DA8654562, StartGrabbing SDK=0x00000000
+2026-10-21 11:05:34.678 | 手动连接 | status=0 | 连接成功 Job1, cameraIndex=1, serial=DA8654562, CreateDevice=0x00000000, OpenDevice=0x00000000
+2026-10-21 11:05:34.678 | 手动连接 | status=0 | 连接结果: 成功=2, 启用工位=2, 枚举设备=2, 映射有效=True
+2026-10-21 11:05:37.808 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=38，等待首帧
+2026-10-21 11:05:37.812 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=38: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 11:05:37.814 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=38: 预览首帧取帧成功时间=2026-10-21 11:05:37.813
+2026-10-21 11:05:37.957 | 实时预览 | status=0 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 11:05:39.115 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=38: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 11:05:37.813, successfulFrames=8, subsequentFrames=7, displayedFrames=8, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 11:05:39.107, lastDisplay=2026-10-21 11:05:39.115
+2026-10-21 11:05:42.918 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: Preview线程已启动，ThreadId=39，等待首帧
+2026-10-21 11:05:42.920 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=39: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 11:05:42.920 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=39: 预览首帧取帧成功时间=2026-10-21 11:05:42.920
+2026-10-21 11:05:43.183 | 实时预览 | status=0 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 11:05:49.224 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=39: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 11:05:42.920, successfulFrames=349, subsequentFrames=348, displayedFrames=349, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 11:05:49.218, lastDisplay=2026-10-21 11:05:49.224
+2026-10-21 11:07:26.697 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=44，等待首帧
+2026-10-21 11:07:26.699 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=44: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 11:07:26.700 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=44: 预览首帧取帧成功时间=2026-10-21 11:07:26.700
+2026-10-21 11:07:26.710 | 实时预览 | status=0 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 11:07:26.726 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: Preview线程已启动，ThreadId=41，等待首帧
+2026-10-21 11:07:26.732 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=41: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 11:07:26.732 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=41: 预览首帧取帧成功时间=2026-10-21 11:07:26.732
+2026-10-21 11:07:26.930 | 实时预览 | status=0 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 11:07:30.360 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=44: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 11:07:26.700, successfulFrames=22, subsequentFrames=21, displayedFrames=22, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 11:07:30.354, lastDisplay=2026-10-21 11:07:30.360
+2026-10-21 11:07:30.398 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=41: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 11:07:26.732, successfulFrames=180, subsequentFrames=179, displayedFrames=180, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 11:07:30.392, lastDisplay=2026-10-21 11:07:30.398
+2026-10-21 12:18:41.510 | 手动连接 | status=0 | 枚举设备 cameraIndex=0, serial=DA8696079, info=U3V: Hikrobot MV-CU060-10UC DA8696079
+2026-10-21 12:18:41.510 | 手动连接 | status=0 | 枚举设备 cameraIndex=1, serial=DA8654562, info=U3V: Hikrobot MV-CU060-10UC DA8654562
+2026-10-21 12:18:41.714 | 启动相机采集-Cam0 | status=0 | cameraIndex=0, serial=U3V: Hikrobot MV-CU060-10UC DA8696079, StartGrabbing SDK=0x00000000
+2026-10-21 12:18:41.714 | 手动连接 | status=0 | 连接成功 Job0, cameraIndex=0, serial=DA8696079, CreateDevice=0x00000000, OpenDevice=0x00000000
+2026-10-21 12:18:41.797 | 启动相机采集-Cam1 | status=0 | cameraIndex=1, serial=U3V: Hikrobot MV-CU060-10UC DA8654562, StartGrabbing SDK=0x00000000
+2026-10-21 12:18:41.797 | 手动连接 | status=0 | 连接成功 Job1, cameraIndex=1, serial=DA8654562, CreateDevice=0x00000000, OpenDevice=0x00000000
+2026-10-21 12:18:41.797 | 手动连接 | status=0 | 连接结果: 成功=2, 启用工位=2, 枚举设备=2, 映射有效=True
+2026-10-21 12:18:57.487 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=9: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 12:18:57.482 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=9，等待首帧
+2026-10-21 12:18:57.489 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=9: 预览首帧取帧成功时间=2026-10-21 12:18:57.488
+2026-10-21 12:18:57.505 | 实时预览 | status=0 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 12:18:59.155 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=9: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 12:18:57.488, successfulFrames=11, subsequentFrames=10, displayedFrames=11, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 12:18:59.147, lastDisplay=2026-10-21 12:18:59.154
+2026-10-21 12:19:00.975 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=35，等待首帧
+2026-10-21 12:19:00.979 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=35: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 12:19:00.979 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=35: 预览首帧取帧成功时间=2026-10-21 12:19:00.979
+2026-10-21 12:19:01.099 | 实时预览 | status=0 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 12:19:02.176 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=35: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 12:19:00.979, successfulFrames=8, subsequentFrames=7, displayedFrames=8, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 12:19:02.169, lastDisplay=2026-10-21 12:19:02.176
+2026-10-21 12:19:10.258 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=35，等待首帧
+2026-10-21 12:19:10.261 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=35: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 12:19:10.261 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=35: 预览首帧取帧成功时间=2026-10-21 12:19:10.261
+2026-10-21 12:19:10.270 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: Preview线程已启动，ThreadId=9，等待首帧
+2026-10-21 12:19:10.272 | 实时预览 | status=0 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 12:19:10.294 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=9: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 12:19:10.294 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=9: 预览首帧取帧成功时间=2026-10-21 12:19:10.294
+2026-10-21 12:19:10.647 | 实时预览 | status=0 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 12:19:11.907 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=35: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 12:19:10.261, successfulFrames=10, subsequentFrames=9, displayedFrames=10, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 12:19:11.901, lastDisplay=2026-10-21 12:19:11.907
+2026-10-21 12:19:11.952 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=9: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 12:19:10.294, successfulFrames=64, subsequentFrames=63, displayedFrames=64, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 12:19:11.944, lastDisplay=2026-10-21 12:19:11.952
+2026-10-21 12:24:55.720 | 手动连接 | status=0 | 枚举设备 cameraIndex=0, serial=DA8696079, info=U3V: Hikrobot MV-CU060-10UC DA8696079
+2026-10-21 12:24:55.720 | 手动连接 | status=0 | 枚举设备 cameraIndex=1, serial=DA8654562, info=U3V: Hikrobot MV-CU060-10UC DA8654562
+2026-10-21 12:24:55.939 | 启动相机采集-Cam0 | status=0 | cameraIndex=0, serial=U3V: Hikrobot MV-CU060-10UC DA8696079, StartGrabbing SDK=0x00000000
+2026-10-21 12:24:55.939 | 手动连接 | status=0 | 连接成功 Job0, cameraIndex=0, serial=DA8696079, CreateDevice=0x00000000, OpenDevice=0x00000000
+2026-10-21 12:24:56.022 | 启动相机采集-Cam1 | status=0 | cameraIndex=1, serial=U3V: Hikrobot MV-CU060-10UC DA8654562, StartGrabbing SDK=0x00000000
+2026-10-21 12:24:56.022 | 手动连接 | status=0 | 连接成功 Job1, cameraIndex=1, serial=DA8654562, CreateDevice=0x00000000, OpenDevice=0x00000000
+2026-10-21 12:24:56.022 | 手动连接 | status=0 | 连接结果: 成功=2, 启用工位=2, 枚举设备=2, 映射有效=True
+2026-10-21 12:25:04.474 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=38，等待首帧
+2026-10-21 12:25:04.476 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=38: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 12:25:04.477 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=38: 预览首帧取帧成功时间=2026-10-21 12:25:04.476
+2026-10-21 12:25:04.492 | 实时预览 | status=0 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 12:25:05.328 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=38: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 12:25:04.476, successfulFrames=6, subsequentFrames=5, displayedFrames=6, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 12:25:05.321, lastDisplay=2026-10-21 12:25:05.328
+2026-10-21 12:25:09.208 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=32，等待首帧
+2026-10-21 12:25:09.208 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=32: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 12:25:09.208 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=32: 预览首帧取帧成功时间=2026-10-21 12:25:09.208
+2026-10-21 12:25:09.217 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: Preview线程已启动，ThreadId=39，等待首帧
+2026-10-21 12:25:09.217 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=39: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 12:25:09.217 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=39: 预览首帧取帧成功时间=2026-10-21 12:25:09.217
+2026-10-21 12:25:09.219 | 实时预览 | status=0 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 12:25:09.230 | 实时预览 | status=0 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 12:25:10.025 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=32: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 12:25:09.208, successfulFrames=6, subsequentFrames=5, displayedFrames=6, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 12:25:10.019, lastDisplay=2026-10-21 12:25:10.025
+2026-10-21 12:25:10.030 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=39: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 12:25:09.217, successfulFrames=49, subsequentFrames=48, displayedFrames=49, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 12:25:10.024, lastDisplay=2026-10-21 12:25:10.030
+2026-10-21 12:26:28.810 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=34，等待首帧
+2026-10-21 12:26:28.810 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=34: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 12:26:28.810 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=34: 预览首帧取帧成功时间=2026-10-21 12:26:28.810
+2026-10-21 12:26:28.814 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: Preview线程已启动，ThreadId=40，等待首帧
+2026-10-21 12:26:28.814 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=40: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 12:26:28.814 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=40: 预览首帧取帧成功时间=2026-10-21 12:26:28.814
+2026-10-21 12:26:28.819 | 实时预览 | status=0 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 12:26:28.823 | 实时预览 | status=0 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 12:26:35.095 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=34: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 12:26:28.810, successfulFrames=39, subsequentFrames=38, displayedFrames=39, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 12:26:35.089, lastDisplay=2026-10-21 12:26:35.095
+2026-10-21 12:26:35.107 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=40: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 12:26:28.814, successfulFrames=376, subsequentFrames=375, displayedFrames=376, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 12:26:35.101, lastDisplay=2026-10-21 12:26:35.107
+2026-10-21 12:42:52.593 | 手动连接 | status=0 | 枚举设备 cameraIndex=0, serial=DA8696079, info=U3V: Hikrobot MV-CU060-10UC DA8696079
+2026-10-21 12:42:52.593 | 手动连接 | status=0 | 枚举设备 cameraIndex=1, serial=DA8654562, info=U3V: Hikrobot MV-CU060-10UC DA8654562
+2026-10-21 12:42:52.787 | 启动相机采集-Cam0 | status=0 | cameraIndex=0, serial=U3V: Hikrobot MV-CU060-10UC DA8696079, StartGrabbing SDK=0x00000000
+2026-10-21 12:42:52.788 | 手动连接 | status=0 | 连接成功 Job0, cameraIndex=0, serial=DA8696079, CreateDevice=0x00000000, OpenDevice=0x00000000
+2026-10-21 12:42:52.860 | 启动相机采集-Cam1 | status=0 | cameraIndex=1, serial=U3V: Hikrobot MV-CU060-10UC DA8654562, StartGrabbing SDK=0x00000000
+2026-10-21 12:42:52.860 | 手动连接 | status=0 | 连接成功 Job1, cameraIndex=1, serial=DA8654562, CreateDevice=0x00000000, OpenDevice=0x00000000
+2026-10-21 12:42:52.860 | 手动连接 | status=0 | 连接结果: 成功=2, 启用工位=2, 枚举设备=2, 映射有效=True
+2026-10-21 12:43:06.528 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=32: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 12:43:06.524 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=32，等待首帧
+2026-10-21 12:43:06.529 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=32: 预览首帧取帧成功时间=2026-10-21 12:43:06.529
+2026-10-21 12:43:06.547 | 实时预览 | status=0 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 12:43:07.042 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=32: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 12:43:06.529, successfulFrames=4, subsequentFrames=3, displayedFrames=4, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 12:43:07.034, lastDisplay=2026-10-21 12:43:07.042
+2026-10-21 12:43:09.161 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=38，等待首帧
+2026-10-21 12:43:09.164 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=38: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 12:43:09.164 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=38: 预览首帧取帧成功时间=2026-10-21 12:43:09.164
+2026-10-21 12:43:09.173 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: Preview线程已启动，ThreadId=39，等待首帧
+2026-10-21 12:43:09.176 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=39: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 12:43:09.178 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=39: 预览首帧取帧成功时间=2026-10-21 12:43:09.178
+2026-10-21 12:43:09.178 | 实时预览 | status=0 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 12:43:09.496 | 实时预览 | status=0 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 12:43:10.396 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=38: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 12:43:09.164, successfulFrames=8, subsequentFrames=7, displayedFrames=8, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 12:43:10.390, lastDisplay=2026-10-21 12:43:10.396
+2026-10-21 12:43:10.441 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=39: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 12:43:09.178, successfulFrames=40, subsequentFrames=39, displayedFrames=40, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 12:43:10.434, lastDisplay=2026-10-21 12:43:10.441
+2026-10-21 12:43:53.736 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: Preview线程已启动，ThreadId=32，等待首帧
+2026-10-21 12:43:53.739 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=32: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 12:43:53.739 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=32: 预览首帧取帧成功时间=2026-10-21 12:43:53.739
+2026-10-21 12:43:53.934 | 实时预览 | status=0 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 12:43:54.780 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=32: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 12:43:53.739, successfulFrames=46, subsequentFrames=45, displayedFrames=46, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 12:43:54.775, lastDisplay=2026-10-21 12:43:54.780
+2026-10-21 12:43:57.936 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=33，等待首帧
+2026-10-21 12:43:57.939 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=33: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 12:43:57.940 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=33: 预览首帧取帧成功时间=2026-10-21 12:43:57.940
+2026-10-21 12:43:57.949 | 实时预览 | status=0 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 12:43:57.951 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: Preview线程已启动，ThreadId=37，等待首帧
+2026-10-21 12:43:57.955 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=37: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 12:43:57.955 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=37: 预览首帧取帧成功时间=2026-10-21 12:43:57.955
+2026-10-21 12:43:58.120 | 实时预览 | status=0 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 12:44:07.949 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=33: 预览统计 running=True, firstFrame=2026-10-21 12:43:57.940, successfulFrames=61, subsequentFrames=60, displayedFrames=61, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 12:44:07.942, lastDisplay=2026-10-21 12:44:07.949
+2026-10-21 12:44:08.016 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=37: 预览统计 running=True, firstFrame=2026-10-21 12:43:57.955, successfulFrames=526, subsequentFrames=525, displayedFrames=526, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 12:44:07.979, lastDisplay=2026-10-21 12:44:08.016
+2026-10-21 12:44:18.017 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=33: 预览统计 running=True, firstFrame=2026-10-21 12:43:57.940, successfulFrames=121, subsequentFrames=120, displayedFrames=121, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 12:44:18.011, lastDisplay=2026-10-21 12:44:18.017
+2026-10-21 12:44:18.093 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=37: 预览统计 running=True, firstFrame=2026-10-21 12:43:57.955, successfulFrames=1054, subsequentFrames=1053, displayedFrames=1054, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 12:44:18.057, lastDisplay=2026-10-21 12:44:18.093
+2026-10-21 12:44:18.688 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=33: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 12:43:57.940, successfulFrames=125, subsequentFrames=124, displayedFrames=125, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 12:44:18.682, lastDisplay=2026-10-21 12:44:18.688
+2026-10-21 12:44:18.729 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=37: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 12:43:57.955, successfulFrames=1086, subsequentFrames=1085, displayedFrames=1086, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 12:44:18.722, lastDisplay=2026-10-21 12:44:18.729
+2026-10-21 13:22:34.300 | 手动连接 | status=0 | 枚举设备 cameraIndex=0, serial=DA8696079, info=U3V: Hikrobot MV-CU060-10UC DA8696079
+2026-10-21 13:22:34.300 | 手动连接 | status=0 | 枚举设备 cameraIndex=1, serial=DA8654562, info=U3V: Hikrobot MV-CU060-10UC DA8654562
+2026-10-21 13:22:34.507 | 启动相机采集-Cam0 | status=0 | cameraIndex=0, serial=U3V: Hikrobot MV-CU060-10UC DA8696079, StartGrabbing SDK=0x00000000
+2026-10-21 13:22:34.507 | 手动连接 | status=0 | 连接成功 Job0, cameraIndex=0, serial=DA8696079, CreateDevice=0x00000000, OpenDevice=0x00000000
+2026-10-21 13:22:34.595 | 启动相机采集-Cam1 | status=0 | cameraIndex=1, serial=U3V: Hikrobot MV-CU060-10UC DA8654562, StartGrabbing SDK=0x00000000
+2026-10-21 13:22:34.595 | 手动连接 | status=0 | 连接成功 Job1, cameraIndex=1, serial=DA8654562, CreateDevice=0x00000000, OpenDevice=0x00000000
+2026-10-21 13:22:34.595 | 手动连接 | status=0 | 连接结果: 成功=2, 启用工位=2, 枚举设备=2, 映射有效=True
+2026-10-21 13:22:40.551 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=38，等待首帧
+2026-10-21 13:22:40.551 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=38: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 13:22:40.553 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=38: 预览首帧取帧成功时间=2026-10-21 13:22:40.553
+2026-10-21 13:22:40.562 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: Preview线程已启动，ThreadId=39，等待首帧
+2026-10-21 13:22:40.564 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=39: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 13:22:40.565 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=39: 预览首帧取帧成功时间=2026-10-21 13:22:40.565
+2026-10-21 13:22:40.580 | 实时预览 | status=0 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 13:22:40.585 | 实时预览 | status=0 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 13:22:43.726 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=38: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 13:22:40.553, successfulFrames=20, subsequentFrames=19, displayedFrames=20, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 13:22:43.719, lastDisplay=2026-10-21 13:22:43.726
+2026-10-21 13:22:43.760 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=39: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 13:22:40.565, successfulFrames=186, subsequentFrames=185, displayedFrames=186, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 13:22:43.726, lastDisplay=2026-10-21 13:22:43.760
+2026-10-21 13:24:03.751 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=39，等待首帧
+2026-10-21 13:24:03.753 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=39: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 13:24:03.754 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=39: 预览首帧取帧成功时间=2026-10-21 13:24:03.754
+2026-10-21 13:24:03.763 | 实时预览 | status=0 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 13:24:03.770 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: Preview线程已启动，ThreadId=33，等待首帧
+2026-10-21 13:24:03.773 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=33: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 13:24:03.773 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=33: 预览首帧取帧成功时间=2026-10-21 13:24:03.773
+2026-10-21 13:24:03.782 | 实时预览 | status=0 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 13:24:04.602 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=39: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 13:24:03.754, successfulFrames=6, subsequentFrames=5, displayedFrames=6, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 13:24:04.595, lastDisplay=2026-10-21 13:24:04.602
+2026-10-21 13:24:04.649 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=33: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 13:24:03.773, successfulFrames=50, subsequentFrames=49, displayedFrames=50, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 13:24:04.642, lastDisplay=2026-10-21 13:24:04.649
+2026-10-21 13:24:13.980 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=45，等待首帧
+2026-10-21 13:24:13.983 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=45: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 13:24:13.983 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=45: 预览首帧取帧成功时间=2026-10-21 13:24:13.983
+2026-10-21 13:24:13.986 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: Preview线程已启动，ThreadId=32，等待首帧
+2026-10-21 13:24:13.989 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=32: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 13:24:13.989 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=32: 预览首帧取帧成功时间=2026-10-21 13:24:13.989
+2026-10-21 13:24:13.999 | 实时预览 | status=0 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 13:24:14.003 | 实时预览 | status=0 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 13:24:14.838 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=45: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 13:24:13.983, successfulFrames=6, subsequentFrames=5, displayedFrames=6, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 13:24:14.831, lastDisplay=2026-10-21 13:24:14.838
+2026-10-21 13:24:14.885 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=32: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 13:24:13.989, successfulFrames=51, subsequentFrames=50, displayedFrames=51, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 13:24:14.878, lastDisplay=2026-10-21 13:24:14.885
+2026-10-21 16:21:36.243 | 手动连接 | status=0 | 枚举设备 cameraIndex=0, serial=DA8696079, info=U3V: Hikrobot MV-CU060-10UC DA8696079
+2026-10-21 16:21:36.243 | 手动连接 | status=0 | 枚举设备 cameraIndex=1, serial=DA8654562, info=U3V: Hikrobot MV-CU060-10UC DA8654562
+2026-10-21 16:21:36.456 | 启动相机采集-Cam0 | status=0 | cameraIndex=0, serial=U3V: Hikrobot MV-CU060-10UC DA8696079, StartGrabbing SDK=0x00000000
+2026-10-21 16:21:36.456 | 手动连接 | status=0 | 连接成功 Job0, cameraIndex=0, serial=DA8696079, CreateDevice=0x00000000, OpenDevice=0x00000000
+2026-10-21 16:21:36.535 | 启动相机采集-Cam1 | status=0 | cameraIndex=1, serial=U3V: Hikrobot MV-CU060-10UC DA8654562, StartGrabbing SDK=0x00000000
+2026-10-21 16:21:36.535 | 手动连接 | status=0 | 连接成功 Job1, cameraIndex=1, serial=DA8654562, CreateDevice=0x00000000, OpenDevice=0x00000000
+2026-10-21 16:21:36.535 | 手动连接 | status=0 | 连接结果: 成功=2, 启用工位=2, 枚举设备=2, 映射有效=True
+2026-10-21 16:23:14.800 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=33，等待首帧
+2026-10-21 16:23:14.802 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=33: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 16:23:14.804 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=33: 预览首帧取帧成功时间=2026-10-21 16:23:14.803
+2026-10-21 16:23:14.820 | 实时预览 | status=0 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 16:23:15.948 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=33: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 16:23:14.803, successfulFrames=8, subsequentFrames=7, displayedFrames=8, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 16:23:15.941, lastDisplay=2026-10-21 16:23:15.948
+2026-10-21 16:23:18.524 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=34，等待首帧
+2026-10-21 16:23:18.524 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=34: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 16:23:18.524 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=34: 预览首帧取帧成功时间=2026-10-21 16:23:18.524
+2026-10-21 16:23:18.532 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: Preview线程已启动，ThreadId=32，等待首帧
+2026-10-21 16:23:18.532 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=32: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 16:23:18.532 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=32: 预览首帧取帧成功时间=2026-10-21 16:23:18.532
+2026-10-21 16:23:18.534 | 实时预览 | status=0 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 16:23:18.544 | 实时预览 | status=0 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 16:23:20.813 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=34: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 16:23:18.524, successfulFrames=15, subsequentFrames=14, displayedFrames=15, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 16:23:20.807, lastDisplay=2026-10-21 16:23:20.813
+2026-10-21 16:23:20.827 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=32: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 16:23:18.532, successfulFrames=135, subsequentFrames=134, displayedFrames=135, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 16:23:20.821, lastDisplay=2026-10-21 16:23:20.827
+2026-10-21 16:23:29.220 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=38，等待首帧
+2026-10-21 16:23:29.220 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=38: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 16:23:29.220 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=38: 预览首帧取帧成功时间=2026-10-21 16:23:29.220
+2026-10-21 16:23:29.223 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: Preview线程已启动，ThreadId=32，等待首帧
+2026-10-21 16:23:29.223 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=32: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 16:23:29.223 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=32: 预览首帧取帧成功时间=2026-10-21 16:23:29.223
+2026-10-21 16:23:29.230 | 实时预览 | status=0 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 16:23:29.235 | 实时预览 | status=0 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 16:23:31.553 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=38: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 16:23:29.220, successfulFrames=15, subsequentFrames=14, displayedFrames=15, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 16:23:31.546, lastDisplay=2026-10-21 16:23:31.553
+2026-10-21 16:23:31.559 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=32: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 16:23:29.223, successfulFrames=138, subsequentFrames=137, displayedFrames=138, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 16:23:31.552, lastDisplay=2026-10-21 16:23:31.559
+2026-10-21 16:23:32.286 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=34，等待首帧
+2026-10-21 16:23:32.286 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=34: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 16:23:32.286 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=34: 预览首帧取帧成功时间=2026-10-21 16:23:32.286
+2026-10-21 16:23:32.290 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: Preview线程已启动，ThreadId=33，等待首帧
+2026-10-21 16:23:32.290 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=33: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 16:23:32.290 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=33: 预览首帧取帧成功时间=2026-10-21 16:23:32.290
+2026-10-21 16:23:32.297 | 实时预览 | status=0 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 16:23:32.302 | 实时预览 | status=0 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 16:23:33.397 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=34: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 16:23:32.286, successfulFrames=8, subsequentFrames=7, displayedFrames=8, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 16:23:33.391, lastDisplay=2026-10-21 16:23:33.397
+2026-10-21 16:23:33.412 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=33: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 16:23:32.290, successfulFrames=66, subsequentFrames=65, displayedFrames=66, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 16:23:33.406, lastDisplay=2026-10-21 16:23:33.412
+2026-10-21 16:25:41.160 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=34，等待首帧
+2026-10-21 16:25:41.160 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=34: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 16:25:41.160 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=34: 预览首帧取帧成功时间=2026-10-21 16:25:41.160
+2026-10-21 16:25:41.163 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: Preview线程已启动，ThreadId=37，等待首帧
+2026-10-21 16:25:41.163 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=37: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 16:25:41.163 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=37: 预览首帧取帧成功时间=2026-10-21 16:25:41.163
+2026-10-21 16:25:41.171 | 实时预览 | status=0 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 16:25:41.175 | 实时预览 | status=0 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 16:25:42.117 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=34: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 16:25:41.160, successfulFrames=7, subsequentFrames=6, displayedFrames=7, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 16:25:42.110, lastDisplay=2026-10-21 16:25:42.117
+2026-10-21 16:25:42.134 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=37: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 16:25:41.163, successfulFrames=58, subsequentFrames=57, displayedFrames=58, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 16:25:42.129, lastDisplay=2026-10-21 16:25:42.134
+2026-10-21 16:25:54.432 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=45，等待首帧
+2026-10-21 16:25:54.432 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=45: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 16:25:54.432 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=45: 预览首帧取帧成功时间=2026-10-21 16:25:54.432
+2026-10-21 16:25:54.435 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: Preview线程已启动，ThreadId=46，等待首帧
+2026-10-21 16:25:54.435 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=46: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 16:25:54.435 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=46: 预览首帧取帧成功时间=2026-10-21 16:25:54.435
+2026-10-21 16:25:54.442 | 实时预览 | status=0 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 16:25:54.446 | 实时预览 | status=0 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 16:26:04.438 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=46: 预览统计 running=True, firstFrame=2026-10-21 16:25:54.435, successfulFrames=588, subsequentFrames=587, displayedFrames=588, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 16:26:04.433, lastDisplay=2026-10-21 16:26:04.438
+2026-10-21 16:26:04.579 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=45: 预览统计 running=True, firstFrame=2026-10-21 16:25:54.432, successfulFrames=62, subsequentFrames=61, displayedFrames=62, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 16:26:04.573, lastDisplay=2026-10-21 16:26:04.579
+2026-10-21 16:26:14.438 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=46: 预览统计 running=True, firstFrame=2026-10-21 16:25:54.435, successfulFrames=1176, subsequentFrames=1175, displayedFrames=1176, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 16:26:14.433, lastDisplay=2026-10-21 16:26:14.438
+2026-10-21 16:26:14.646 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=45: 预览统计 running=True, firstFrame=2026-10-21 16:25:54.432, successfulFrames=122, subsequentFrames=121, displayedFrames=122, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 16:26:14.640, lastDisplay=2026-10-21 16:26:14.646
+2026-10-21 16:26:24.440 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=46: 预览统计 running=True, firstFrame=2026-10-21 16:25:54.435, successfulFrames=1764, subsequentFrames=1763, displayedFrames=1764, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 16:26:24.435, lastDisplay=2026-10-21 16:26:24.440
+2026-10-21 16:26:24.716 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=45: 预览统计 running=True, firstFrame=2026-10-21 16:25:54.432, successfulFrames=182, subsequentFrames=181, displayedFrames=182, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 16:26:24.710, lastDisplay=2026-10-21 16:26:24.716
+2026-10-21 16:26:30.283 | 实时预览 | status=2 | Job0, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=45: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 16:25:54.432, successfulFrames=215, subsequentFrames=214, displayedFrames=215, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 16:26:30.277, lastDisplay=2026-10-21 16:26:30.283
+2026-10-21 16:26:30.292 | 实时预览 | status=2 | Job1, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=46: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 16:25:54.435, successfulFrames=2108, subsequentFrames=2107, displayedFrames=2108, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 16:26:30.286, lastDisplay=2026-10-21 16:26:30.292
+2026-10-21 18:56:16.458 | 手动连接 | status=0 | 枚举设备 cameraIndex=0, serial=DA8654562, info=U3V: Hikrobot MV-CU060-10UC DA8654562
+2026-10-21 18:56:16.458 | 手动连接 | status=0 | 枚举设备 cameraIndex=1, serial=DA8696079, info=U3V: Hikrobot MV-CU060-10UC DA8696079
+2026-10-21 18:56:16.676 | 启动相机采集-Cam1 | status=0 | cameraIndex=1, serial=U3V: Hikrobot MV-CU060-10UC DA8696079, StartGrabbing SDK=0x00000000
+2026-10-21 18:56:16.676 | 手动连接 | status=0 | 连接成功 Job0, cameraIndex=1, serial=DA8696079, CreateDevice=0x00000000, OpenDevice=0x00000000
+2026-10-21 18:56:16.766 | 启动相机采集-Cam0 | status=0 | cameraIndex=0, serial=U3V: Hikrobot MV-CU060-10UC DA8654562, StartGrabbing SDK=0x00000000
+2026-10-21 18:56:16.766 | 手动连接 | status=0 | 连接成功 Job1, cameraIndex=0, serial=DA8654562, CreateDevice=0x00000000, OpenDevice=0x00000000
+2026-10-21 18:56:16.766 | 手动连接 | status=0 | 连接结果: 成功=2, 启用工位=2, 枚举设备=2, 映射有效=True
+2026-10-21 18:56:40.841 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=9: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 18:56:40.841 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=9，等待首帧
+2026-10-21 18:56:40.843 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=9: 预览首帧取帧成功时间=2026-10-21 18:56:40.842
+2026-10-21 18:56:40.863 | 实时预览 | status=0 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 18:56:41.691 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=9: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 18:56:40.842, successfulFrames=6, subsequentFrames=5, displayedFrames=6, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 18:56:41.682, lastDisplay=2026-10-21 18:56:41.691
+2026-10-21 18:56:44.081 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: Preview线程已启动，ThreadId=35，等待首帧
+2026-10-21 18:56:44.084 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=35: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 18:56:44.084 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=35: 预览首帧取帧成功时间=2026-10-21 18:56:44.084
+2026-10-21 18:56:44.097 | 实时预览 | status=0 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 18:56:45.213 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=35: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 18:56:44.084, successfulFrames=68, subsequentFrames=67, displayedFrames=68, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 18:56:45.208, lastDisplay=2026-10-21 18:56:45.213
+2026-10-21 18:57:30.445 | 手动连接 | status=0 | 枚举设备 cameraIndex=0, serial=DA8654562, info=U3V: Hikrobot MV-CU060-10UC DA8654562
+2026-10-21 18:57:30.445 | 手动连接 | status=0 | 枚举设备 cameraIndex=1, serial=DA8696079, info=U3V: Hikrobot MV-CU060-10UC DA8696079
+2026-10-21 18:57:31.613 | 启动相机采集-Cam1 | status=0 | cameraIndex=1, serial=U3V: Hikrobot MV-CU060-10UC DA8696079, StartGrabbing SDK=0x00000000
+2026-10-21 18:57:31.613 | 手动连接 | status=0 | 连接成功 Job0, cameraIndex=1, serial=DA8696079, CreateDevice=0x00000000, OpenDevice=0x00000000
+2026-10-21 18:57:32.692 | 启动相机采集-Cam0 | status=0 | cameraIndex=0, serial=U3V: Hikrobot MV-CU060-10UC DA8654562, StartGrabbing SDK=0x00000000
+2026-10-21 18:57:32.692 | 手动连接 | status=0 | 连接成功 Job1, cameraIndex=0, serial=DA8654562, CreateDevice=0x00000000, OpenDevice=0x00000000
+2026-10-21 18:57:32.692 | 手动连接 | status=0 | 连接结果: 成功=2, 启用工位=2, 枚举设备=2, 映射有效=True
+2026-10-21 18:57:44.588 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=38，等待首帧
+2026-10-21 18:57:44.591 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=38: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 18:57:44.592 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=38: 预览首帧取帧成功时间=2026-10-21 18:57:44.592
+2026-10-21 18:57:44.605 | 实时预览 | status=0 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 18:57:45.364 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=38: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 18:57:44.592, successfulFrames=6, subsequentFrames=5, displayedFrames=6, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 18:57:45.356, lastDisplay=2026-10-21 18:57:45.364
+2026-10-21 18:57:51.011 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=34，等待首帧
+2026-10-21 18:57:51.014 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=34: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 18:57:51.014 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=34: 预览首帧取帧成功时间=2026-10-21 18:57:51.014
+2026-10-21 18:57:51.027 | 实时预览 | status=0 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 18:57:51.930 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=34: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 18:57:51.014, successfulFrames=7, subsequentFrames=6, displayedFrames=7, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 18:57:51.923, lastDisplay=2026-10-21 18:57:51.930
+2026-10-21 18:58:27.120 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=40，等待首帧
+2026-10-21 18:58:27.123 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=40: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 18:58:27.123 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=40: 预览首帧取帧成功时间=2026-10-21 18:58:27.123
+2026-10-21 18:58:27.134 | 实时预览 | status=0 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 18:58:27.717 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=40: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 18:58:27.123, successfulFrames=5, subsequentFrames=4, displayedFrames=5, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 18:58:27.710, lastDisplay=2026-10-21 18:58:27.717
+2026-10-21 18:58:28.338 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=42，等待首帧
+2026-10-21 18:58:28.342 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=42: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 18:58:28.342 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=42: 预览首帧取帧成功时间=2026-10-21 18:58:28.342
+2026-10-21 18:58:28.354 | 实时预览 | status=0 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 18:58:29.559 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=42: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 18:58:28.342, successfulFrames=9, subsequentFrames=8, displayedFrames=9, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 18:58:29.553, lastDisplay=2026-10-21 18:58:29.559
+2026-10-21 18:59:29.154 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=42，等待首帧
+2026-10-21 18:59:29.156 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=42: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 18:59:29.156 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=42: 预览首帧取帧成功时间=2026-10-21 18:59:29.156
+2026-10-21 18:59:29.165 | 实时预览 | status=0 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 18:59:29.934 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=42: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 18:59:29.156, successfulFrames=6, subsequentFrames=5, displayedFrames=6, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 18:59:29.928, lastDisplay=2026-10-21 18:59:29.934
+2026-10-21 19:05:07.622 | 手动连接 | status=0 | 枚举设备 cameraIndex=0, serial=DA8654562, info=U3V: Hikrobot MV-CU060-10UC DA8654562
+2026-10-21 19:05:07.622 | 手动连接 | status=0 | 枚举设备 cameraIndex=1, serial=DA8696079, info=U3V: Hikrobot MV-CU060-10UC DA8696079
+2026-10-21 19:05:08.859 | 启动相机采集-Cam1 | status=0 | cameraIndex=1, serial=U3V: Hikrobot MV-CU060-10UC DA8696079, StartGrabbing SDK=0x00000000
+2026-10-21 19:05:08.859 | 手动连接 | status=0 | 连接成功 Job0, cameraIndex=1, serial=DA8696079, CreateDevice=0x00000000, OpenDevice=0x00000000
+2026-10-21 19:05:09.945 | 启动相机采集-Cam0 | status=0 | cameraIndex=0, serial=U3V: Hikrobot MV-CU060-10UC DA8654562, StartGrabbing SDK=0x00000000
+2026-10-21 19:05:09.945 | 手动连接 | status=0 | 连接成功 Job1, cameraIndex=0, serial=DA8654562, CreateDevice=0x00000000, OpenDevice=0x00000000
+2026-10-21 19:05:09.945 | 手动连接 | status=0 | 连接结果: 成功=2, 启用工位=2, 枚举设备=2, 映射有效=True
+2026-10-21 19:05:29.044 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=32: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 19:05:29.044 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=32，等待首帧
+2026-10-21 19:05:29.046 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=32: 预览首帧取帧成功时间=2026-10-21 19:05:29.046
+2026-10-21 19:05:29.064 | 实时预览 | status=0 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 19:05:29.530 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=32: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 19:05:29.046, successfulFrames=4, subsequentFrames=3, displayedFrames=4, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 19:05:29.523, lastDisplay=2026-10-21 19:05:29.530
+2026-10-21 19:05:32.964 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=41，等待首帧
+2026-10-21 19:05:32.967 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=41: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 19:05:32.967 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=41: 预览首帧取帧成功时间=2026-10-21 19:05:32.967
+2026-10-21 19:05:32.976 | 实时预览 | status=0 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 19:05:36.615 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=41: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 19:05:32.967, successfulFrames=23, subsequentFrames=22, displayedFrames=23, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 19:05:36.607, lastDisplay=2026-10-21 19:05:36.615
+2026-10-21 19:05:39.000 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=42，等待首帧
+2026-10-21 19:05:39.003 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=42: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 19:05:39.003 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=42: 预览首帧取帧成功时间=2026-10-21 19:05:39.003
+2026-10-21 19:05:39.013 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: Preview线程已启动，ThreadId=43，等待首帧
+2026-10-21 19:05:39.014 | 实时预览 | status=0 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 19:05:39.016 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=43: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 19:05:39.016 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=43: 预览首帧取帧成功时间=2026-10-21 19:05:39.016
+2026-10-21 19:05:39.034 | 实时预览 | status=0 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 19:05:39.817 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=42: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 19:05:39.003, successfulFrames=6, subsequentFrames=5, displayedFrames=6, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 19:05:39.811, lastDisplay=2026-10-21 19:05:39.817
+2026-10-21 19:05:39.863 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=43: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 19:05:39.016, successfulFrames=47, subsequentFrames=46, displayedFrames=47, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 19:05:39.815, lastDisplay=2026-10-21 19:05:39.863
+2026-10-21 19:49:21.779 | 手动连接 | status=0 | 枚举设备 cameraIndex=0, serial=DA8654562, info=U3V: Hikrobot MV-CU060-10UC DA8654562
+2026-10-21 19:49:21.779 | 手动连接 | status=0 | 枚举设备 cameraIndex=1, serial=DA8696079, info=U3V: Hikrobot MV-CU060-10UC DA8696079
+2026-10-21 19:49:21.982 | 启动相机采集-Cam1 | status=0 | cameraIndex=1, serial=U3V: Hikrobot MV-CU060-10UC DA8696079, StartGrabbing SDK=0x00000000
+2026-10-21 19:49:21.982 | 手动连接 | status=0 | 连接成功 Job0, cameraIndex=1, serial=DA8696079, CreateDevice=0x00000000, OpenDevice=0x00000000
+2026-10-21 19:49:22.063 | 启动相机采集-Cam0 | status=0 | cameraIndex=0, serial=U3V: Hikrobot MV-CU060-10UC DA8654562, StartGrabbing SDK=0x00000000
+2026-10-21 19:49:22.063 | 手动连接 | status=0 | 连接成功 Job1, cameraIndex=0, serial=DA8654562, CreateDevice=0x00000000, OpenDevice=0x00000000
+2026-10-21 19:49:22.063 | 手动连接 | status=0 | 连接结果: 成功=2, 启用工位=2, 枚举设备=2, 映射有效=True
+2026-10-21 19:49:30.942 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=38，等待首帧
+2026-10-21 19:49:30.946 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=38: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 19:49:30.977 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=38: 预览首帧取帧成功时间=2026-10-21 19:49:30.976
+2026-10-21 19:49:30.995 | 实时预览 | status=0 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 19:49:31.581 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=38: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 19:49:30.976, successfulFrames=5, subsequentFrames=4, displayedFrames=5, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 19:49:31.573, lastDisplay=2026-10-21 19:49:31.581
+2026-10-21 19:49:35.271 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=39，等待首帧
+2026-10-21 19:49:35.274 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=39: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 19:49:35.274 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=39: 预览首帧取帧成功时间=2026-10-21 19:49:35.274
+2026-10-21 19:49:35.282 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: Preview线程已启动，ThreadId=40，等待首帧
+2026-10-21 19:49:35.284 | 实时预览 | status=0 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 19:49:35.286 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=40: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 19:49:35.286 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=40: 预览首帧取帧成功时间=2026-10-21 19:49:35.286
+2026-10-21 19:49:35.300 | 实时预览 | status=0 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 19:49:36.860 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=39: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 19:49:35.274, successfulFrames=11, subsequentFrames=10, displayedFrames=11, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 19:49:36.853, lastDisplay=2026-10-21 19:49:36.860
+2026-10-21 19:49:36.903 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=40: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 19:49:35.286, successfulFrames=93, subsequentFrames=92, displayedFrames=93, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 19:49:36.896, lastDisplay=2026-10-21 19:49:36.903
+2026-10-21 19:49:37.453 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=38，等待首帧
+2026-10-21 19:49:37.456 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=38: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 19:49:37.456 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=38: 预览首帧取帧成功时间=2026-10-21 19:49:37.456
+2026-10-21 19:49:37.459 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: Preview线程已启动，ThreadId=32，等待首帧
+2026-10-21 19:49:37.461 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=32: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 19:49:37.461 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=32: 预览首帧取帧成功时间=2026-10-21 19:49:37.461
+2026-10-21 19:49:37.469 | 实时预览 | status=0 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 19:49:37.473 | 实时预览 | status=0 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 19:49:37.882 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=38: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 19:49:37.456, successfulFrames=4, subsequentFrames=3, displayedFrames=4, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 19:49:37.876, lastDisplay=2026-10-21 19:49:37.882
+2026-10-21 19:49:37.923 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=32: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 19:49:37.461, successfulFrames=26, subsequentFrames=25, displayedFrames=26, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 19:49:37.916, lastDisplay=2026-10-21 19:49:37.923
+2026-10-21 19:49:48.854 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=34，等待首帧
+2026-10-21 19:49:48.857 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=34: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 19:49:48.857 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=34: 预览首帧取帧成功时间=2026-10-21 19:49:48.857
+2026-10-21 19:49:48.860 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: Preview线程已启动，ThreadId=46，等待首帧
+2026-10-21 19:49:48.863 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=46: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 19:49:48.863 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=46: 预览首帧取帧成功时间=2026-10-21 19:49:48.863
+2026-10-21 19:49:48.873 | 实时预览 | status=0 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 19:49:48.878 | 实时预览 | status=0 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 19:49:56.189 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=34: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 19:49:48.857, successfulFrames=45, subsequentFrames=44, displayedFrames=45, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 19:49:56.182, lastDisplay=2026-10-21 19:49:56.189
+2026-10-21 19:49:56.242 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=46: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 19:49:48.863, successfulFrames=432, subsequentFrames=431, displayedFrames=432, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 19:49:56.236, lastDisplay=2026-10-21 19:49:56.242
+2026-10-21 19:51:01.364 | 手动连接 | status=0 | 枚举设备 cameraIndex=0, serial=DA8654562, info=U3V: Hikrobot MV-CU060-10UC DA8654562
+2026-10-21 19:51:01.364 | 手动连接 | status=0 | 枚举设备 cameraIndex=1, serial=DA8696079, info=U3V: Hikrobot MV-CU060-10UC DA8696079
+2026-10-21 19:51:02.538 | 启动相机采集-Cam1 | status=0 | cameraIndex=1, serial=U3V: Hikrobot MV-CU060-10UC DA8696079, StartGrabbing SDK=0x00000000
+2026-10-21 19:51:02.538 | 手动连接 | status=0 | 连接成功 Job0, cameraIndex=1, serial=DA8696079, CreateDevice=0x00000000, OpenDevice=0x00000000
+2026-10-21 19:51:03.615 | 启动相机采集-Cam0 | status=0 | cameraIndex=0, serial=U3V: Hikrobot MV-CU060-10UC DA8654562, StartGrabbing SDK=0x00000000
+2026-10-21 19:51:03.615 | 手动连接 | status=0 | 连接成功 Job1, cameraIndex=0, serial=DA8654562, CreateDevice=0x00000000, OpenDevice=0x00000000
+2026-10-21 19:51:03.616 | 手动连接 | status=0 | 连接结果: 成功=2, 启用工位=2, 枚举设备=2, 映射有效=True
+2026-10-21 19:51:08.563 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=38，等待首帧
+2026-10-21 19:51:08.566 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=38: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 19:51:08.594 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=38: 预览首帧取帧成功时间=2026-10-21 19:51:08.594
+2026-10-21 19:51:08.606 | 实时预览 | status=0 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 19:51:09.488 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=38: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 19:51:08.594, successfulFrames=7, subsequentFrames=6, displayedFrames=7, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 19:51:09.480, lastDisplay=2026-10-21 19:51:09.488
+2026-10-21 19:51:10.579 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=39，等待首帧
+2026-10-21 19:51:10.582 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=39: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 19:51:10.582 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=39: 预览首帧取帧成功时间=2026-10-21 19:51:10.582
+2026-10-21 19:51:10.590 | 实时预览 | status=0 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 19:51:11.873 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=39: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 19:51:10.582, successfulFrames=9, subsequentFrames=8, displayedFrames=9, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 19:51:11.866, lastDisplay=2026-10-21 19:51:11.873
+2026-10-21 20:05:50.045 | 手动连接 | status=0 | 枚举设备 cameraIndex=0, serial=DA8654562, info=U3V: Hikrobot MV-CU060-10UC DA8654562
+2026-10-21 20:05:50.045 | 手动连接 | status=0 | 枚举设备 cameraIndex=1, serial=DA8696079, info=U3V: Hikrobot MV-CU060-10UC DA8696079
+2026-10-21 20:05:51.230 | 启动相机采集-Cam1 | status=0 | cameraIndex=1, serial=U3V: Hikrobot MV-CU060-10UC DA8696079, StartGrabbing SDK=0x00000000
+2026-10-21 20:05:51.230 | 手动连接 | status=0 | 连接成功 Job0, cameraIndex=1, serial=DA8696079, CreateDevice=0x00000000, OpenDevice=0x00000000
+2026-10-21 20:05:52.315 | 启动相机采集-Cam0 | status=0 | cameraIndex=0, serial=U3V: Hikrobot MV-CU060-10UC DA8654562, StartGrabbing SDK=0x00000000
+2026-10-21 20:05:52.315 | 手动连接 | status=0 | 连接成功 Job1, cameraIndex=0, serial=DA8654562, CreateDevice=0x00000000, OpenDevice=0x00000000
+2026-10-21 20:05:52.315 | 手动连接 | status=0 | 连接结果: 成功=2, 启用工位=2, 枚举设备=2, 映射有效=True
+2026-10-21 20:05:59.602 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=38，等待首帧
+2026-10-21 20:05:59.602 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=38: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 20:05:59.604 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=38: 预览首帧取帧成功时间=2026-10-21 20:05:59.603
+2026-10-21 20:05:59.627 | 实时预览 | status=0 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 20:06:00.403 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=38: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 20:05:59.603, successfulFrames=6, subsequentFrames=5, displayedFrames=6, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 20:06:00.396, lastDisplay=2026-10-21 20:06:00.403
+2026-10-21 20:06:10.346 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=44，等待首帧
+2026-10-21 20:06:10.349 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=44: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 20:06:10.349 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=44: 预览首帧取帧成功时间=2026-10-21 20:06:10.349
+2026-10-21 20:06:10.357 | 实时预览 | status=0 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 20:06:14.884 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=44: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 20:06:10.349, successfulFrames=28, subsequentFrames=27, displayedFrames=28, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 20:06:14.876, lastDisplay=2026-10-21 20:06:14.883
+2026-10-21 20:08:49.141 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: Preview线程已启动，ThreadId=41，等待首帧
+2026-10-21 20:08:49.144 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=41: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 20:08:49.144 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=41: 预览首帧取帧成功时间=2026-10-21 20:08:49.144
+2026-10-21 20:08:49.160 | 实时预览 | status=0 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 20:08:54.194 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=41: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 20:08:49.144, successfulFrames=297, subsequentFrames=296, displayedFrames=297, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 20:08:54.188, lastDisplay=2026-10-21 20:08:54.194
+2026-10-21 20:08:56.087 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=39，等待首帧
+2026-10-21 20:08:56.091 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=39: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 20:08:56.091 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=39: 预览首帧取帧成功时间=2026-10-21 20:08:56.091
+2026-10-21 20:08:56.100 | 实时预览 | status=0 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 20:08:56.108 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: Preview线程已启动，ThreadId=34，等待首帧
+2026-10-21 20:08:56.111 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=34: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 20:08:56.111 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=34: 预览首帧取帧成功时间=2026-10-21 20:08:56.111
+2026-10-21 20:08:56.120 | 实时预览 | status=0 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 20:09:01.829 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=39: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 20:08:56.091, successfulFrames=36, subsequentFrames=35, displayedFrames=36, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 20:09:01.823, lastDisplay=2026-10-21 20:09:01.829
+2026-10-21 20:09:01.864 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=34: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 20:08:56.111, successfulFrames=335, subsequentFrames=334, displayedFrames=335, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 20:09:01.829, lastDisplay=2026-10-21 20:09:01.864
+2026-10-21 20:09:02.862 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=33，等待首帧
+2026-10-21 20:09:02.865 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=33: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 20:09:02.865 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=33: 预览首帧取帧成功时间=2026-10-21 20:09:02.865
+2026-10-21 20:09:02.868 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: Preview线程已启动，ThreadId=38，等待首帧
+2026-10-21 20:09:02.871 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=38: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 20:09:02.871 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=38: 预览首帧取帧成功时间=2026-10-21 20:09:02.871
+2026-10-21 20:09:02.879 | 实时预览 | status=0 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 20:09:02.884 | 实时预览 | status=0 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 20:09:04.899 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=33: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 20:09:02.865, successfulFrames=13, subsequentFrames=12, displayedFrames=13, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 20:09:04.893, lastDisplay=2026-10-21 20:09:04.899
+2026-10-21 20:09:04.951 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=38: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 20:09:02.871, successfulFrames=121, subsequentFrames=120, displayedFrames=121, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 20:09:04.945, lastDisplay=2026-10-21 20:09:04.951
+2026-10-21 20:55:55.139 | 手动连接 | status=0 | 枚举设备 cameraIndex=0, serial=DA8654562, info=U3V: Hikrobot MV-CU060-10UC DA8654562
+2026-10-21 20:55:55.139 | 手动连接 | status=0 | 枚举设备 cameraIndex=1, serial=DA8696079, info=U3V: Hikrobot MV-CU060-10UC DA8696079
+2026-10-21 20:55:55.334 | 启动相机采集-Cam1 | status=0 | cameraIndex=1, serial=U3V: Hikrobot MV-CU060-10UC DA8696079, StartGrabbing SDK=0x00000000
+2026-10-21 20:55:55.334 | 手动连接 | status=0 | 连接成功 Job0, cameraIndex=1, serial=DA8696079, CreateDevice=0x00000000, OpenDevice=0x00000000
+2026-10-21 20:55:55.418 | 启动相机采集-Cam0 | status=0 | cameraIndex=0, serial=U3V: Hikrobot MV-CU060-10UC DA8654562, StartGrabbing SDK=0x00000000
+2026-10-21 20:55:55.418 | 手动连接 | status=0 | 连接成功 Job1, cameraIndex=0, serial=DA8654562, CreateDevice=0x00000000, OpenDevice=0x00000000
+2026-10-21 20:55:55.418 | 手动连接 | status=0 | 连接结果: 成功=2, 启用工位=2, 枚举设备=2, 映射有效=True
+2026-10-21 20:56:08.502 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=9: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 20:56:08.499 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=9，等待首帧
+2026-10-21 20:56:08.504 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=9: 预览首帧取帧成功时间=2026-10-21 20:56:08.503
+2026-10-21 20:56:08.521 | 实时预览 | status=0 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 20:56:09.667 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=9: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 20:56:08.503, successfulFrames=8, subsequentFrames=7, displayedFrames=8, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 20:56:09.660, lastDisplay=2026-10-21 20:56:09.667
+2026-10-21 20:56:12.528 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=35，等待首帧
+2026-10-21 20:56:12.531 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=35: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 20:56:12.531 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=35: 预览首帧取帧成功时间=2026-10-21 20:56:12.531
+2026-10-21 20:56:12.541 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: Preview线程已启动，ThreadId=39，等待首帧
+2026-10-21 20:56:12.542 | 实时预览 | status=0 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 20:56:12.544 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=39: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 20:56:12.544 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=39: 预览首帧取帧成功时间=2026-10-21 20:56:12.544
+2026-10-21 20:56:12.559 | 实时预览 | status=0 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 20:56:14.223 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=35: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 20:56:12.531, successfulFrames=11, subsequentFrames=10, displayedFrames=11, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 20:56:14.215, lastDisplay=2026-10-21 20:56:14.223
+2026-10-21 20:56:14.269 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=39: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 20:56:12.544, successfulFrames=100, subsequentFrames=99, displayedFrames=100, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 20:56:14.261, lastDisplay=2026-10-21 20:56:14.269
+2026-10-21 20:58:12.789 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=39，等待首帧
+2026-10-21 20:58:12.793 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=39: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 20:58:12.793 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=39: 预览首帧取帧成功时间=2026-10-21 20:58:12.793
+2026-10-21 20:58:12.803 | 实时预览 | status=0 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 20:58:12.808 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: Preview线程已启动，ThreadId=38，等待首帧
+2026-10-21 20:58:12.811 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=38: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 20:58:12.811 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=38: 预览首帧取帧成功时间=2026-10-21 20:58:12.811
+2026-10-21 20:58:12.821 | 实时预览 | status=0 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 20:58:13.815 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=39: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 20:58:12.793, successfulFrames=7, subsequentFrames=6, displayedFrames=7, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 20:58:13.809, lastDisplay=2026-10-21 20:58:13.815
+2026-10-21 20:58:13.859 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=38: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 20:58:12.811, successfulFrames=60, subsequentFrames=59, displayedFrames=60, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 20:58:13.852, lastDisplay=2026-10-21 20:58:13.859
+2026-10-21 20:58:14.918 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: Preview线程已启动，ThreadId=45，等待首帧
+2026-10-21 20:58:14.922 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=45: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 20:58:14.922 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=45: 预览首帧取帧成功时间=2026-10-21 20:58:14.922
+2026-10-21 20:58:14.926 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: Preview线程已启动，ThreadId=46，等待首帧
+2026-10-21 20:58:14.932 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=46: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7
+2026-10-21 20:58:14.933 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=46: 预览首帧取帧成功时间=2026-10-21 20:58:14.933
+2026-10-21 20:58:14.933 | 实时预览 | status=0 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 20:58:14.944 | 实时预览 | status=0 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8
+2026-10-21 20:58:16.176 | 实时预览 | status=2 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696079, ThreadId=45: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 20:58:14.922, successfulFrames=9, subsequentFrames=8, displayedFrames=9, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 20:58:16.170, lastDisplay=2026-10-21 20:58:16.176
+2026-10-21 20:58:16.216 | 实时预览 | status=2 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8654562, ThreadId=46: 预览线程退出 reason=停止请求, firstFrame=2026-10-21 20:58:14.933, successfulFrames=74, subsequentFrames=73, displayedFrames=74, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-21 20:58:16.210, lastDisplay=2026-10-21 20:58:16.216

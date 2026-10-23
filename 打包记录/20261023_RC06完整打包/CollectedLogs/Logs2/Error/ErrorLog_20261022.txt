@@ -1,0 +1,440 @@
+2026-10-22 16:33:15.747 | 工位1相机映射失败 | 执行失败 | 未找到绑定序列号:DA8696079; 当前相机:DA8696070,DA8696075
+2026-10-22 16:33:15.747 | 工位2相机映射失败 | 执行失败 | 未找到绑定序列号:DA8654562; 当前相机:DA8696070,DA8696075
+2026-10-22 16:33:15.759 | 手动连接 | 执行失败 | 2026-10-22 16:33:15.759 工位Job0未找到唯一绑定相机，serial=DA8696079
+2026-10-22 16:33:15.759 | 手动连接 | 执行失败 | 2026-10-22 16:33:15.759 工位Job1未找到唯一绑定相机，serial=DA8654562
+2026-10-22 16:33:15.759 | 手动连接 | 执行失败 | 2026-10-22 16:33:15.759 连接结果: 成功=0, 启用工位=2, 枚举设备=2, 映射有效=False
+2026-10-22 16:34:06.615 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: 视觉工具组运行失败：User Script (0:0): Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing. ---> System.Exception: User Script (0:0): Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing. ---> System.Exception: Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing.
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.RunTool(ICogTool subTool, String& message, CogToolResultConstants& result)
+   在 UserScript.GroupRun(String& message, CogToolResultConstants& result)
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   在 Cognex.VisionPro.Implementation.CogToolBase.Run()
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1339
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1384
+2026-10-22 16:34:06.700 | IO反馈批次取消 | 执行失败 | 批次1因Job0失败而清除：本轮长度测量结果无效
+2026-10-22 16:34:07.053 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: 视觉工具组运行失败：User Script (0:0): Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing. ---> System.Exception: User Script (0:0): Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing. ---> System.Exception: Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing.
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.RunTool(ICogTool subTool, String& message, CogToolResultConstants& result)
+   在 UserScript.GroupRun(String& message, CogToolResultConstants& result)
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   在 Cognex.VisionPro.Implementation.CogToolBase.Run()
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1339
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1384
+2026-10-22 16:35:46.203 | 实时预览-工位1/相机1 | 执行失败 | Job0, Cam0: 相机索引无效
+2026-10-22 16:35:46.203 | 实时预览-工位1/相机1 | 执行失败 | 至少一个目标工位的Preview线程启动失败；各路结果见独立日志
+2026-10-22 16:36:02.423 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: 边缘1未找到，结果数=0；请检查定位、搜索区域与极性
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1355
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1384
+2026-10-22 16:36:02.455 | IO反馈批次取消 | 执行失败 | 批次1因Job0失败而清除：本轮长度测量结果无效
+2026-10-22 16:36:16.203 | IO反馈批次取消 | 执行失败 | 批次2因Job0失败而清除：本轮长度测量结果无效
+2026-10-22 16:36:16.648 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: 视觉工具组运行失败：User Script (0:0): Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing. ---> System.Exception: User Script (0:0): Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing. ---> System.Exception: Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing.
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.RunTool(ICogTool subTool, String& message, CogToolResultConstants& result)
+   在 UserScript.GroupRun(String& message, CogToolResultConstants& result)
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   在 Cognex.VisionPro.Implementation.CogToolBase.Run()
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1339
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1384
+2026-10-22 16:36:28.945 | 运行一次 | 执行失败 | 当前任务没有结束
+2026-10-22 16:36:16.168 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: 边缘1未找到，结果数=0；请检查定位、搜索区域与极性
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1355
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1384 | 重复1次，最后发生=2026-10-22 16:36:16.168
+2026-10-22 16:37:06.165 | 用户参数设置 | 执行失败 | 当前任务没有结束
+2026-10-22 16:36:46.344 | 运行一次 | 执行失败 | 当前任务没有结束 | 重复1次，最后发生=2026-10-22 16:36:46.344
+2026-10-22 16:38:27.807 | 工位1相机映射失败 | 执行失败 | 未找到绑定序列号:DA8696070; 当前相机:DA8654562
+2026-10-22 16:38:27.807 | 工位2相机映射失败 | 执行失败 | 未找到绑定序列号:DA8696075; 当前相机:DA8654562
+2026-10-22 16:38:27.823 | 手动连接 | 执行失败 | 2026-10-22 16:38:27.823 工位Job0未找到唯一绑定相机，serial=DA8696070
+2026-10-22 16:38:27.823 | 手动连接 | 执行失败 | 2026-10-22 16:38:27.823 工位Job1未找到唯一绑定相机，serial=DA8696075
+2026-10-22 16:38:27.823 | 手动连接 | 执行失败 | 2026-10-22 16:38:27.823 连接结果: 成功=0, 启用工位=2, 枚举设备=1, 映射有效=False
+2026-10-22 16:38:38.404 | 手动连接 | 执行失败 | 2026-10-22 16:38:38.404 连接结果: 成功=1, 启用工位=2, 枚举设备=1, 映射有效=False
+2026-10-22 16:38:55.918 | 手动连接 | 执行失败 | 2026-10-22 16:38:38.404 连接结果: 成功=1, 启用工位=2, 枚举设备=1, 映射有效=False | 重复2次，最后发生=2026-10-22 16:38:55.918
+2026-10-22 16:38:55.918 | 手动连接 | 执行失败 | 2026-10-22 16:38:27.823 工位Job1未找到唯一绑定相机，serial=DA8696075 | 重复3次，最后发生=2026-10-22 16:38:55.918
+2026-10-22 16:38:55.769 | 工位2相机映射失败 | 执行失败 | 未找到绑定序列号:DA8696075; 当前相机:DA8654562 | 重复3次，最后发生=2026-10-22 16:38:55.769
+2026-10-22 16:39:45.518 | 工位2相机映射失败 | 执行失败 | 未找到绑定序列号:DA8696075; 当前相机:DA8654562
+2026-10-22 16:39:45.684 | 手动连接 | 执行失败 | 2026-10-22 16:39:45.684 工位Job1未找到唯一绑定相机，serial=DA8696075
+2026-10-22 16:39:45.684 | 手动连接 | 执行失败 | 2026-10-22 16:39:45.684 连接结果: 成功=1, 启用工位=2, 枚举设备=1, 映射有效=False
+2026-10-22 16:42:24.609 | 工位2相机映射失败 | 执行失败 | 未找到绑定序列号:DA8696075; 当前相机:DA8696079,DA8654562
+2026-10-22 16:42:24.786 | 手动连接 | 执行失败 | 2026-10-22 16:42:24.786 工位Job1未找到唯一绑定相机，serial=DA8696075
+2026-10-22 16:42:24.786 | 手动连接 | 执行失败 | 2026-10-22 16:42:24.786 连接结果: 成功=1, 启用工位=2, 枚举设备=2, 映射有效=False
+2026-10-22 16:43:10.437 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: 边缘1未找到，结果数=0；请检查定位、搜索区域与极性
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1355
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1384
+2026-10-22 16:43:10.481 | IO反馈批次取消 | 执行失败 | 批次5因Job0失败而清除：本轮长度测量结果无效
+2026-10-22 16:43:10.888 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: 视觉工具组运行失败：User Script (0:0): Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing. ---> System.Exception: User Script (0:0): Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing. ---> System.Exception: Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing.
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.RunTool(ICogTool subTool, String& message, CogToolResultConstants& result)
+   在 UserScript.GroupRun(String& message, CogToolResultConstants& result)
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   在 Cognex.VisionPro.Implementation.CogToolBase.Run()
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1339
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1384
+2026-10-22 16:43:17.043 | IO反馈批次取消 | 执行失败 | 批次6因Job0失败而清除：本轮长度测量结果无效
+2026-10-22 16:43:28.379 | 视觉工位2异常 | 执行失败 | 定位边缘设置失败：jobIndex=1, System.InvalidOperationException: PMA未找到定位模板，请检查图像方向、模板和搜索区域
+   在 VisionControl.VisionControl.RefreshCurrentLengthInput(Int32 jobIndex, Boolean locate) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 1864
+   在 VisionControl.VisionControl.SetFindLineSearchRegion(Int32 jobIndex, Int32 iLineIndex, Int32 iTuneType) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 1966
+2026-10-22 16:43:29.676 | 定位边缘测试 | 执行失败 | B面 jobIndex=1 边缘1 jobIndex=1 System.InvalidOperationException: PMA未找到定位模板，请检查图像方向、模板和搜索区域
+   在 VisionControl.VisionControl.RefreshCurrentLengthInput(Int32 jobIndex, Boolean locate) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 1864
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2000
+2026-10-22 16:43:37.008 | 定位边缘测试 | 执行失败 | A面 jobIndex=0 边缘1 jobIndex=0 System.InvalidOperationException: 边缘1搜索区域超出本帧3072×2048原图：X=-144.2～383.1，Y=292.0～1612.6；请先核对定位，再用定位边缘设置调整区域
+   在 VisionControl.VisionControl.ValidateLengthSearchRegion(CogCaliperTool tool, Int32 edge) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2043
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2002
+2026-10-22 16:43:46.860 | 定位边缘测试 | 执行失败 | A面 jobIndex=0 边缘1 jobIndex=0 System.InvalidOperationException: 边缘1未找到，结果数=0；请检查搜索区域、对比度阈值与极性
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2008
+2026-10-22 16:43:16.968 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: 边缘1未找到，结果数=0；请检查定位、搜索区域与极性
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1355
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1384 | 重复1次，最后发生=2026-10-22 16:43:16.968
+2026-10-22 16:43:17.442 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: 视觉工具组运行失败：User Script (0:0): Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing. ---> System.Exception: User Script (0:0): Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing. ---> System.Exception: Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing.
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.RunTool(ICogTool subTool, String& message, CogToolResultConstants& result)
+   在 UserScript.GroupRun(String& message, CogToolResultConstants& result)
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   在 Cognex.VisionPro.Implementation.CogToolBase.Run()
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1339
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1384 | 重复1次，最后发生=2026-10-22 16:43:17.442
+2026-10-22 16:44:11.739 | 视觉工位1异常 | 执行失败 | 定位边缘设置失败：jobIndex=0, System.InvalidOperationException: PMA未找到定位模板，请检查图像方向、模板和搜索区域
+   在 VisionControl.VisionControl.RefreshCurrentLengthInput(Int32 jobIndex, Boolean locate) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 1864
+   在 VisionControl.VisionControl.SetFindLineSearchRegion(Int32 jobIndex, Int32 iLineIndex, Int32 iTuneType) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 1966
+2026-10-22 16:44:12.375 | 定位边缘测试 | 执行失败 | A面 jobIndex=0 边缘2 jobIndex=0 System.InvalidOperationException: PMA未找到定位模板，请检查图像方向、模板和搜索区域
+   在 VisionControl.VisionControl.RefreshCurrentLengthInput(Int32 jobIndex, Boolean locate) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 1864
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2000
+2026-10-22 16:44:15.715 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: 视觉工具组运行失败：User Script (0:0): Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing. ---> System.Exception: User Script (0:0): Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing. ---> System.Exception: Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing.
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.RunTool(ICogTool subTool, String& message, CogToolResultConstants& result)
+   在 UserScript.GroupRun(String& message, CogToolResultConstants& result)
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   在 Cognex.VisionPro.Implementation.CogToolBase.Run()
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1339
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1384
+2026-10-22 16:44:15.790 | IO反馈批次取消 | 执行失败 | 批次7因Job0失败而清除：本轮长度测量结果无效
+2026-10-22 16:44:17.829 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: 边缘1未找到，结果数=0；请检查定位、搜索区域与极性
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1355
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1384
+2026-10-22 16:44:17.910 | IO反馈批次取消 | 执行失败 | 批次8因Job0失败而清除：本轮长度测量结果无效
+2026-10-22 16:44:23.109 | 定位边缘测试 | 执行失败 | A面 jobIndex=0 边缘2 jobIndex=0 System.InvalidOperationException: 边缘2未找到，结果数=0；请检查搜索区域、对比度阈值与极性
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2008
+2026-10-22 16:43:29.278 | 视觉工位2异常 | 执行失败 | 定位边缘设置失败：jobIndex=1, System.InvalidOperationException: PMA未找到定位模板，请检查图像方向、模板和搜索区域
+   在 VisionControl.VisionControl.RefreshCurrentLengthInput(Int32 jobIndex, Boolean locate) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 1864
+   在 VisionControl.VisionControl.SetFindLineSearchRegion(Int32 jobIndex, Int32 iLineIndex, Int32 iTuneType) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 1966 | 重复1次，最后发生=2026-10-22 16:43:29.278
+2026-10-22 16:44:37.027 | IO反馈批次取消 | 执行失败 | 批次9因Job0失败而清除：本轮长度测量结果无效
+2026-10-22 16:44:38.587 | IO反馈批次取消 | 执行失败 | 批次10因Job0失败而清除：本轮长度测量结果无效
+2026-10-22 16:44:40.061 | IO反馈批次取消 | 执行失败 | 批次11因Job0失败而清除：本轮长度测量结果无效
+2026-10-22 16:44:00.441 | 定位边缘测试 | 执行失败 | A面 jobIndex=0 边缘1 jobIndex=0 System.InvalidOperationException: 边缘1未找到，结果数=0；请检查搜索区域、对比度阈值与极性
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2008 | 重复1次，最后发生=2026-10-22 16:44:00.441
+2026-10-22 16:44:56.491 | 工位切换 | 执行失败 | 当前任务没有结束
+2026-10-22 16:45:16.420 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: 边缘2未找到，结果数=0；请检查定位、搜索区域与极性
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1355
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1384
+2026-10-22 16:45:16.432 | IO反馈批次取消 | 执行失败 | 批次12因Job0失败而清除：本轮长度测量结果无效
+2026-10-22 16:45:16.824 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: 视觉工具组运行失败：User Script (0:0): Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing. ---> System.Exception: User Script (0:0): Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing. ---> System.Exception: Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing.
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.RunTool(ICogTool subTool, String& message, CogToolResultConstants& result)
+   在 UserScript.GroupRun(String& message, CogToolResultConstants& result)
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   在 Cognex.VisionPro.Implementation.CogToolBase.Run()
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1339
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1384
+2026-10-22 16:44:39.985 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: 边缘1未找到，结果数=0；请检查定位、搜索区域与极性
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1355
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1384 | 重复3次，最后发生=2026-10-22 16:44:39.985
+2026-10-22 16:44:32.480 | 定位边缘测试 | 执行失败 | A面 jobIndex=0 边缘2 jobIndex=0 System.InvalidOperationException: 边缘2未找到，结果数=0；请检查搜索区域、对比度阈值与极性
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2008 | 重复1次，最后发生=2026-10-22 16:44:32.480
+2026-10-22 16:45:35.175 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: 边缘1未找到，结果数=0；请检查定位、搜索区域与极性
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1355
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1384
+2026-10-22 16:45:35.235 | IO反馈批次取消 | 执行失败 | 批次14因Job0失败而清除：本轮长度测量结果无效
+2026-10-22 16:45:37.198 | IO反馈批次取消 | 执行失败 | 批次15因Job0失败而清除：本轮长度测量结果无效
+2026-10-22 16:45:38.916 | IO反馈批次取消 | 执行失败 | 批次16因Job0失败而清除：本轮长度测量结果无效
+2026-10-22 16:45:40.671 | IO反馈批次取消 | 执行失败 | 批次17因Job0失败而清除：本轮长度测量结果无效
+2026-10-22 16:45:50.351 | 定位边缘测试 | 执行失败 | A面 jobIndex=0 边缘2 jobIndex=0 System.InvalidOperationException: 边缘2搜索区域超出本帧3072×2048原图：X=2697.0～3136.6，Y=411.7～1342.3；请先核对定位，再用定位边缘设置调整区域
+   在 VisionControl.VisionControl.ValidateLengthSearchRegion(CogCaliperTool tool, Int32 edge) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2043
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2002
+2026-10-22 16:45:54.823 | 定位边缘测试 | 执行失败 | A面 jobIndex=0 边缘1 jobIndex=0 System.InvalidOperationException: 边缘1未找到，结果数=0；请检查搜索区域、对比度阈值与极性
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2008
+2026-10-22 16:46:30.305 | 运行一次 | 执行失败 | 当前任务没有结束
+2026-10-22 16:45:40.596 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: 边缘1未找到，结果数=0；请检查定位、搜索区域与极性
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1355
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1384 | 重复3次，最后发生=2026-10-22 16:45:40.596
+2026-10-22 16:47:01.817 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: 边缘1未找到，结果数=0；请检查定位、搜索区域与极性
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1355
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1384
+2026-10-22 16:47:01.889 | IO反馈批次取消 | 执行失败 | 批次22因Job0失败而清除：本轮长度测量结果无效
+2026-10-22 16:47:02.270 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: 视觉工具组运行失败：User Script (0:0): Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing. ---> System.Exception: User Script (0:0): Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing. ---> System.Exception: Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing.
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.RunTool(ICogTool subTool, String& message, CogToolResultConstants& result)
+   在 UserScript.GroupRun(String& message, CogToolResultConstants& result)
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   在 Cognex.VisionPro.Implementation.CogToolBase.Run()
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1339
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1384
+2026-10-22 16:47:07.009 | IO反馈批次取消 | 执行失败 | 批次23因Job0失败而清除：本轮长度测量结果无效
+2026-10-22 16:47:18.171 | 定位边缘测试 | 执行失败 | A面 jobIndex=0 边缘1 jobIndex=0 System.InvalidOperationException: 边缘1未找到，结果数=0；请检查搜索区域、对比度阈值与极性
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2008
+2026-10-22 16:47:06.935 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: 边缘1未找到，结果数=0；请检查定位、搜索区域与极性
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1355
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1384 | 重复1次，最后发生=2026-10-22 16:47:06.935
+2026-10-22 16:48:04.142 | 定位边缘测试 | 执行失败 | A面 jobIndex=0 边缘1 jobIndex=0 System.InvalidOperationException: 边缘1未找到，结果数=0；请检查搜索区域、对比度阈值与极性
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2008 | 重复2次，最后发生=2026-10-22 16:48:04.142
+2026-10-22 16:48:35.371 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: 视觉工具组运行失败：User Script (0:0): Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing. ---> System.Exception: User Script (0:0): Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing. ---> System.Exception: Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing.
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.RunTool(ICogTool subTool, String& message, CogToolResultConstants& result)
+   在 UserScript.GroupRun(String& message, CogToolResultConstants& result)
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   在 Cognex.VisionPro.Implementation.CogToolBase.Run()
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1339
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1384
+2026-10-22 16:48:35.435 | IO反馈批次取消 | 执行失败 | 批次27因Job1失败而清除：本轮长度测量结果无效
+2026-10-22 16:48:40.591 | 视觉工位2异常 | 执行失败 | 定位边缘设置失败：jobIndex=1, System.InvalidOperationException: PMA未找到定位模板，请检查图像方向、模板和搜索区域
+   在 VisionControl.VisionControl.RefreshCurrentLengthInput(Int32 jobIndex, Boolean locate) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 1864
+   在 VisionControl.VisionControl.SetFindLineSearchRegion(Int32 jobIndex, Int32 iLineIndex, Int32 iTuneType) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 1966
+2026-10-22 16:48:49.597 | IO反馈批次取消 | 执行失败 | 批次28因Job1失败而清除：本轮长度测量结果无效
+2026-10-22 16:48:52.275 | 定位边缘测试 | 执行失败 | B面 jobIndex=1 边缘1 jobIndex=1 System.InvalidOperationException: PMA未找到定位模板，请检查图像方向、模板和搜索区域
+   在 VisionControl.VisionControl.RefreshCurrentLengthInput(Int32 jobIndex, Boolean locate) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 1864
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2000
+2026-10-22 16:48:56.169 | 定位边缘测试 | 执行失败 | B面 jobIndex=1 边缘2 jobIndex=1 System.InvalidOperationException: PMA未找到定位模板，请检查图像方向、模板和搜索区域
+   在 VisionControl.VisionControl.RefreshCurrentLengthInput(Int32 jobIndex, Boolean locate) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 1864
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2000
+2026-10-22 16:48:49.531 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: 视觉工具组运行失败：User Script (0:0): Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing. ---> System.Exception: User Script (0:0): Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing. ---> System.Exception: Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing.
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.RunTool(ICogTool subTool, String& message, CogToolResultConstants& result)
+   在 UserScript.GroupRun(String& message, CogToolResultConstants& result)
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   在 Cognex.VisionPro.Implementation.CogToolBase.Run()
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1339
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1384 | 重复1次，最后发生=2026-10-22 16:48:49.531
+2026-10-22 16:48:55.629 | 视觉工位2异常 | 执行失败 | 定位边缘设置失败：jobIndex=1, System.InvalidOperationException: PMA未找到定位模板，请检查图像方向、模板和搜索区域
+   在 VisionControl.VisionControl.RefreshCurrentLengthInput(Int32 jobIndex, Boolean locate) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 1864
+   在 VisionControl.VisionControl.SetFindLineSearchRegion(Int32 jobIndex, Int32 iLineIndex, Int32 iTuneType) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 1966 | 重复3次，最后发生=2026-10-22 16:48:55.629
+2026-10-22 17:14:03.505 | 工位1相机映射失败 | 执行失败 | 未找到绑定序列号:DA8654562; 当前相机:DA8696070,DA8696075
+2026-10-22 17:14:03.505 | 工位2相机映射失败 | 执行失败 | 未找到绑定序列号:DA8696079; 当前相机:DA8696070,DA8696075
+2026-10-22 17:14:03.524 | 手动连接 | 执行失败 | 2026-10-22 17:14:03.524 工位Job0未找到唯一绑定相机，serial=DA8654562
+2026-10-22 17:14:03.524 | 手动连接 | 执行失败 | 2026-10-22 17:14:03.524 工位Job1未找到唯一绑定相机，serial=DA8696079
+2026-10-22 17:14:03.524 | 手动连接 | 执行失败 | 2026-10-22 17:14:03.524 连接结果: 成功=0, 启用工位=2, 枚举设备=2, 映射有效=False
+2026-10-22 17:16:13.700 | 实时预览-工位1/相机1 | 执行失败 | Job0, Cam0: 相机索引无效
+2026-10-22 17:16:13.700 | 实时预览-工位1/相机1 | 执行失败 | 至少一个目标工位的Preview线程启动失败；各路结果见独立日志
+2026-10-22 17:16:36.426 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: 视觉工具组运行失败：User Script (0:0): Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing. ---> System.Exception: User Script (0:0): Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing. ---> System.Exception: Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing.
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.RunTool(ICogTool subTool, String& message, CogToolResultConstants& result)
+   在 UserScript.GroupRun(String& message, CogToolResultConstants& result)
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   在 Cognex.VisionPro.Implementation.CogToolBase.Run()
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1339
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1384
+2026-10-22 17:16:36.447 | IO反馈批次取消 | 执行失败 | 批次1因Job0失败而清除：本轮长度测量结果无效
+2026-10-22 17:16:36.815 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: 视觉工具组运行失败：User Script (0:0): Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing. ---> System.Exception: User Script (0:0): Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing. ---> System.Exception: Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing.
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.RunTool(ICogTool subTool, String& message, CogToolResultConstants& result)
+   在 UserScript.GroupRun(String& message, CogToolResultConstants& result)
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   在 Cognex.VisionPro.Implementation.CogToolBase.Run()
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1339
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1384
+2026-10-22 17:16:50.461 | 用户参数设置 | 执行失败 | 当前任务没有结束
+2026-10-22 17:31:31.714 | 实时预览-工位1/相机1 | 执行失败 | Job0, Cam0: 相机索引无效
+2026-10-22 17:31:31.714 | 实时预览-工位1/相机1 | 执行失败 | 至少一个目标工位的Preview线程启动失败；各路结果见独立日志
+2026-10-22 17:31:54.029 | 运行一次 | 执行失败 | 当前任务没有结束
+2026-10-22 19:36:09.529 | 实时预览-工位1/相机1 | 执行失败 | Job0, Cam0: 相机索引无效
+2026-10-22 19:36:09.529 | 实时预览-工位1/相机1 | 执行失败 | 至少一个目标工位的Preview线程启动失败；各路结果见独立日志
+2026-10-22 19:40:16.505 | 工位1相机映射失败 | 执行失败 | 未找到绑定序列号:DA8696070; 当前相机:DA8696079,DA8654562
+2026-10-22 19:40:16.505 | 工位2相机映射失败 | 执行失败 | 未找到绑定序列号:DA8696075; 当前相机:DA8696079,DA8654562
+2026-10-22 19:40:16.517 | 手动连接 | 执行失败 | 2026-10-22 19:40:16.517 工位Job0未找到唯一绑定相机，serial=DA8696070
+2026-10-22 19:40:16.517 | 手动连接 | 执行失败 | 2026-10-22 19:40:16.517 工位Job1未找到唯一绑定相机，serial=DA8696075
+2026-10-22 19:40:16.517 | 手动连接 | 执行失败 | 2026-10-22 19:40:16.517 连接结果: 成功=0, 启用工位=2, 枚举设备=2, 映射有效=False
+2026-10-22 19:40:35.997 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: 边缘1未找到，结果数=0；请检查定位、搜索区域与极性
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1359
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1388
+2026-10-22 19:40:36.042 | IO反馈批次取消 | 执行失败 | 批次1因Job0失败而清除：本轮长度测量结果无效
+2026-10-22 19:40:36.421 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: 边缘1未找到，结果数=0；请检查定位、搜索区域与极性
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1359
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1388
+2026-10-22 19:40:38.931 | IO反馈批次取消 | 执行失败 | 批次2因Job0失败而清除：本轮长度测量结果无效
+2026-10-22 19:40:46.110 | IO反馈批次取消 | 执行失败 | 批次3因Job0失败而清除：本轮长度测量结果无效
+2026-10-22 19:41:11.863 | 定位边缘测试 | 执行失败 | A面 jobIndex=0 边缘2 jobIndex=0 System.InvalidOperationException: 边缘2搜索区域超出本帧3072×2048原图：X=2503.3～3214.8，Y=260.7～1428.7；请先核对定位，再用定位边缘设置调整区域
+   在 VisionControl.VisionControl.ValidateLengthSearchRegion(CogCaliperTool tool, Int32 edge) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2043
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2002
+2026-10-22 19:41:23.530 | 定位边缘测试 | 执行失败 | A面 jobIndex=0 边缘2 jobIndex=0 System.InvalidOperationException: 边缘2搜索区域超出本帧3072×2048原图：X=2235.3～3429.8，Y=113.5～1612.6；请先核对定位，再用定位边缘设置调整区域
+   在 VisionControl.VisionControl.ValidateLengthSearchRegion(CogCaliperTool tool, Int32 edge) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2043
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2002
+2026-10-22 19:40:46.049 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: 边缘1未找到，结果数=0；请检查定位、搜索区域与极性
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1359
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1388 | 重复2次，最后发生=2026-10-22 19:40:46.049
+2026-10-22 19:40:46.504 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: 边缘1未找到，结果数=0；请检查定位、搜索区域与极性
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1359
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1388 | 重复2次，最后发生=2026-10-22 19:40:46.504
+2026-10-22 19:41:50.674 | 定位边缘测试 | 执行失败 | A面 jobIndex=0 边缘2 jobIndex=0 System.InvalidOperationException: 边缘2搜索区域超出本帧3072×2048原图：X=2480.4～3315.6，Y=201.0～1565.3；请先核对定位，再用定位边缘设置调整区域
+   在 VisionControl.VisionControl.ValidateLengthSearchRegion(CogCaliperTool tool, Int32 edge) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2043
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2002
+2026-10-22 19:42:25.650 | 定位边缘测试 | 执行失败 | B面 jobIndex=1 边缘2 jobIndex=1 System.InvalidOperationException: 边缘2未找到，结果数=0；请检查搜索区域、对比度阈值与极性
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2008
+2026-10-22 19:42:28.801 | 定位边缘测试 | 执行失败 | B面 jobIndex=1 边缘1 jobIndex=1 System.InvalidOperationException: 边缘1未找到，结果数=0；请检查搜索区域、对比度阈值与极性
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2008
+2026-10-22 19:43:08.773 | 运行一次 | 执行失败 | 当前任务没有结束
+2026-10-22 19:42:50.344 | 定位边缘测试 | 执行失败 | B面 jobIndex=1 边缘2 jobIndex=1 System.InvalidOperationException: 边缘2未找到，结果数=0；请检查搜索区域、对比度阈值与极性
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2008 | 重复1次，最后发生=2026-10-22 19:42:50.344
+2026-10-22 19:42:36.461 | 定位边缘测试 | 执行失败 | B面 jobIndex=1 边缘1 jobIndex=1 System.InvalidOperationException: 边缘1未找到，结果数=0；请检查搜索区域、对比度阈值与极性
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2008 | 重复1次，最后发生=2026-10-22 19:42:36.461
+2026-10-22 20:16:47.301 | 运行一次 | 执行失败 | 当前任务没有结束
+2026-10-22 20:20:06.330 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: 视觉工具组运行失败：User Script (0:0): Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing. ---> System.Exception: User Script (0:0): Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing. ---> System.Exception: Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing.
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.RunTool(ICogTool subTool, String& message, CogToolResultConstants& result)
+   在 UserScript.GroupRun(String& message, CogToolResultConstants& result)
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   在 Cognex.VisionPro.Implementation.CogToolBase.Run()
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1343
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1388
+2026-10-22 20:20:06.404 | IO反馈批次取消 | 执行失败 | 批次4因Job0失败而清除：本轮长度测量结果无效
+2026-10-22 20:20:06.814 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: 视觉工具组运行失败：User Script (0:0): Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing. ---> System.Exception: User Script (0:0): Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing. ---> System.Exception: Tool "CogFixtureTool1" failed. 数据系结从 CogPMAlignTool1.Results.Item[0].GetPose() 设置为 CogFixtureTool1.RunParams.UnfixturedFromFixturedTransform 失败。 Unable to access 'Results.Item[0].GetPose()' because 'Results.Item[0]' is Nothing.
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.RunTool(ICogTool subTool, String& message, CogToolResultConstants& result)
+   在 UserScript.GroupRun(String& message, CogToolResultConstants& result)
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   在 Cognex.VisionPro.Implementation.CogToolBase.Run()
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1343
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1388
+2026-10-22 20:20:17.088 | 运行一次 | 执行失败 | 当前任务没有结束
+2026-10-22 20:20:51.986 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: 边缘1未找到，结果数=0；请检查定位、搜索区域与极性
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1359
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1388
+2026-10-22 20:20:52.077 | IO反馈批次取消 | 执行失败 | 批次9因Job0失败而清除：本轮长度测量结果无效
+2026-10-22 20:20:54.725 | IO反馈批次取消 | 执行失败 | 批次10因Job0失败而清除：本轮长度测量结果无效
+2026-10-22 20:20:56.632 | IO反馈批次取消 | 执行失败 | 批次11因Job0失败而清除：本轮长度测量结果无效
+2026-10-22 20:20:58.263 | IO反馈批次取消 | 执行失败 | 批次12因Job0失败而清除：本轮长度测量结果无效
+2026-10-22 20:21:05.760 | 定位边缘测试 | 执行失败 | A面 jobIndex=0 边缘1 jobIndex=0 System.InvalidOperationException: 边缘1未找到，结果数=0；请检查搜索区域、对比度阈值与极性
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2008
+2026-10-22 20:21:10.214 | 定位边缘测试 | 执行失败 | A面 jobIndex=0 边缘2 jobIndex=0 System.InvalidOperationException: 边缘2未找到，结果数=0；请检查搜索区域、对比度阈值与极性
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2008
+2026-10-22 20:21:31.339 | 运行一次 | 执行失败 | 当前任务没有结束
+2026-10-22 20:20:58.221 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: 边缘1未找到，结果数=0；请检查定位、搜索区域与极性
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1359
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1388 | 重复3次，最后发生=2026-10-22 20:20:58.221
+2026-10-22 21:19:59.075 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: 边缘1未找到，结果数=0；请检查定位、搜索区域与极性
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1359
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1388
+2026-10-22 21:19:59.142 | IO反馈批次取消 | 执行失败 | 批次1因Job1失败而清除：本轮长度测量结果无效
+2026-10-22 21:20:06.471 | IO反馈批次取消 | 执行失败 | 批次2因Job1失败而清除：本轮长度测量结果无效
+2026-10-22 21:20:18.642 | 定位边缘测试 | 执行失败 | B面 jobIndex=1 边缘1 jobIndex=1 System.InvalidOperationException: 边缘1未找到，结果数=0；请检查搜索区域、对比度阈值与极性
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2082
+2026-10-22 21:20:31.300 | 定位边缘测试 | 执行失败 | B面 jobIndex=1 边缘2 jobIndex=1 System.InvalidOperationException: 边缘2未找到，结果数=0；请检查搜索区域、对比度阈值与极性
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2082
+2026-10-22 21:20:57.745 | 定位边缘测试 | 执行失败 | A面 jobIndex=0 边缘2 jobIndex=0 System.InvalidOperationException: 边缘2搜索区域超出本帧3072×2048原图：X=2812.9～3622.8，Y=165.3～1499.5；请先核对定位，再用定位边缘设置调整区域
+   在 VisionControl.VisionControl.ValidateLengthSearchRegion(CogCaliperTool tool, Int32 edge) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2117
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2076
+2026-10-22 21:20:06.397 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: 边缘1未找到，结果数=0；请检查定位、搜索区域与极性
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1359
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1388 | 重复1次，最后发生=2026-10-22 21:20:06.397
+2026-10-22 21:20:28.406 | 定位边缘测试 | 执行失败 | B面 jobIndex=1 边缘1 jobIndex=1 System.InvalidOperationException: 边缘1未找到，结果数=0；请检查搜索区域、对比度阈值与极性
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2082 | 重复1次，最后发生=2026-10-22 21:20:28.406
+2026-10-22 21:21:23.142 | 定位边缘测试 | 执行失败 | A面 jobIndex=0 边缘2 jobIndex=0 System.InvalidOperationException: 边缘2搜索区域超出本帧3072×2048原图：X=2519.0～3327.9，Y=165.8～1499.6；请先核对定位，再用定位边缘设置调整区域
+   在 VisionControl.VisionControl.ValidateLengthSearchRegion(CogCaliperTool tool, Int32 edge) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2117
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2076
+2026-10-22 21:20:38.678 | 定位边缘测试 | 执行失败 | B面 jobIndex=1 边缘2 jobIndex=1 System.InvalidOperationException: 边缘2未找到，结果数=0；请检查搜索区域、对比度阈值与极性
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2082 | 重复1次，最后发生=2026-10-22 21:20:38.678
+2026-10-22 21:21:35.480 | 定位边缘测试 | 执行失败 | A面 jobIndex=0 边缘2 jobIndex=0 System.InvalidOperationException: 边缘2搜索区域超出本帧3072×2048原图：X=2557.0～3206.5，Y=340.6～1438.1；请先核对定位，再用定位边缘设置调整区域
+   在 VisionControl.VisionControl.ValidateLengthSearchRegion(CogCaliperTool tool, Int32 edge) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2117
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2076
+2026-10-22 21:21:40.504 | 定位边缘测试 | 执行失败 | A面 jobIndex=0 边缘2 jobIndex=0 System.InvalidOperationException: 边缘2搜索区域超出本帧3072×2048原图：X=2557.6～3206.8，Y=340.8～1438.0；请先核对定位，再用定位边缘设置调整区域
+   在 VisionControl.VisionControl.ValidateLengthSearchRegion(CogCaliperTool tool, Int32 edge) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2117
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2076
+2026-10-22 21:24:06.363 | 视觉工位1异常 | 执行失败 | 定位边缘设置失败：jobIndex=0, System.InvalidOperationException: CogPMAlignTool1运行失败：未训练。 ---> Cognex.VisionPro.Exceptions.CogOperatorNotTrainedException: 未训练。
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 VisionControl.VisionControl.RefreshCurrentLengthInput(Int32 jobIndex, Boolean locate) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 1936
+   在 VisionControl.VisionControl.SetFindLineSearchRegion(Int32 jobIndex, Int32 iLineIndex, Int32 iTuneType) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2040
+2026-10-22 21:24:14.831 | 定位边缘测试 | 执行失败 | A面 jobIndex=0 边缘1 jobIndex=0 System.InvalidOperationException: CogPMAlignTool1运行失败：未训练。 ---> Cognex.VisionPro.Exceptions.CogOperatorNotTrainedException: 未训练。
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 VisionControl.VisionControl.RefreshCurrentLengthInput(Int32 jobIndex, Boolean locate) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 1936
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2074
+2026-10-22 21:24:21.508 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: 视觉工具组运行失败：User Script (0:0): Tool "CogPMAlignTool1" failed. 未训练。 ---> System.Exception: User Script (0:0): Tool "CogPMAlignTool1" failed. 未训练。 ---> System.Exception: Tool "CogPMAlignTool1" failed. 未训练。
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.RunTool(ICogTool subTool, String& message, CogToolResultConstants& result)
+   在 UserScript.GroupRun(String& message, CogToolResultConstants& result)
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   在 Cognex.VisionPro.Implementation.CogToolBase.Run()
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1343
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1388
+2026-10-22 21:24:21.543 | IO反馈批次取消 | 执行失败 | 批次5因Job0失败而清除：本轮长度测量结果无效
+2026-10-22 21:24:25.110 | IO反馈批次取消 | 执行失败 | 批次6因Job0失败而清除：本轮长度测量结果无效
+2026-10-22 21:24:14.296 | 视觉工位1异常 | 执行失败 | 定位边缘设置失败：jobIndex=0, System.InvalidOperationException: CogPMAlignTool1运行失败：未训练。 ---> Cognex.VisionPro.Exceptions.CogOperatorNotTrainedException: 未训练。
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 VisionControl.VisionControl.RefreshCurrentLengthInput(Int32 jobIndex, Boolean locate) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 1936
+   在 VisionControl.VisionControl.SetFindLineSearchRegion(Int32 jobIndex, Int32 iLineIndex, Int32 iTuneType) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2040 | 重复2次，最后发生=2026-10-22 21:24:14.296
+2026-10-22 21:24:25.030 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: 视觉工具组运行失败：User Script (0:0): Tool "CogPMAlignTool1" failed. 未训练。 ---> System.Exception: User Script (0:0): Tool "CogPMAlignTool1" failed. 未训练。 ---> System.Exception: Tool "CogPMAlignTool1" failed. 未训练。
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.RunTool(ICogTool subTool, String& message, CogToolResultConstants& result)
+   在 UserScript.GroupRun(String& message, CogToolResultConstants& result)
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+   在 Cognex.VisionPro.Implementation.CogToolBase.Run()
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1343
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1388 | 重复1次，最后发生=2026-10-22 21:24:25.030
+2026-10-22 21:25:25.039 | 定位边缘测试 | 执行失败 | A面 jobIndex=0 边缘2 jobIndex=0 System.InvalidOperationException: 边缘2搜索区域超出本帧3072×2048原图：X=2750.1～3388.1，Y=336.5～1431.9；请先核对定位，再用定位边缘设置调整区域
+   在 VisionControl.VisionControl.ValidateLengthSearchRegion(CogCaliperTool tool, Int32 edge) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2117
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2076
+2026-10-22 21:25:33.422 | 定位边缘测试 | 执行失败 | A面 jobIndex=0 边缘2 jobIndex=0 System.InvalidOperationException: 边缘2搜索区域超出本帧3072×2048原图：X=2510.5～3161.5，Y=343.7～1444.6；请先核对定位，再用定位边缘设置调整区域
+   在 VisionControl.VisionControl.ValidateLengthSearchRegion(CogCaliperTool tool, Int32 edge) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2117
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2076
+2026-10-22 21:25:44.515 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: 边缘1未找到，结果数=0；请检查定位、搜索区域与极性
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1359
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1388
+2026-10-22 21:25:44.550 | IO反馈批次取消 | 执行失败 | 批次7因Job1失败而清除：本轮长度测量结果无效
+2026-10-22 21:25:46.619 | IO反馈批次取消 | 执行失败 | 批次8因Job1失败而清除：本轮长度测量结果无效
+2026-10-22 21:25:56.744 | IO反馈批次取消 | 执行失败 | 批次9因Job1失败而清除：本轮长度测量结果无效
+2026-10-22 21:25:59.663 | 运行一次 | 执行失败 | 当前任务没有结束
+2026-10-22 21:26:04.200 | 定位边缘测试 | 执行失败 | A面 jobIndex=0 边缘2 jobIndex=0 System.InvalidOperationException: 边缘2搜索区域超出本帧3072×2048原图：X=2498.2～3151.1，Y=343.4～1445.1；请先核对定位，再用定位边缘设置调整区域
+   在 VisionControl.VisionControl.ValidateLengthSearchRegion(CogCaliperTool tool, Int32 edge) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2117
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2076
+2026-10-22 21:26:14.440 | 定位边缘测试 | 执行失败 | A面 jobIndex=0 边缘2 jobIndex=0 System.InvalidOperationException: 边缘2搜索区域超出本帧3072×2048原图：X=2502.4～3155.2，Y=343.1～1444.8；请先核对定位，再用定位边缘设置调整区域
+   在 VisionControl.VisionControl.ValidateLengthSearchRegion(CogCaliperTool tool, Int32 edge) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2117
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2076
+2026-10-22 21:25:56.660 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: 边缘1未找到，结果数=0；请检查定位、搜索区域与极性
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1359
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1388 | 重复2次，最后发生=2026-10-22 21:25:56.660
+2026-10-22 21:26:47.493 | 视觉工位2异常 | 执行失败 | jobIndex=1 本轮长度测量失败: System.InvalidOperationException: 边缘1未找到，结果数=0；请检查定位、搜索区域与极性
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1359
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1388
+2026-10-22 21:26:47.512 | IO反馈批次取消 | 执行失败 | 批次15因Job1失败而清除：本轮长度测量结果无效
+2026-10-22 21:26:53.032 | 定位边缘测试 | 执行失败 | B面 jobIndex=1 边缘1 jobIndex=1 System.InvalidOperationException: 边缘1未找到，结果数=0；请检查搜索区域、对比度阈值与极性
+   在 VisionControl.VisionControl.TryTestCurrentLengthEdge(Int32 jobIndex, Int32 edge, String& detail, String& error) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControlExtention.cs:行号 2082
+2026-10-22 21:27:40.963 | 工位切换 | 执行失败 | 当前任务没有结束
+2026-10-22 21:27:56.411 | 运行一次 | 执行失败 | 当前任务没有结束
+2026-10-22 21:28:13.661 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: 边缘1未找到，结果数=0；请检查定位、搜索区域与极性
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1359
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1388
+2026-10-22 21:28:13.733 | IO反馈批次取消 | 执行失败 | 批次22因Job0失败而清除：本轮长度测量结果无效
+2026-10-22 21:28:16.654 | IO反馈批次取消 | 执行失败 | 批次23因Job0失败而清除：本轮长度测量结果无效
+2026-10-22 21:28:43.953 | 运行一次 | 执行失败 | 当前任务没有结束 | 重复1次，最后发生=2026-10-22 21:28:43.953
+2026-10-22 21:29:08.929 | 运行一次 | 执行失败 | 当前任务没有结束
+2026-10-22 21:28:16.582 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: 边缘1未找到，结果数=0；请检查定位、搜索区域与极性
+   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1359
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1388 | 重复1次，最后发生=2026-10-22 21:28:16.582
+2026-10-22 21:29:49.197 | 运行一次 | 执行失败 | 当前任务没有结束 | 重复2次，最后发生=2026-10-22 21:29:49.197
+2026-10-22 21:30:47.326 | 保存边缘对参数 | 执行失败 | PMA仅支持已启用的单工位，当前jobIndex=-1，有效范围[0,1]；同步/全部工位或预留工位不能直接执行该操作

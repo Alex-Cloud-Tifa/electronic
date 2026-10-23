@@ -1,0 +1,70 @@
+﻿{
+    "State":  "Completed",
+    "BackupId":  "20261022_130158_e0052d46",
+    "BaseReleaseId":  "20261021_50Series_RC04_Installer",
+    "TargetReleaseId":  "20261022_50Series_RC05_Installer",
+    "TargetManifestSHA256":  "2539334BE75F181607567E11F4CEB93B5374057DFAFCAA0C268FC5F94C4E5734",
+    "Files":  [
+                  {
+                      "RelativePath":  "App\\CommonCls.dll",
+                      "Existed":  true,
+                      "SHA256":  "FFDC298611EC06351794E88417ABEC053DA4EB4157F38180BA1F90BA710D020F"
+                  },
+                  {
+                      "RelativePath":  "App\\PipeChanel.dll",
+                      "Existed":  true,
+                      "SHA256":  "BE71470F27B7F4E10CDAEBDBFFA5371F23BBF37A23723B511364911202A863BF"
+                  },
+                  {
+                      "RelativePath":  "App\\xbVP_Control.dll",
+                      "Existed":  true,
+                      "SHA256":  "C97A65F4DA79BDABEB3521D09B61C73E69594032FFA6F1977805199E355EA827"
+                  },
+                  {
+                      "RelativePath":  "App\\电极帽缺陷检测.exe",
+                      "Existed":  true,
+                      "SHA256":  "DCDE5143353F5BA12265C338471E0A8A31163AE29CC04B386BC021520A890845"
+                  },
+                  {
+                      "RelativePath":  "Maintenance\\UiRemovalAudit.json",
+                      "Existed":  false,
+                      "SHA256":  null
+                  },
+                  {
+                      "RelativePath":  "Prerequisites\\GPU50-runtime-lock.json",
+                      "Existed":  true,
+                      "SHA256":  "D1D570C0FF0A18A35A2A188280B45EE0CE98FF40DF0FA0A778A8951F2B98720B"
+                  },
+                  {
+                      "RelativePath":  "Release.json",
+                      "Existed":  true,
+                      "SHA256":  "F8A3AFADF565949290A1A9E2B52FA986157006CB83774606578296A0D2F50508"
+                  },
+                  {
+                      "RelativePath":  "安装说明及校验清单.md",
+                      "Existed":  true,
+                      "SHA256":  "EBC5A15576DCF2104EA6972DAFF1B120FA57E350CD34F8FD7A452E8DBA9FEAF0"
+                  },
+                  {
+                      "RelativePath":  "payload-manifest.csv",
+                      "Existed":  true,
+                      "SHA256":  "17E45CD66C0566D5E04CEC82C088B97CF61E3817B56C3FD2269F03924DAB64E0"
+                  },
+                  {
+                      "RelativePath":  "payload-manifest.sha256",
+                      "Existed":  true,
+                      "SHA256":  "4AAABD2D8433BF580D2BF6A38140D3A4F28C8EE630326726AE0E070CF580CB73"
+                  },
+                  {
+                      "RelativePath":  "RuntimePaths.json",
+                      "Existed":  true,
+                      "SHA256":  "FA40802D7DC74B6ED4908DDBF975AF0B7CC6018764E5F5D0A31E19DC5F298BB2"
+                  },
+                  {
+                      "RelativePath":  "RuntimePaths.json.bak",
+                      "Existed":  false,
+                      "SHA256":  null
+                  }
+              ],
+    "Time":  "2026-10-22T13:01:58.7899233+08:00"
+}

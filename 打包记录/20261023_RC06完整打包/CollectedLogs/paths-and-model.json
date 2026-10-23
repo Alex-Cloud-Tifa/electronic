@@ -1,0 +1,35 @@
+﻿{
+    "Paths":  {
+                  "strVPPFilePath":  "E:\\jieyawenjian\\VB_Det\\bin\\VPP\\LD.vpp",
+                  "strSigSavePath":  "D:\\data\\SingleSave",
+                  "strConSavePath":  "D:\\data\\ContSave",
+                  "strLogPath":  "D:\\data\\Log",
+                  "strResSavePath":  "C:\\ProgramData\\ElectrodeDet\\data",
+                  "strPlaybackPath":  "D:\\data\\images",
+                  "strErrPath":  "C:\\ProgramData\\ElectrodeDet\\Images\\Error",
+                  "MarkPicPath":  "C:\\ProgramData\\ElectrodeDet\\Annotations\\Images",
+                  "AutoMarkPath":  "C:\\ProgramData\\ElectrodeDet\\Annotations\\Auto",
+                  "ManuMarkPath":  "C:\\ProgramData\\ElectrodeDet\\Annotations\\Manual",
+                  "LaserTemplateFileA":  "route0.ezd",
+                  "LaserTemplateFileB":  "route1.ezd",
+                  "strExportPath":  "C:\\ProgramData\\ElectrodeDet\\Export"
+              },
+    "Model":  {
+                  "modelPath":  "D:\\data\\inference_model",
+                  "modelType":  "paddlex",
+                  "bUseGPU":  true,
+                  "gpuID":  0,
+                  "fThreshold":  0.5,
+                  "fThresholdCrackGrey":  0.8,
+                  "fThresholdPoszFX":  0.5,
+                  "fThresholdPoszGrey":  0.8,
+                  "fThresholdCrack":  1.0,
+                  "fThresholdPosz":  1.4,
+                  "fIoUTh":  0.35,
+                  "iPoszNum":  2,
+                  "fThresholdPoszArea":  6000.0,
+                  "fThresholdPoszSide":  40.0,
+                  "fThresholdCrackLen":  100.0
+              },
+    "ConfigReadable":  true
+}

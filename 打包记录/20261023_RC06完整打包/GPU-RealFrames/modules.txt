@@ -1,0 +1,143 @@
+C:\Program Files\Common Files\Pleora\eBUS SDK\EbInstallerLib64.dll
+C:\Program Files\Common Files\Pleora\eBUS SDK\EbNetworkLib64.dll
+C:\Program Files\Common Files\Pleora\eBUS SDK\EbTransportLayerLib64.dll
+C:\Program Files\Common Files\Pleora\eBUS SDK\PtUtilsLib64.dll
+C:\Program Files\ElectrodeDet\App\common.dll
+C:\Program Files\ElectrodeDet\App\libiomp5md.dll
+C:\Program Files\ElectrodeDet\App\mkldnn.dll
+C:\Program Files\ElectrodeDet\App\mklml.dll
+C:\Program Files\ElectrodeDet\App\model_infer.dll
+C:\Program Files\ElectrodeDet\App\paddle_inference_c.dll
+C:\Program Files\ElectrodeDet\App\phi.dll
+C:\Program Files\NVIDIA\CUDNN\v9.14\bin\12.9\cudnn_cnn64_9.dll
+C:\Program Files\NVIDIA\CUDNN\v9.14\bin\12.9\cudnn_engines_precompiled64_9.dll
+C:\Program Files\NVIDIA\CUDNN\v9.14\bin\12.9\cudnn_engines_runtime_compiled64_9.dll
+C:\Program Files\NVIDIA\CUDNN\v9.14\bin\12.9\cudnn_graph64_9.dll
+C:\Program Files\NVIDIA\CUDNN\v9.14\bin\12.9\cudnn_heuristic64_9.dll
+C:\Program Files\NVIDIA\CUDNN\v9.14\bin\12.9\cudnn_ops64_9.dll
+C:\Program Files\NVIDIA\CUDNN\v9.14\bin\12.9\cudnn64_9.dll
+C:\Program Files\Windows Defender\MPCLIENT.DLL
+C:\Program Files\Windows Defender\MpOav.dll
+C:\Windows\assembly\NativeImages_v4.0.30319_64\mscorlib\f52ed03768d13e54f525645b8434579c\mscorlib.ni.dll
+C:\Windows\assembly\NativeImages_v4.0.30319_64\System.Core\4986014f0e8f8746c122cf3e3b192bb9\System.Core.ni.dll
+C:\Windows\assembly\NativeImages_v4.0.30319_64\System.Drawing\7aa2d2f945b0f44e98e89fa638be1934\System.Drawing.ni.dll
+C:\Windows\assembly\NativeImages_v4.0.30319_64\System.Runt9064068c#\bb324d92e22305ab5c40932afe75249d\System.Runtime.Serialization.Formatters.Soap.ni.dll
+C:\Windows\assembly\NativeImages_v4.0.30319_64\System.Windows.Forms\e3fcfdacfda370a84e4552e26722fe62\System.Windows.Forms.ni.dll
+C:\Windows\assembly\NativeImages_v4.0.30319_64\System\8035c46a9bed0532db5bd8ebf18e3449\System.ni.dll
+C:\Windows\Microsoft.Net\assembly\GAC_64\Cognex.VisionPro.Blob\v4.0_59.2.0.0__ef0f902af9dee505\Cognex.VisionPro.Blob.dll
+C:\Windows\Microsoft.Net\assembly\GAC_64\Cognex.VisionPro.CalibFix\v4.0_59.2.0.0__ef0f902af9dee505\Cognex.VisionPro.CalibFix.dll
+C:\Windows\Microsoft.Net\assembly\GAC_64\Cognex.VisionPro.Caliper\v4.0_59.2.0.0__ef0f902af9dee505\Cognex.VisionPro.Caliper.dll
+C:\Windows\Microsoft.Net\assembly\GAC_64\Cognex.VisionPro.Core\v4.0_59.2.0.0__ef0f902af9dee505\Cognex.VisionPro.Core.dll
+C:\Windows\Microsoft.Net\assembly\GAC_64\Cognex.VisionPro.ImageFile\v4.0_59.2.0.0__ef0f902af9dee505\Cognex.VisionPro.ImageFile.dll
+C:\Windows\Microsoft.Net\assembly\GAC_64\Cognex.VisionPro.ImageProcessing\v4.0_59.2.0.0__ef0f902af9dee505\Cognex.VisionPro.ImageProcessing.dll
+C:\Windows\Microsoft.Net\assembly\GAC_64\Cognex.VisionPro.PMAlign\v4.0_59.2.0.0__ef0f902af9dee505\Cognex.VisionPro.PMAlign.dll
+C:\Windows\Microsoft.NET\Framework64\v4.0.30319\clr.dll
+C:\Windows\Microsoft.NET\Framework64\v4.0.30319\clrjit.dll
+C:\Windows\Microsoft.NET\Framework64\v4.0.30319\mscoreei.dll
+C:\Windows\System32\ADVAPI32.dll
+C:\Windows\SYSTEM32\amsi.dll
+C:\Windows\SYSTEM32\apphelp.dll
+C:\Windows\SYSTEM32\ATL100.DLL
+C:\Windows\SYSTEM32\bcrypt.dll
+C:\Windows\System32\bcryptPrimitives.dll
+C:\Windows\SYSTEM32\cfgmgr32.dll
+C:\Windows\System32\clbcatq.dll
+C:\Windows\System32\combase.dll
+C:\Windows\System32\COMDLG32.dll
+C:\Windows\System32\CRYPT32.dll
+C:\Windows\SYSTEM32\CRYPTBASE.dll
+C:\Windows\SYSTEM32\cryptnet.dll
+C:\Windows\SYSTEM32\CRYPTSP.dll
+C:\Windows\SYSTEM32\dbghelp.dll
+C:\Windows\SYSTEM32\devobj.dll
+C:\Windows\SYSTEM32\dhcpcsvc.DLL
+C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_a3944b54ff18b284\Display.NvContainer\NvMessageBus.dll
+C:\Windows\system32\DriverStore\FileRepository\nv_dispi.inf_amd64_a3944b54ff18b284\nvapi64_impl.dll
+C:\Windows\system32\DriverStore\FileRepository\nv_dispi.inf_amd64_a3944b54ff18b284\nvcuda64.dll
+C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_a3944b54ff18b284\nvdiagclt64.dll
+C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_a3944b54ff18b284\nvdxgdmal64.dll
+C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_a3944b54ff18b284\nvobjectloader64.dll
+C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_a3944b54ff18b284\nvptxJitCompiler64.dll
+C:\Windows\SYSTEM32\drvstore.dll
+C:\Windows\SYSTEM32\dxcore.dll
+C:\Windows\System32\GDI32.dll
+C:\Windows\System32\gdi32full.dll
+C:\Windows\SYSTEM32\gpapi.dll
+C:\Windows\System32\imagehlp.dll
+C:\Windows\System32\IMM32.DLL
+C:\Windows\SYSTEM32\IPHLPAPI.DLL
+C:\Windows\SYSTEM32\kernel.appcore.dll
+C:\Windows\System32\KERNEL32.dll
+C:\Windows\System32\KERNELBASE.dll
+C:\Windows\SYSTEM32\MPR.dll
+C:\Windows\SYSTEM32\MSASN1.dll
+C:\Windows\SYSTEM32\MSCOREE.DLL
+C:\Windows\System32\MSCTF.dll
+C:\Windows\System32\msvcp_win.dll
+C:\Windows\SYSTEM32\MSVCP100.dll
+C:\Windows\SYSTEM32\MSVCR100.dll
+C:\Windows\System32\msvcrt.dll
+C:\Windows\system32\mswsock.dll
+C:\Windows\System32\NSI.dll
+C:\Windows\SYSTEM32\ntdll.dll
+C:\Windows\SYSTEM32\ntmarta.dll
+C:\Windows\SYSTEM32\nvapi64.dll
+C:\Windows\SYSTEM32\nvcuda.dll
+C:\Windows\System32\ole32.dll
+C:\Windows\System32\OLEAUT32.dll
+C:\Windows\SYSTEM32\profapi.dll
+C:\Windows\System32\psapi.dll
+C:\Windows\System32\RPCRT4.dll
+C:\Windows\system32\rsaenh.dll
+C:\Windows\System32\sechost.dll
+C:\Windows\System32\SETUPAPI.dll
+C:\Windows\System32\shcore.dll
+C:\Windows\System32\SHELL32.dll
+C:\Windows\System32\SHLWAPI.dll
+C:\Windows\SYSTEM32\sxs.dll
+C:\Windows\System32\ucrtbase.dll
+C:\Windows\SYSTEM32\ucrtbase_clr0400.dll
+C:\Windows\System32\USER32.dll
+C:\Windows\SYSTEM32\USERENV.dll
+C:\Windows\system32\uxtheme.dll
+C:\Windows\SYSTEM32\VCOMP140.DLL
+C:\Windows\SYSTEM32\VCRUNTIME140_1_CLR0400.dll
+C:\Windows\SYSTEM32\VCRUNTIME140_CLR0400.dll
+C:\Windows\SYSTEM32\VERSION.dll
+C:\Windows\System32\win32u.dll
+C:\Windows\SYSTEM32\windows.storage.dll
+C:\Windows\SYSTEM32\WINMM.dll
+C:\Windows\System32\WINTRUST.dll
+C:\Windows\SYSTEM32\wldp.dll
+C:\Windows\System32\WS2_32.dll
+C:\Windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_5.82.26100.8328_none_87eede957a2ccddd\COMCTL32.dll
+C:\Windows\WinSxS\amd64_microsoft.windows.gdiplus_6595b64144ccf1df_1.1.26100.9711_none_6ef2ab963dc761f3\gdiplus.dll
+D:\NVIDIAGPU\bin\cublas64_12.dll
+D:\NVIDIAGPU\bin\cublasLt64_12.dll
+E:\jieyawenjian\VB_Det\打包记录\20261023_RC06完整打包\GPU-RealFrames\RealFrameGpuProbe.exe
+E:\VP9.0\VisionPro\bin\cbw64.dll
+E:\VP9.0\VisionPro\bin\cmnres64.dll
+E:\VP9.0\VisionPro\bin\cognv8500_x64r.dll
+E:\VP9.0\VisionPro\bin\cognvgige_x64r.dll
+E:\VP9.0\VisionPro\bin\cogx8500L.dll
+E:\VP9.0\VisionPro\bin\cogx8501.dll
+E:\VP9.0\VisionPro\bin\cogx8504.dll
+E:\VP9.0\VisionPro\bin\cogx8600.dll
+E:\VP9.0\VisionPro\bin\cogxcalibfix.dll
+E:\VP9.0\VisionPro\bin\cogxcaliper.dll
+E:\VP9.0\VisionPro\bin\cogxGigE.dll
+E:\VP9.0\VisionPro\bin\cogxidb.dll
+E:\VP9.0\VisionPro\bin\cogxImagingDevice.dll
+E:\VP9.0\VisionPro\bin\cogxip.dll
+E:\VP9.0\VisionPro\bin\cogxpma.dll
+E:\VP9.0\VisionPro\bin\cogxstd.dll
+E:\VP9.0\VisionPro\bin\cogxstdps.dll
+E:\VP9.0\VisionPro\bin\cvtgdata.dll
+E:\VP9.0\VisionPro\bin\dsy64.dll
+E:\VP9.0\VisionPro\bin\lvcamdat64.dll
+E:\VP9.0\VisionPro\bin\lvcamdatsup64.dll
+E:\VP9.0\VisionPro\bin\lvlog64.dll
+E:\VP9.0\VisionPro\bin\lvmsutil64.dll
+E:\VP9.0\VisionPro\bin\lvrps64.dll
+E:\VP9.0\VisionPro\bin\lvserialcommunication64.dll
+E:\VP9.0\VisionPro\bin\prvph64.dll

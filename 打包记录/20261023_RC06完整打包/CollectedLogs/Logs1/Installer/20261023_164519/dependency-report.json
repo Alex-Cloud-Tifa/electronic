@@ -1,0 +1,106 @@
+﻿{
+    "Batch":  "20261023_50Series_RC06_Installer",
+    "Time":  "2026-10-23T16:45:24.8066203+08:00",
+    "Is64BitProcess":  true,
+    "Gpu":  {
+                "CudaRoot":  "D:\\NVIDIAGPU",
+                "CudnnBin":  "C:\\Program Files\\NVIDIA\\CUDNN\\v9.14\\bin\\12.9"
+            },
+    "Mvs":  {
+                "Found":  true,
+                "Directory":  "C:\\Program Files (x86)\\Common Files\\MVS\\Runtime\\Win64_x64",
+                "File":  "C:\\Program Files (x86)\\Common Files\\MVS\\Runtime\\Win64_x64\\MvCameraControl.dll",
+                "FileVersion":  "4.8.0.3",
+                "ApiVersion":  "4.8.0.3",
+                "SHA256":  "8E4A875D0D0CBE38A4226A58E85D21C7100546DB27EB5472C914E568B8A78456",
+                "Signature":  "Valid",
+                "Probe":  [
+                              "SdkVersion=4.8.0.3",
+                              "VerifiedExports=198",
+                              "NativePath=C:\\Program Files (x86)\\Common Files\\MVS\\Runtime\\Win64_x64\\MvCameraControl.dll",
+                              "Boundary=Version and exports only; no enumeration, connection, acquisition or camera parameter writes."
+                          ],
+                "Status":  "KnownBaselineApiPassed",
+                "HardwareValidated":  false,
+                "Rejections":  [
+
+                               ]
+            },
+    "Findings":  [
+                     {
+                         "Name":  ".NET Framework \u003e=4.7.2",
+                         "Passed":  true,
+                         "Evidence":  "533509"
+                     },
+                     {
+                         "Name":  "msvcr100.dll",
+                         "Passed":  true,
+                         "Evidence":  "C:\\Windows\\System32\\msvcr100.dll"
+                     },
+                     {
+                         "Name":  "msvcp100.dll",
+                         "Passed":  true,
+                         "Evidence":  "C:\\Windows\\System32\\msvcp100.dll"
+                     },
+                     {
+                         "Name":  "atl100.dll",
+                         "Passed":  true,
+                         "Evidence":  "C:\\Windows\\System32\\atl100.dll"
+                     },
+                     {
+                         "Name":  "msvcr120.dll",
+                         "Passed":  true,
+                         "Evidence":  "C:\\Windows\\System32\\msvcr120.dll"
+                     },
+                     {
+                         "Name":  "msvcp120.dll",
+                         "Passed":  true,
+                         "Evidence":  "C:\\Windows\\System32\\msvcp120.dll"
+                     },
+                     {
+                         "Name":  "vcruntime140.dll",
+                         "Passed":  true,
+                         "Evidence":  "C:\\Windows\\System32\\vcruntime140.dll"
+                     },
+                     {
+                         "Name":  "vcruntime140_1.dll",
+                         "Passed":  true,
+                         "Evidence":  "C:\\Windows\\System32\\vcruntime140_1.dll"
+                     },
+                     {
+                         "Name":  "msvcp140.dll",
+                         "Passed":  true,
+                         "Evidence":  "C:\\Windows\\System32\\msvcp140.dll"
+                     },
+                     {
+                         "Name":  "vcomp140.dll",
+                         "Passed":  true,
+                         "Evidence":  "C:\\Windows\\System32\\vcomp140.dll"
+                     },
+                     {
+                         "Name":  "MFPlat.dll",
+                         "Passed":  true,
+                         "Evidence":  "C:\\Windows\\System32\\MFPlat.dll"
+                     },
+                     {
+                         "Name":  "VisionPro Core 59.2 registered GAC",
+                         "Passed":  true,
+                         "Evidence":  "C:\\Windows\\Microsoft.NET\\assembly\\GAC_64\\Cognex.VisionPro.Core\\v4.0_59.2.0.0__ef0f902af9dee505\\Cognex.VisionPro.Core.dll"
+                     },
+                     {
+                         "Name":  "NVIDIA x64 driver nvcuda.dll",
+                         "Passed":  true,
+                         "Evidence":  "C:\\Windows\\System32\\nvcuda.dll"
+                     }
+                 ],
+    "Missing":  [
+
+                ],
+    "AllowMissingDependencies":  false,
+    "Halcon":  {
+                   "RequiredForCurrentABFlow":  false,
+                   "NativeBundled":  false,
+                   "Reason":  "Current MVS/Cognex/OpenCV/Paddle/VPP flow; HALCON legacy features require official runtime and license separately."
+               },
+    "Boundary":  "SDK version/exports/load only. Camera/driver communication, licensing, GPU inference and physical IO require corresponding acceptance."
+}

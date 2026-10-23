@@ -1,0 +1,50 @@
+﻿[
+    {
+        "Destination":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\InstallerReports\\precheck_20261023_162559_transaction",
+        "Status":  "Completed",
+        "Source":  "C:\\ProgramData\\ElectrodeDet\\Logs\\Installer\\precheck_20261023_162559_transaction",
+        "BinaryBackup":  "TEST_ONLY backup binaries removed after test uninstall; frozen installers retained"
+    },
+    {
+        "Destination":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\InstallerReports\\precheck_20261023_162821_transaction",
+        "Status":  "Completed",
+        "Source":  "C:\\ProgramData\\ElectrodeDet\\Logs\\Installer\\precheck_20261023_162821_transaction",
+        "BinaryBackup":  "TEST_ONLY backup binaries removed after test uninstall; frozen installers retained"
+    },
+    {
+        "Destination":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\InstallerReports\\precheck_20261023_163314_transaction",
+        "Status":  "Completed",
+        "Source":  "C:\\ProgramData\\ElectrodeDet\\Logs\\Installer\\precheck_20261023_163314_transaction",
+        "BinaryBackup":  "TEST_ONLY backup binaries removed after test uninstall; frozen installers retained"
+    },
+    {
+        "Destination":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\InstallerReports\\precheck_20261023_163619_transaction",
+        "Status":  "RolledBack",
+        "Source":  "C:\\ProgramData\\ElectrodeDet\\Logs\\Installer\\precheck_20261023_163619_transaction",
+        "BinaryBackup":  "TEST_ONLY backup binaries removed after test uninstall; frozen installers retained"
+    },
+    {
+        "Destination":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\InstallerReports\\precheck_20261023_163927_transaction",
+        "Status":  "Completed",
+        "Source":  "C:\\ProgramData\\ElectrodeDet\\Logs\\Installer\\precheck_20261023_163927_transaction",
+        "BinaryBackup":  "TEST_ONLY backup binaries removed after test uninstall; frozen installers retained"
+    },
+    {
+        "Destination":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\InstallerReports\\precheck_20261023_164228_transaction",
+        "Status":  "Completed",
+        "Source":  "C:\\ProgramData\\ElectrodeDet\\Logs\\Installer\\precheck_20261023_164228_transaction",
+        "BinaryBackup":  "TEST_ONLY backup binaries removed after test uninstall; frozen installers retained"
+    },
+    {
+        "Destination":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\InstallerReports\\precheck_20261023_164435_transaction",
+        "Status":  "Completed",
+        "Source":  "C:\\ProgramData\\ElectrodeDet\\Logs\\Installer\\precheck_20261023_164435_transaction",
+        "BinaryBackup":  "TEST_ONLY backup binaries removed after test uninstall; frozen installers retained"
+    },
+    {
+        "Destination":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\InstallerReports\\precheck_20261023_164843_transaction",
+        "Status":  "Completed",
+        "Source":  "C:\\ProgramData\\ElectrodeDet\\Logs\\Installer\\precheck_20261023_164843_transaction",
+        "BinaryBackup":  "TEST_ONLY backup binaries removed after test uninstall; frozen installers retained"
+    }
+]

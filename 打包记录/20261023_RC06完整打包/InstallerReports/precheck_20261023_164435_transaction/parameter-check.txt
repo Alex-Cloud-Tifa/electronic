@@ -1,0 +1,2 @@
+﻿CONFIG VALID VPP=E:\jieyawenjian\VB_Det\打包记录\20261023_RC06完整打包\InstallerDataNew_164435\Workspaces\Default\VPP\LD.vpp MODEL=C:\Program Files\ElectrodeDet\App\Assets\Models\Default\inference_model
+

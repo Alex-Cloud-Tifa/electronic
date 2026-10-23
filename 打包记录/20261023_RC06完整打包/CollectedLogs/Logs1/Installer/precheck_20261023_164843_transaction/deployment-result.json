@@ -1,0 +1,9 @@
+﻿{
+    "VppPath":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\InstallerDataNew_164843\\Workspaces\\Default\\VPP\\LD.vpp",
+    "HardwareValidated":  false,
+    "Config":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\InstallerDataNew_164843\\UserData\\serUserParam.json",
+    "AuthorizationTouched":  false,
+    "AppliedBaseline":  true,
+    "Status":  "SoftwareDiagnosticsPassed",
+    "WorkingVppSHA256":  "ABF58B941443C87812DC8D32514957E4AA140C5FE8144C0233DA584D439DD5EB"
+}

@@ -1,0 +1,22 @@
+﻿Job0 边缘1=(-180.59,-5.08)，边缘2=(752.03,4.39)，长度=932.62px，阈值=950.00px，NG
+Job1 边缘1=(-654.28,37.14)，边缘2=(542.19,-39.70)，长度=1196.47px，阈值=950.00px，OK
+VPP PASS C:\Program Files\ElectrodeDet\App\VPP\LD.vpp
+LOADED Cognex.VisionPro.QuickBuild.Core, Version=59.2.0.0, Culture=neutral, PublicKeyToken=ef0f902af9dee505 C:\Windows\Microsoft.Net\assembly\GAC_64\Cognex.VisionPro.QuickBuild.Core\v4.0_59.2.0.0__ef0f902af9dee505\Cognex.VisionPro.QuickBuild.Core.dll
+LOADED Cognex.VisionPro, Version=59.2.0.0, Culture=neutral, PublicKeyToken=ef0f902af9dee505 C:\Windows\Microsoft.Net\assembly\GAC_64\Cognex.VisionPro\v4.0_59.2.0.0__ef0f902af9dee505\Cognex.VisionPro.dll
+LOADED Cognex.VisionPro.Core, Version=59.2.0.0, Culture=neutral, PublicKeyToken=ef0f902af9dee505 C:\Windows\Microsoft.Net\assembly\GAC_64\Cognex.VisionPro.Core\v4.0_59.2.0.0__ef0f902af9dee505\Cognex.VisionPro.Core.dll
+LOADED Cognex.VisionPro.ToolGroup, Version=59.2.0.0, Culture=neutral, PublicKeyToken=ef0f902af9dee505 C:\Windows\Microsoft.Net\assembly\GAC_64\Cognex.VisionPro.ToolGroup\v4.0_59.2.0.0__ef0f902af9dee505\Cognex.VisionPro.ToolGroup.dll
+LOADED Cognex.VisionPro.ImageProcessing, Version=59.2.0.0, Culture=neutral, PublicKeyToken=ef0f902af9dee505 C:\Windows\Microsoft.Net\assembly\GAC_64\Cognex.VisionPro.ImageProcessing\v4.0_59.2.0.0__ef0f902af9dee505\Cognex.VisionPro.ImageProcessing.dll
+LOADED Cognex.VisionPro.QuickBuild.IO, Version=59.2.0.0, Culture=neutral, PublicKeyToken=ef0f902af9dee505 C:\Windows\Microsoft.Net\assembly\GAC_64\Cognex.VisionPro.QuickBuild.IO\v4.0_59.2.0.0__ef0f902af9dee505\Cognex.VisionPro.QuickBuild.IO.dll
+LOADED Cognex.VisionPro.ImageFile, Version=59.2.0.0, Culture=neutral, PublicKeyToken=ef0f902af9dee505 C:\Windows\Microsoft.Net\assembly\GAC_64\Cognex.VisionPro.ImageFile\v4.0_59.2.0.0__ef0f902af9dee505\Cognex.VisionPro.ImageFile.dll
+LOADED Cognex.VisionPro.CalibFix, Version=59.2.0.0, Culture=neutral, PublicKeyToken=ef0f902af9dee505 C:\Windows\Microsoft.Net\assembly\GAC_64\Cognex.VisionPro.CalibFix\v4.0_59.2.0.0__ef0f902af9dee505\Cognex.VisionPro.CalibFix.dll
+LOADED Cognex.VisionPro.PMAlign, Version=59.2.0.0, Culture=neutral, PublicKeyToken=ef0f902af9dee505 C:\Windows\Microsoft.Net\assembly\GAC_64\Cognex.VisionPro.PMAlign\v4.0_59.2.0.0__ef0f902af9dee505\Cognex.VisionPro.PMAlign.dll
+LOADED Cognex.VisionPro.Caliper, Version=59.2.0.0, Culture=neutral, PublicKeyToken=ef0f902af9dee505 C:\Windows\Microsoft.Net\assembly\GAC_64\Cognex.VisionPro.Caliper\v4.0_59.2.0.0__ef0f902af9dee505\Cognex.VisionPro.Caliper.dll
+LOADED Cognex.VisionPro.Blob, Version=59.2.0.0, Culture=neutral, PublicKeyToken=ef0f902af9dee505 C:\Windows\Microsoft.Net\assembly\GAC_64\Cognex.VisionPro.Blob\v4.0_59.2.0.0__ef0f902af9dee505\Cognex.VisionPro.Blob.dll
+LOADED Cognex.VisionPro.Controls, Version=59.2.0.0, Culture=neutral, PublicKeyToken=ef0f902af9dee505 C:\Windows\Microsoft.Net\assembly\GAC_64\Cognex.VisionPro.Controls\v4.0_59.2.0.0__ef0f902af9dee505\Cognex.VisionPro.Controls.dll
+LOADED Cognex.VisionPro.Display.Controls, Version=59.2.0.0, Culture=neutral, PublicKeyToken=ef0f902af9dee505 C:\Windows\Microsoft.Net\assembly\GAC_64\Cognex.VisionPro.Display.Controls\v4.0_59.2.0.0__ef0f902af9dee505\Cognex.VisionPro.Display.Controls.dll
+LOADED Cognex.VisionPro.Interop.Core, Version=59.2.0.0, Culture=neutral, PublicKeyToken=ef0f902af9dee505 C:\Windows\Microsoft.Net\assembly\GAC_MSIL\Cognex.VisionPro.Interop.Core\v4.0_59.2.0.0__ef0f902af9dee505\Cognex.VisionPro.Interop.Core.dll
+LOADED Cognex.VisionPro.Display.Controls.resources, Version=59.2.0.0, Culture=zh-Hans, PublicKeyToken=ef0f902af9dee505 C:\Windows\Microsoft.Net\assembly\GAC_MSIL\Cognex.VisionPro.Display.Controls.resources\v4.0_59.2.0.0_zh-Hans_ef0f902af9dee505\Cognex.VisionPro.Display.Controls.resources.dll
+LOADED Cognex.VisionPro.Controls.resources, Version=59.2.0.0, Culture=zh-Hans, PublicKeyToken=ef0f902af9dee505 C:\Windows\Microsoft.Net\assembly\GAC_MSIL\Cognex.VisionPro.Controls.resources\v4.0_59.2.0.0_zh-Hans_ef0f902af9dee505\Cognex.VisionPro.Controls.resources.dll
+LOADED Cognex.VisionPro.Interop.DisplayCtl, Version=59.2.0.0, Culture=neutral, PublicKeyToken=ef0f902af9dee505 C:\Windows\Microsoft.Net\assembly\GAC_MSIL\Cognex.VisionPro.Interop.DisplayCtl\v4.0_59.2.0.0__ef0f902af9dee505\Cognex.VisionPro.Interop.DisplayCtl.dll
+LOADED Cognex.VisionPro.CorePlus, Version=59.2.0.0, Culture=neutral, PublicKeyToken=ef0f902af9dee505 C:\Windows\Microsoft.Net\assembly\GAC_64\Cognex.VisionPro.CorePlus\v4.0_59.2.0.0__ef0f902af9dee505\Cognex.VisionPro.CorePlus.dll
+

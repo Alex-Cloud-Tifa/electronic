@@ -1,0 +1,17 @@
+﻿{
+    "InstallRoot":  "C:\\Program Files\\ElectrodeDet",
+    "DataRoot":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\InstallerData",
+    "Status":  "Completed",
+    "HadSoftware":  false,
+    "Files":  [
+
+              ],
+    "ConfigExisted":  false,
+    "ConfigBeforeSHA256":  null,
+    "ConfigChanged":  true,
+    "CreatedVpp":  "Workspaces\\Default\\VPP\\LD.vpp",
+    "InitialVppSHA256":  "ABF58B941443C87812DC8D32514957E4AA140C5FE8144C0233DA584D439DD5EB",
+    "PreviousRegistry":  null,
+    "Time":  "2026-10-23T16:26:05.8083392+08:00",
+    "ConfigAfterSHA256":  "3E92001FC0A1B216FD7F5FA46C7893B1A8BCD7A910C8EB4CD426090D809A49BE"
+}

@@ -1,0 +1,758 @@
+﻿2026-10-23 16:28:20.942   Log opened. (Time zone: UTC+08:00)
+2026-10-23 16:28:20.942   Setup version: Inno Setup version 7.1.0 (64-bit)
+2026-10-23 16:28:20.942   Original Setup EXE: E:\VB_Det_PACK\20261023_50Series_RC06_Installer\Output\电极帽缺陷检测_Setup.exe
+2026-10-23 16:28:20.942   Setup command line: /SL5="$240016,462436184,1360384,E:\VB_Det_PACK\20261023_50Series_RC06_Installer\Output\电极帽缺陷检测_Setup.exe" /VERYSILENT /SUPPRESSMSGBOXES /SP- /NORESTART /TASKS="" /DIR="C:\Program Files\ElectrodeDet" /APPLYBASELINE=0 /AUDITDATAROOT="E:\jieyawenjian\VB_Det\打包记录\20261023_RC06完整打包\InstallerData" /LOG="E:\jieyawenjian\VB_Det\打包记录\20261023_RC06完整打包\Repair-install.log" 
+2026-10-23 16:28:20.942   Windows version: 10.0.26200
+2026-10-23 16:28:20.942   Windows architecture: x64 (64-bit)
+2026-10-23 16:28:20.942   Machine types supported by system: x86 x64
+2026-10-23 16:28:20.942   User privileges: Administrative
+2026-10-23 16:28:20.944   Administrative install mode: Yes
+2026-10-23 16:28:20.944   Install mode root key: HKEY_LOCAL_MACHINE
+2026-10-23 16:28:20.944   64-bit install mode: Yes
+2026-10-23 16:28:20.944   RedirectionGuard status for current process: Enabled in enforcing mode
+2026-10-23 16:28:20.946   Created protected temporary directory: C:\Users\ADMINI~1\AppData\Local\Temp\is-0G0EVXXOKH.tmp
+2026-10-23 16:28:21.096   Extracting temporary file: C:\Users\ADMINI~1\AppData\Local\Temp\is-0G0EVXXOKH.tmp\Configure-Runtime.ps1
+2026-10-23 16:28:21.097   Extracting temporary file: C:\Users\ADMINI~1\AppData\Local\Temp\is-0G0EVXXOKH.tmp\RuntimeSupport.ps1
+2026-10-23 16:28:21.097   Extracting temporary file: C:\Users\ADMINI~1\AppData\Local\Temp\is-0G0EVXXOKH.tmp\RuntimeDetection.ps1
+2026-10-23 16:28:21.098   Extracting temporary file: C:\Users\ADMINI~1\AppData\Local\Temp\is-0G0EVXXOKH.tmp\SdkProbe.exe
+2026-10-23 16:28:21.098   Extracting temporary file: C:\Users\ADMINI~1\AppData\Local\Temp\is-0G0EVXXOKH.tmp\Mvs-required-exports.txt
+2026-10-23 16:28:21.099   Extracting temporary file: C:\Users\ADMINI~1\AppData\Local\Temp\is-0G0EVXXOKH.tmp\GPU50-runtime-lock.json
+2026-10-23 16:28:21.100   Extracting temporary file: C:\Users\ADMINI~1\AppData\Local\Temp\is-0G0EVXXOKH.tmp\InstallLifecycle.ps1
+2026-10-23 16:28:21.100   Extracting temporary file: C:\Users\ADMINI~1\AppData\Local\Temp\is-0G0EVXXOKH.tmp\ReleaseFunctions.ps1
+2026-10-23 16:28:37.641   Starting the installation process.
+2026-10-23 16:28:37.643   Setting permissions on directory: \\?\C:\ProgramData\ElectrodeDet
+2026-10-23 16:28:37.662   Setting permissions on directory: \\?\C:\ProgramData\ElectrodeDet\Logs\Launcher
+2026-10-23 16:28:37.664   Setting permissions on directory: \\?\C:\ProgramData\ElectrodeDet\Logs\Installer
+2026-10-23 16:28:37.677   Directory for uninstall files: C:\Program Files\ElectrodeDet
+2026-10-23 16:28:37.677   Will append to existing uninstall log: C:\Program Files\ElectrodeDet\unins000.dat
+2026-10-23 16:28:37.682   -- File entry --
+2026-10-23 16:28:37.682   Dest filename: C:\Program Files\ElectrodeDet\unins000.exe
+2026-10-23 16:28:37.685   Time stamp of our file: 2026-10-23T08:28:20.847Z
+2026-10-23 16:28:37.685   Dest file exists.
+2026-10-23 16:28:37.685   Time stamp of existing file: 2026-10-23T08:25:59.590Z
+2026-10-23 16:28:37.686   Version of our file: 51.1055.0.0
+2026-10-23 16:28:37.687   Version of existing file: 51.1055.0.0
+2026-10-23 16:28:37.687   Installing the file.
+2026-10-23 16:28:37.693   Leaving temporary file in place for now.
+2026-10-23 16:28:37.694   -- File entry --
+2026-10-23 16:28:37.694   Dest filename: \\?\C:\Program Files\ElectrodeDet\Launch.cmd
+2026-10-23 16:28:37.694   Time stamp of our file: 2026-10-20T12:47:24.000Z
+2026-10-23 16:28:37.694   Dest file exists.
+2026-10-23 16:28:37.694   Time stamp of existing file: 2026-10-20T12:47:24.000Z
+2026-10-23 16:28:37.694   Installing the file.
+2026-10-23 16:28:37.695   Successfully installed the file.
+2026-10-23 16:28:37.695   -- File entry --
+2026-10-23 16:28:37.695   Dest filename: \\?\C:\Program Files\ElectrodeDet\Launch.ps1
+2026-10-23 16:28:37.695   Time stamp of our file: 2026-10-23T08:15:44.000Z
+2026-10-23 16:28:37.695   Dest file exists.
+2026-10-23 16:28:37.695   Time stamp of existing file: 2026-10-23T08:15:44.000Z
+2026-10-23 16:28:37.695   Installing the file.
+2026-10-23 16:28:37.695   Successfully installed the file.
+2026-10-23 16:28:37.695   -- File entry --
+2026-10-23 16:28:37.696   Dest filename: \\?\C:\Program Files\ElectrodeDet\payload-manifest.csv
+2026-10-23 16:28:37.696   Time stamp of our file: 2026-10-23T08:24:28.000Z
+2026-10-23 16:28:37.696   Dest file exists.
+2026-10-23 16:28:37.696   Time stamp of existing file: 2026-10-23T08:24:28.000Z
+2026-10-23 16:28:37.696   Installing the file.
+2026-10-23 16:28:37.697   Successfully installed the file.
+2026-10-23 16:28:37.697   -- File entry --
+2026-10-23 16:28:37.697   Dest filename: \\?\C:\Program Files\ElectrodeDet\payload-manifest.sha256
+2026-10-23 16:28:37.697   Time stamp of our file: 2026-10-23T08:24:28.000Z
+2026-10-23 16:28:37.697   Dest file exists.
+2026-10-23 16:28:37.697   Time stamp of existing file: 2026-10-23T08:24:28.000Z
+2026-10-23 16:28:37.697   Installing the file.
+2026-10-23 16:28:37.697   Successfully installed the file.
+2026-10-23 16:28:37.697   -- File entry --
+2026-10-23 16:28:37.697   Dest filename: \\?\C:\Program Files\ElectrodeDet\Release.json
+2026-10-23 16:28:37.698   Time stamp of our file: 2026-10-23T08:24:28.000Z
+2026-10-23 16:28:37.698   Dest file exists.
+2026-10-23 16:28:37.698   Time stamp of existing file: 2026-10-23T08:24:28.000Z
+2026-10-23 16:28:37.698   Installing the file.
+2026-10-23 16:28:37.698   Successfully installed the file.
+2026-10-23 16:28:37.698   -- File entry --
+2026-10-23 16:28:37.698   Dest filename: \\?\C:\Program Files\ElectrodeDet\Verify-Installed.ps1
+2026-10-23 16:28:37.698   Time stamp of our file: 2026-10-23T08:24:28.000Z
+2026-10-23 16:28:37.698   Dest file exists.
+2026-10-23 16:28:37.698   Time stamp of existing file: 2026-10-23T08:24:28.000Z
+2026-10-23 16:28:37.698   Installing the file.
+2026-10-23 16:28:37.699   Successfully installed the file.
+2026-10-23 16:28:37.699   -- File entry --
+2026-10-23 16:28:37.699   Dest filename: \\?\C:\Program Files\ElectrodeDet\安装说明及校验清单.md
+2026-10-23 16:28:37.699   Time stamp of our file: 2026-10-23T08:19:44.000Z
+2026-10-23 16:28:37.699   Dest file exists.
+2026-10-23 16:28:37.699   Time stamp of existing file: 2026-10-23T08:19:44.000Z
+2026-10-23 16:28:37.699   Installing the file.
+2026-10-23 16:28:37.700   Successfully installed the file.
+2026-10-23 16:28:37.700   -- File entry --
+2026-10-23 16:28:37.700   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.Blob.Controls.dll
+2026-10-23 16:28:37.700   Time stamp of our file: 2016-02-05T17:44:06.000Z
+2026-10-23 16:28:37.700   Dest file exists.
+2026-10-23 16:28:37.700   Time stamp of existing file: 2016-02-05T17:44:06.000Z
+2026-10-23 16:28:37.700   Installing the file.
+2026-10-23 16:28:37.703   Successfully installed the file.
+2026-10-23 16:28:37.703   -- File entry --
+2026-10-23 16:28:37.703   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.Blob.dll
+2026-10-23 16:28:37.703   Time stamp of our file: 2016-02-05T17:42:58.000Z
+2026-10-23 16:28:37.703   Dest file exists.
+2026-10-23 16:28:37.703   Time stamp of existing file: 2016-02-05T17:42:58.000Z
+2026-10-23 16:28:37.703   Installing the file.
+2026-10-23 16:28:37.767   Successfully installed the file.
+2026-10-23 16:28:37.767   -- File entry --
+2026-10-23 16:28:37.767   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.CalibFix.Controls.dll
+2026-10-23 16:28:37.767   Time stamp of our file: 2016-02-05T17:43:50.000Z
+2026-10-23 16:28:37.767   Dest file exists.
+2026-10-23 16:28:37.767   Time stamp of existing file: 2016-02-05T17:43:50.000Z
+2026-10-23 16:28:37.767   Installing the file.
+2026-10-23 16:28:37.771   Successfully installed the file.
+2026-10-23 16:28:37.771   -- File entry --
+2026-10-23 16:28:37.771   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.CalibFix.dll
+2026-10-23 16:28:37.771   Time stamp of our file: 2016-02-05T17:21:30.000Z
+2026-10-23 16:28:37.771   Dest file exists.
+2026-10-23 16:28:37.771   Time stamp of existing file: 2016-02-05T17:21:30.000Z
+2026-10-23 16:28:37.771   Installing the file.
+2026-10-23 16:28:37.778   Successfully installed the file.
+2026-10-23 16:28:37.778   -- File entry --
+2026-10-23 16:28:37.778   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.CalibFixPlus.dll
+2026-10-23 16:28:37.779   Time stamp of our file: 2016-02-05T17:37:08.000Z
+2026-10-23 16:28:37.779   Dest file exists.
+2026-10-23 16:28:37.779   Time stamp of existing file: 2016-02-05T17:37:08.000Z
+2026-10-23 16:28:37.779   Installing the file.
+2026-10-23 16:28:37.953   Successfully installed the file.
+2026-10-23 16:28:37.953   -- File entry --
+2026-10-23 16:28:37.953   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.Caliper.Controls.dll
+2026-10-23 16:28:37.954   Time stamp of our file: 2016-02-05T17:45:16.000Z
+2026-10-23 16:28:37.954   Dest file exists.
+2026-10-23 16:28:37.954   Time stamp of existing file: 2016-02-05T17:45:16.000Z
+2026-10-23 16:28:37.954   Installing the file.
+2026-10-23 16:28:37.957   Successfully installed the file.
+2026-10-23 16:28:37.957   -- File entry --
+2026-10-23 16:28:37.958   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.Caliper.dll
+2026-10-23 16:28:37.958   Time stamp of our file: 2016-02-05T17:33:32.000Z
+2026-10-23 16:28:37.958   Dest file exists.
+2026-10-23 16:28:37.958   Time stamp of existing file: 2016-02-05T17:33:32.000Z
+2026-10-23 16:28:37.958   Installing the file.
+2026-10-23 16:28:37.978   Successfully installed the file.
+2026-10-23 16:28:37.978   -- File entry --
+2026-10-23 16:28:37.978   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.Controls.dll
+2026-10-23 16:28:37.978   Time stamp of our file: 2016-02-05T17:18:20.000Z
+2026-10-23 16:28:37.978   Dest file exists.
+2026-10-23 16:28:37.978   Time stamp of existing file: 2016-02-05T17:18:20.000Z
+2026-10-23 16:28:37.978   Installing the file.
+2026-10-23 16:28:38.012   Successfully installed the file.
+2026-10-23 16:28:38.013   -- File entry --
+2026-10-23 16:28:38.013   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.Core.dll
+2026-10-23 16:28:38.013   Time stamp of our file: 2016-02-05T17:10:46.000Z
+2026-10-23 16:28:38.013   Dest file exists.
+2026-10-23 16:28:38.013   Time stamp of existing file: 2016-02-05T17:10:46.000Z
+2026-10-23 16:28:38.013   Installing the file.
+2026-10-23 16:28:38.095   Successfully installed the file.
+2026-10-23 16:28:38.095   -- File entry --
+2026-10-23 16:28:38.095   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.CorePlus.dll
+2026-10-23 16:28:38.095   Time stamp of our file: 2016-02-05T17:13:30.000Z
+2026-10-23 16:28:38.095   Dest file exists.
+2026-10-23 16:28:38.095   Time stamp of existing file: 2016-02-05T17:13:30.000Z
+2026-10-23 16:28:38.095   Installing the file.
+2026-10-23 16:28:38.150   Successfully installed the file.
+2026-10-23 16:28:38.150   -- File entry --
+2026-10-23 16:28:38.151   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.Database.dll
+2026-10-23 16:28:38.151   Time stamp of our file: 2016-02-05T17:14:32.000Z
+2026-10-23 16:28:38.151   Dest file exists.
+2026-10-23 16:28:38.151   Time stamp of existing file: 2016-02-05T17:14:32.000Z
+2026-10-23 16:28:38.151   Installing the file.
+2026-10-23 16:28:38.152   Successfully installed the file.
+2026-10-23 16:28:38.152   -- File entry --
+2026-10-23 16:28:38.152   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.Display.Controls.dll
+2026-10-23 16:28:38.152   Time stamp of our file: 2016-02-05T17:14:14.000Z
+2026-10-23 16:28:38.152   Dest file exists.
+2026-10-23 16:28:38.152   Time stamp of existing file: 2016-02-05T17:14:14.000Z
+2026-10-23 16:28:38.152   Installing the file.
+2026-10-23 16:28:38.154   Successfully installed the file.
+2026-10-23 16:28:38.154   -- File entry --
+2026-10-23 16:28:38.154   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.dll
+2026-10-23 16:28:38.154   Time stamp of our file: 2016-02-05T17:09:10.000Z
+2026-10-23 16:28:38.154   Dest file exists.
+2026-10-23 16:28:38.154   Time stamp of existing file: 2016-02-05T17:09:10.000Z
+2026-10-23 16:28:38.154   Installing the file.
+2026-10-23 16:28:38.159   Successfully installed the file.
+2026-10-23 16:28:38.159   -- File entry --
+2026-10-23 16:28:38.159   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.FG1394DCAM.dll
+2026-10-23 16:28:38.159   Time stamp of our file: 2016-02-05T17:20:08.000Z
+2026-10-23 16:28:38.159   Dest file exists.
+2026-10-23 16:28:38.159   Time stamp of existing file: 2016-02-05T17:20:08.000Z
+2026-10-23 16:28:38.159   Installing the file.
+2026-10-23 16:28:38.165   Successfully installed the file.
+2026-10-23 16:28:38.166   -- File entry --
+2026-10-23 16:28:38.166   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.FG8100.dll
+2026-10-23 16:28:38.166   Time stamp of our file: 2016-02-05T17:19:48.000Z
+2026-10-23 16:28:38.166   Dest file exists.
+2026-10-23 16:28:38.166   Time stamp of existing file: 2016-02-05T17:19:48.000Z
+2026-10-23 16:28:38.166   Installing the file.
+2026-10-23 16:28:38.170   Successfully installed the file.
+2026-10-23 16:28:38.170   -- File entry --
+2026-10-23 16:28:38.170   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.FG8100L.dll
+2026-10-23 16:28:38.170   Time stamp of our file: 2016-02-05T17:19:52.000Z
+2026-10-23 16:28:38.170   Dest file exists.
+2026-10-23 16:28:38.170   Time stamp of existing file: 2016-02-05T17:19:52.000Z
+2026-10-23 16:28:38.170   Installing the file.
+2026-10-23 16:28:38.174   Successfully installed the file.
+2026-10-23 16:28:38.174   -- File entry --
+2026-10-23 16:28:38.174   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.FGGigE.dll
+2026-10-23 16:28:38.174   Time stamp of our file: 2016-02-05T17:15:34.000Z
+2026-10-23 16:28:38.174   Dest file exists.
+2026-10-23 16:28:38.174   Time stamp of existing file: 2016-02-05T17:15:34.000Z
+2026-10-23 16:28:38.174   Installing the file.
+2026-10-23 16:28:38.178   Successfully installed the file.
+2026-10-23 16:28:38.178   -- File entry --
+2026-10-23 16:28:38.178   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.ImageFile.dll
+2026-10-23 16:28:38.178   Time stamp of our file: 2016-02-05T17:15:30.000Z
+2026-10-23 16:28:38.178   Dest file exists.
+2026-10-23 16:28:38.178   Time stamp of existing file: 2016-02-05T17:15:30.000Z
+2026-10-23 16:28:38.178   Installing the file.
+2026-10-23 16:28:38.181   Successfully installed the file.
+2026-10-23 16:28:38.181   -- File entry --
+2026-10-23 16:28:38.181   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.ImageProcessing.dll
+2026-10-23 16:28:38.181   Time stamp of our file: 2016-02-05T17:15:20.000Z
+2026-10-23 16:28:38.181   Dest file exists.
+2026-10-23 16:28:38.181   Time stamp of existing file: 2016-02-05T17:15:20.000Z
+2026-10-23 16:28:38.182   Installing the file.
+2026-10-23 16:28:38.229   Successfully installed the file.
+2026-10-23 16:28:38.229   -- File entry --
+2026-10-23 16:28:38.229   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.Inspection.Controls.dll
+2026-10-23 16:28:38.229   Time stamp of our file: 2016-02-05T17:19:18.000Z
+2026-10-23 16:28:38.229   Dest file exists.
+2026-10-23 16:28:38.229   Time stamp of existing file: 2016-02-05T17:19:18.000Z
+2026-10-23 16:28:38.229   Installing the file.
+2026-10-23 16:28:38.232   Successfully installed the file.
+2026-10-23 16:28:38.232   -- File entry --
+2026-10-23 16:28:38.232   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.Inspection.dll
+2026-10-23 16:28:38.232   Time stamp of our file: 2016-02-05T17:17:48.000Z
+2026-10-23 16:28:38.232   Dest file exists.
+2026-10-23 16:28:38.232   Time stamp of existing file: 2016-02-05T17:17:48.000Z
+2026-10-23 16:28:38.232   Installing the file.
+2026-10-23 16:28:38.234   Successfully installed the file.
+2026-10-23 16:28:38.234   -- File entry --
+2026-10-23 16:28:38.234   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.Interop.Core.dll
+2026-10-23 16:28:38.234   Time stamp of our file: 2016-02-05T16:08:32.000Z
+2026-10-23 16:28:38.234   Dest file exists.
+2026-10-23 16:28:38.234   Time stamp of existing file: 2016-02-05T16:08:32.000Z
+2026-10-23 16:28:38.234   Installing the file.
+2026-10-23 16:28:38.247   Successfully installed the file.
+2026-10-23 16:28:38.247   -- File entry --
+2026-10-23 16:28:38.247   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.Interop.DisplayCtl.dll
+2026-10-23 16:28:38.247   Time stamp of our file: 2026-05-26T06:09:30.000Z
+2026-10-23 16:28:38.247   Dest file exists.
+2026-10-23 16:28:38.247   Time stamp of existing file: 2026-05-26T06:09:30.000Z
+2026-10-23 16:28:38.247   Installing the file.
+2026-10-23 16:28:38.248   Successfully installed the file.
+2026-10-23 16:28:38.248   -- File entry --
+2026-10-23 16:28:38.248   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.PMAlign.Controls.dll
+2026-10-23 16:28:38.248   Time stamp of our file: 2016-02-05T17:43:42.000Z
+2026-10-23 16:28:38.248   Dest file exists.
+2026-10-23 16:28:38.248   Time stamp of existing file: 2016-02-05T17:43:42.000Z
+2026-10-23 16:28:38.248   Installing the file.
+2026-10-23 16:28:38.255   Successfully installed the file.
+2026-10-23 16:28:38.255   -- File entry --
+2026-10-23 16:28:38.255   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.PMAlign.dll
+2026-10-23 16:28:38.255   Time stamp of our file: 2016-02-05T17:34:28.000Z
+2026-10-23 16:28:38.255   Dest file exists.
+2026-10-23 16:28:38.255   Time stamp of existing file: 2016-02-05T17:34:28.000Z
+2026-10-23 16:28:38.255   Installing the file.
+2026-10-23 16:28:38.352   Successfully installed the file.
+2026-10-23 16:28:38.353   -- File entry --
+2026-10-23 16:28:38.353   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.QuickBuild.Controls.dll
+2026-10-23 16:28:38.353   Time stamp of our file: 2016-02-05T17:23:22.000Z
+2026-10-23 16:28:38.353   Dest file exists.
+2026-10-23 16:28:38.353   Time stamp of existing file: 2016-02-05T17:23:22.000Z
+2026-10-23 16:28:38.353   Installing the file.
+2026-10-23 16:28:38.369   Successfully installed the file.
+2026-10-23 16:28:38.369   -- File entry --
+2026-10-23 16:28:38.369   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.QuickBuild.Core.dll
+2026-10-23 16:28:38.369   Time stamp of our file: 2016-02-05T17:19:54.000Z
+2026-10-23 16:28:38.369   Dest file exists.
+2026-10-23 16:28:38.369   Time stamp of existing file: 2016-02-05T17:19:54.000Z
+2026-10-23 16:28:38.369   Installing the file.
+2026-10-23 16:28:38.373   Successfully installed the file.
+2026-10-23 16:28:38.373   -- File entry --
+2026-10-23 16:28:38.373   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.QuickBuild.IO.dll
+2026-10-23 16:28:38.373   Time stamp of our file: 2016-02-05T17:14:40.000Z
+2026-10-23 16:28:38.373   Dest file exists.
+2026-10-23 16:28:38.374   Time stamp of existing file: 2016-02-05T17:14:40.000Z
+2026-10-23 16:28:38.374   Installing the file.
+2026-10-23 16:28:38.376   Successfully installed the file.
+2026-10-23 16:28:38.376   -- File entry --
+2026-10-23 16:28:38.376   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.ResultsAnalysis.dll
+2026-10-23 16:28:38.376   Time stamp of our file: 2016-02-05T17:14:46.000Z
+2026-10-23 16:28:38.376   Dest file exists.
+2026-10-23 16:28:38.376   Time stamp of existing file: 2016-02-05T17:14:46.000Z
+2026-10-23 16:28:38.376   Installing the file.
+2026-10-23 16:28:38.378   Successfully installed the file.
+2026-10-23 16:28:38.378   -- File entry --
+2026-10-23 16:28:38.378   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.ToolGroup.Controls.dll
+2026-10-23 16:28:38.378   Time stamp of our file: 2016-02-05T17:19:38.000Z
+2026-10-23 16:28:38.378   Dest file exists.
+2026-10-23 16:28:38.378   Time stamp of existing file: 2016-02-05T17:19:38.000Z
+2026-10-23 16:28:38.378   Installing the file.
+2026-10-23 16:28:38.382   Successfully installed the file.
+2026-10-23 16:28:38.382   -- File entry --
+2026-10-23 16:28:38.382   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro.ToolGroup.dll
+2026-10-23 16:28:38.382   Time stamp of our file: 2016-02-05T17:14:06.000Z
+2026-10-23 16:28:38.382   Dest file exists.
+2026-10-23 16:28:38.382   Time stamp of existing file: 2016-02-05T17:14:06.000Z
+2026-10-23 16:28:38.382   Installing the file.
+2026-10-23 16:28:38.384   Successfully installed the file.
+2026-10-23 16:28:38.384   -- File entry --
+2026-10-23 16:28:38.384   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro3D.Core.dll
+2026-10-23 16:28:38.384   Time stamp of our file: 2016-02-05T17:12:46.000Z
+2026-10-23 16:28:38.384   Dest file exists.
+2026-10-23 16:28:38.384   Time stamp of existing file: 2016-02-05T17:12:46.000Z
+2026-10-23 16:28:38.384   Installing the file.
+2026-10-23 16:28:38.540   Successfully installed the file.
+2026-10-23 16:28:38.540   -- File entry --
+2026-10-23 16:28:38.540   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro3D.Display.Controls.dll
+2026-10-23 16:28:38.540   Time stamp of our file: 2016-02-05T17:14:24.000Z
+2026-10-23 16:28:38.540   Dest file exists.
+2026-10-23 16:28:38.540   Time stamp of existing file: 2016-02-05T17:14:24.000Z
+2026-10-23 16:28:38.540   Installing the file.
+2026-10-23 16:28:38.542   Successfully installed the file.
+2026-10-23 16:28:38.542   -- File entry --
+2026-10-23 16:28:38.542   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro3D.DisplayImpl.HOOPS.dll
+2026-10-23 16:28:38.542   Time stamp of our file: 2026-05-26T06:09:24.000Z
+2026-10-23 16:28:38.542   Dest file exists.
+2026-10-23 16:28:38.542   Time stamp of existing file: 2026-05-26T06:09:24.000Z
+2026-10-23 16:28:38.542   Installing the file.
+2026-10-23 16:28:38.544   Successfully installed the file.
+2026-10-23 16:28:38.544   -- File entry --
+2026-10-23 16:28:38.544   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro3D.dll
+2026-10-23 16:28:38.544   Time stamp of our file: 2016-02-05T17:17:38.000Z
+2026-10-23 16:28:38.544   Dest file exists.
+2026-10-23 16:28:38.544   Time stamp of existing file: 2016-02-05T17:17:38.000Z
+2026-10-23 16:28:38.544   Installing the file.
+2026-10-23 16:28:38.760   Successfully installed the file.
+2026-10-23 16:28:38.760   -- File entry --
+2026-10-23 16:28:38.760   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Cognex.VisionPro3D.Graphic.dll
+2026-10-23 16:28:38.761   Time stamp of our file: 2016-02-05T17:13:58.000Z
+2026-10-23 16:28:38.761   Dest file exists.
+2026-10-23 16:28:38.761   Time stamp of existing file: 2016-02-05T17:13:58.000Z
+2026-10-23 16:28:38.761   Installing the file.
+2026-10-23 16:28:38.780   Successfully installed the file.
+2026-10-23 16:28:38.780   -- File entry --
+2026-10-23 16:28:38.780   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\common.dll
+2026-10-23 16:28:38.780   Time stamp of our file: 2026-10-07T07:49:06.000Z
+2026-10-23 16:28:38.780   Dest file exists.
+2026-10-23 16:28:38.780   Time stamp of existing file: 2026-10-07T07:49:06.000Z
+2026-10-23 16:28:38.780   Installing the file.
+2026-10-23 16:28:38.798   Successfully installed the file.
+2026-10-23 16:28:38.798   -- File entry --
+2026-10-23 16:28:38.798   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\CommonCls.dll
+2026-10-23 16:28:38.798   Time stamp of our file: 2026-10-23T08:09:54.000Z
+2026-10-23 16:28:38.798   Dest file exists.
+2026-10-23 16:28:38.799   Time stamp of existing file: 2026-10-23T08:09:54.000Z
+2026-10-23 16:28:38.799   Installing the file.
+2026-10-23 16:28:38.802   Successfully installed the file.
+2026-10-23 16:28:38.802   -- File entry --
+2026-10-23 16:28:38.802   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\DeploymentProbe.exe
+2026-10-23 16:28:38.802   Time stamp of our file: 2026-10-23T08:17:02.000Z
+2026-10-23 16:28:38.802   Dest file exists.
+2026-10-23 16:28:38.802   Time stamp of existing file: 2026-10-23T08:17:02.000Z
+2026-10-23 16:28:38.802   Installing the file.
+2026-10-23 16:28:38.803   Successfully installed the file.
+2026-10-23 16:28:38.803   -- File entry --
+2026-10-23 16:28:38.803   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\DeploymentProbe.exe.config
+2026-10-23 16:28:38.803   Time stamp of our file: 2026-09-16T13:24:08.000Z
+2026-10-23 16:28:38.803   Dest file exists.
+2026-10-23 16:28:38.803   Time stamp of existing file: 2026-09-16T13:24:08.000Z
+2026-10-23 16:28:38.803   Installing the file.
+2026-10-23 16:28:38.804   Successfully installed the file.
+2026-10-23 16:28:38.804   -- File entry --
+2026-10-23 16:28:38.804   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\halcondotnet.dll
+2026-10-23 16:28:38.804   Time stamp of our file: 2014-11-14T18:27:58.000Z
+2026-10-23 16:28:38.804   Dest file exists.
+2026-10-23 16:28:38.804   Time stamp of existing file: 2014-11-14T18:27:58.000Z
+2026-10-23 16:28:38.804   Installing the file.
+2026-10-23 16:28:38.817   Successfully installed the file.
+2026-10-23 16:28:38.817   -- File entry --
+2026-10-23 16:28:38.817   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\HelixToolkit.Wpf.dll
+2026-10-23 16:28:38.818   Time stamp of our file: 2026-05-26T06:09:30.000Z
+2026-10-23 16:28:38.818   Dest file exists.
+2026-10-23 16:28:38.818   Time stamp of existing file: 2026-05-26T06:09:30.000Z
+2026-10-23 16:28:38.818   Installing the file.
+2026-10-23 16:28:38.826   Successfully installed the file.
+2026-10-23 16:28:38.826   -- File entry --
+2026-10-23 16:28:38.826   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\hics2120_cs12.dll
+2026-10-23 16:28:38.826   Time stamp of our file: 2026-05-26T06:09:24.000Z
+2026-10-23 16:28:38.826   Dest file exists.
+2026-10-23 16:28:38.826   Time stamp of existing file: 2026-05-26T06:09:24.000Z
+2026-10-23 16:28:38.826   Installing the file.
+2026-10-23 16:28:38.829   Successfully installed the file.
+2026-10-23 16:28:38.829   -- File entry --
+2026-10-23 16:28:38.829   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\hoops2120_cs12.dll
+2026-10-23 16:28:38.829   Time stamp of our file: 2026-05-26T06:09:24.000Z
+2026-10-23 16:28:38.829   Dest file exists.
+2026-10-23 16:28:38.829   Time stamp of existing file: 2026-05-26T06:09:24.000Z
+2026-10-23 16:28:38.829   Installing the file.
+2026-10-23 16:28:38.832   Successfully installed the file.
+2026-10-23 16:28:38.832   -- File entry --
+2026-10-23 16:28:38.832   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\hoops_mvo2120_cs12.dll
+2026-10-23 16:28:38.833   Time stamp of our file: 2026-05-26T06:09:24.000Z
+2026-10-23 16:28:38.833   Dest file exists.
+2026-10-23 16:28:38.833   Time stamp of existing file: 2026-05-26T06:09:24.000Z
+2026-10-23 16:28:38.833   Installing the file.
+2026-10-23 16:28:38.851   Successfully installed the file.
+2026-10-23 16:28:38.851   -- File entry --
+2026-10-23 16:28:38.851   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\hoops_stream2120_cs12.dll
+2026-10-23 16:28:38.851   Time stamp of our file: 2026-05-26T06:09:24.000Z
+2026-10-23 16:28:38.851   Dest file exists.
+2026-10-23 16:28:38.852   Time stamp of existing file: 2026-05-26T06:09:24.000Z
+2026-10-23 16:28:38.852   Installing the file.
+2026-10-23 16:28:38.864   Successfully installed the file.
+2026-10-23 16:28:38.864   -- File entry --
+2026-10-23 16:28:38.865   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\libiomp5md.dll
+2026-10-23 16:28:38.865   Time stamp of our file: 2026-10-07T07:49:06.000Z
+2026-10-23 16:28:38.865   Dest file exists.
+2026-10-23 16:28:38.865   Time stamp of existing file: 2026-10-07T07:49:06.000Z
+2026-10-23 16:28:38.865   Installing the file.
+2026-10-23 16:28:38.891   Successfully installed the file.
+2026-10-23 16:28:38.891   -- File entry --
+2026-10-23 16:28:38.891   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\mkldnn.dll
+2026-10-23 16:28:38.891   Time stamp of our file: 2026-10-07T07:49:06.000Z
+2026-10-23 16:28:38.891   Dest file exists.
+2026-10-23 16:28:38.891   Time stamp of existing file: 2026-10-07T07:49:06.000Z
+2026-10-23 16:28:38.891   Installing the file.
+2026-10-23 16:28:39.303   Successfully installed the file.
+2026-10-23 16:28:39.303   -- File entry --
+2026-10-23 16:28:39.303   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\mklml.dll
+2026-10-23 16:28:39.303   Time stamp of our file: 2026-10-07T07:49:06.000Z
+2026-10-23 16:28:39.303   Dest file exists.
+2026-10-23 16:28:39.303   Time stamp of existing file: 2026-10-07T07:49:06.000Z
+2026-10-23 16:28:39.303   Installing the file.
+2026-10-23 16:28:40.348   Successfully installed the file.
+2026-10-23 16:28:40.348   -- File entry --
+2026-10-23 16:28:40.348   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\model_infer.dll
+2026-10-23 16:28:40.348   Time stamp of our file: 2026-10-07T08:37:36.000Z
+2026-10-23 16:28:40.348   Dest file exists.
+2026-10-23 16:28:40.348   Time stamp of existing file: 2026-10-07T08:37:36.000Z
+2026-10-23 16:28:40.348   Installing the file.
+2026-10-23 16:28:40.357   Successfully installed the file.
+2026-10-23 16:28:40.357   -- File entry --
+2026-10-23 16:28:40.357   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\MvCameraControl.Net.dll
+2026-10-23 16:28:40.357   Time stamp of our file: 2020-11-24T06:25:56.000Z
+2026-10-23 16:28:40.357   Dest file exists.
+2026-10-23 16:28:40.357   Time stamp of existing file: 2020-11-24T06:25:56.000Z
+2026-10-23 16:28:40.357   Installing the file.
+2026-10-23 16:28:40.359   Successfully installed the file.
+2026-10-23 16:28:40.359   -- File entry --
+2026-10-23 16:28:40.359   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Newtonsoft.Json.dll
+2026-10-23 16:28:40.359   Time stamp of our file: 2023-03-07T23:09:56.000Z
+2026-10-23 16:28:40.359   Dest file exists.
+2026-10-23 16:28:40.359   Time stamp of existing file: 2023-03-07T23:09:56.000Z
+2026-10-23 16:28:40.359   Installing the file.
+2026-10-23 16:28:40.370   Successfully installed the file.
+2026-10-23 16:28:40.370   -- File entry --
+2026-10-23 16:28:40.370   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\NullMark_00.xml
+2026-10-23 16:28:40.370   Time stamp of our file: 2025-12-27T07:01:18.000Z
+2026-10-23 16:28:40.370   Dest file exists.
+2026-10-23 16:28:40.370   Time stamp of existing file: 2025-12-27T07:01:18.000Z
+2026-10-23 16:28:40.370   Installing the file.
+2026-10-23 16:28:40.371   Successfully installed the file.
+2026-10-23 16:28:40.371   -- File entry --
+2026-10-23 16:28:40.371   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\OpenCvSharp.dll
+2026-10-23 16:28:40.371   Time stamp of our file: 2023-01-15T09:45:22.000Z
+2026-10-23 16:28:40.371   Dest file exists.
+2026-10-23 16:28:40.371   Time stamp of existing file: 2023-01-15T09:45:22.000Z
+2026-10-23 16:28:40.371   Installing the file.
+2026-10-23 16:28:40.384   Successfully installed the file.
+2026-10-23 16:28:40.384   -- File entry --
+2026-10-23 16:28:40.384   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\OpenCvSharp.Extensions.dll
+2026-10-23 16:28:40.384   Time stamp of our file: 2021-06-23T21:24:32.000Z
+2026-10-23 16:28:40.384   Dest file exists.
+2026-10-23 16:28:40.384   Time stamp of existing file: 2021-06-23T21:24:32.000Z
+2026-10-23 16:28:40.384   Installing the file.
+2026-10-23 16:28:40.385   Successfully installed the file.
+2026-10-23 16:28:40.385   -- File entry --
+2026-10-23 16:28:40.385   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\paddle_inference_c.dll
+2026-10-23 16:28:40.385   Time stamp of our file: 2026-10-07T07:49:08.000Z
+2026-10-23 16:28:40.385   Dest file exists.
+2026-10-23 16:28:40.386   Time stamp of existing file: 2026-10-07T07:49:08.000Z
+2026-10-23 16:28:40.386   Installing the file.
+2026-10-23 16:28:41.429   Successfully installed the file.
+2026-10-23 16:28:41.429   -- File entry --
+2026-10-23 16:28:41.429   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\phi.dll
+2026-10-23 16:28:41.429   Time stamp of our file: 2026-10-07T07:49:06.000Z
+2026-10-23 16:28:41.429   Dest file exists.
+2026-10-23 16:28:41.429   Time stamp of existing file: 2026-10-07T07:49:06.000Z
+2026-10-23 16:28:41.429   Installing the file.
+2026-10-23 16:28:48.062   Successfully installed the file.
+2026-10-23 16:28:48.062   -- File entry --
+2026-10-23 16:28:48.062   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\PipeChanel.dll
+2026-10-23 16:28:48.062   Time stamp of our file: 2026-10-23T08:09:58.000Z
+2026-10-23 16:28:48.062   Dest file exists.
+2026-10-23 16:28:48.062   Time stamp of existing file: 2026-10-23T08:09:58.000Z
+2026-10-23 16:28:48.062   Installing the file.
+2026-10-23 16:28:48.063   Successfully installed the file.
+2026-10-23 16:28:48.063   -- File entry --
+2026-10-23 16:28:48.063   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\QWhale.Common.dll
+2026-10-23 16:28:48.063   Time stamp of our file: 2026-05-26T06:09:30.000Z
+2026-10-23 16:28:48.063   Dest file exists.
+2026-10-23 16:28:48.063   Time stamp of existing file: 2026-05-26T06:09:30.000Z
+2026-10-23 16:28:48.063   Installing the file.
+2026-10-23 16:28:48.067   Successfully installed the file.
+2026-10-23 16:28:48.067   -- File entry --
+2026-10-23 16:28:48.067   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\QWhale.Editor.dll
+2026-10-23 16:28:48.068   Time stamp of our file: 2026-05-26T06:09:30.000Z
+2026-10-23 16:28:48.068   Dest file exists.
+2026-10-23 16:28:48.068   Time stamp of existing file: 2026-05-26T06:09:30.000Z
+2026-10-23 16:28:48.068   Installing the file.
+2026-10-23 16:28:48.085   Successfully installed the file.
+2026-10-23 16:28:48.085   -- File entry --
+2026-10-23 16:28:48.085   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\QWhale.Syntax.dll
+2026-10-23 16:28:48.086   Time stamp of our file: 2026-05-26T06:09:30.000Z
+2026-10-23 16:28:48.086   Dest file exists.
+2026-10-23 16:28:48.086   Time stamp of existing file: 2026-05-26T06:09:30.000Z
+2026-10-23 16:28:48.086   Installing the file.
+2026-10-23 16:28:48.092   Successfully installed the file.
+2026-10-23 16:28:48.092   -- File entry --
+2026-10-23 16:28:48.092   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\QWhale.Syntax.Parsers.dll
+2026-10-23 16:28:48.092   Time stamp of our file: 2026-05-26T06:09:30.000Z
+2026-10-23 16:28:48.092   Dest file exists.
+2026-10-23 16:28:48.092   Time stamp of existing file: 2026-05-26T06:09:30.000Z
+2026-10-23 16:28:48.092   Installing the file.
+2026-10-23 16:28:48.101   Successfully installed the file.
+2026-10-23 16:28:48.101   -- File entry --
+2026-10-23 16:28:48.101   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\stdole.dll
+2026-10-23 16:28:48.101   Time stamp of our file: 2002-02-01T11:02:02.000Z
+2026-10-23 16:28:48.101   Dest file exists.
+2026-10-23 16:28:48.101   Time stamp of existing file: 2002-02-01T11:02:02.000Z
+2026-10-23 16:28:48.101   Installing the file.
+2026-10-23 16:28:48.102   Successfully installed the file.
+2026-10-23 16:28:48.102   -- File entry --
+2026-10-23 16:28:48.102   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\System.Buffers.dll
+2026-10-23 16:28:48.103   Time stamp of our file: 2020-02-19T10:05:18.000Z
+2026-10-23 16:28:48.103   Dest file exists.
+2026-10-23 16:28:48.103   Time stamp of existing file: 2020-02-19T10:05:18.000Z
+2026-10-23 16:28:48.103   Installing the file.
+2026-10-23 16:28:48.104   Successfully installed the file.
+2026-10-23 16:28:48.104   -- File entry --
+2026-10-23 16:28:48.104   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\System.Memory.dll
+2026-10-23 16:28:48.104   Time stamp of our file: 2022-05-08T03:31:02.000Z
+2026-10-23 16:28:48.104   Dest file exists.
+2026-10-23 16:28:48.104   Time stamp of existing file: 2022-05-08T03:31:02.000Z
+2026-10-23 16:28:48.104   Installing the file.
+2026-10-23 16:28:48.108   Successfully installed the file.
+2026-10-23 16:28:48.108   -- File entry --
+2026-10-23 16:28:48.108   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\System.Numerics.Vectors.dll
+2026-10-23 16:28:48.108   Time stamp of our file: 2018-05-15T13:29:44.000Z
+2026-10-23 16:28:48.108   Dest file exists.
+2026-10-23 16:28:48.108   Time stamp of existing file: 2018-05-15T13:29:44.000Z
+2026-10-23 16:28:48.108   Installing the file.
+2026-10-23 16:28:48.110   Successfully installed the file.
+2026-10-23 16:28:48.110   -- File entry --
+2026-10-23 16:28:48.110   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\System.Resources.Extensions.dll
+2026-10-23 16:28:48.111   Time stamp of our file: 2026-08-04T07:39:30.000Z
+2026-10-23 16:28:48.111   Dest file exists.
+2026-10-23 16:28:48.111   Time stamp of existing file: 2026-08-04T07:39:30.000Z
+2026-10-23 16:28:48.111   Installing the file.
+2026-10-23 16:28:48.114   Successfully installed the file.
+2026-10-23 16:28:48.114   -- File entry --
+2026-10-23 16:28:48.114   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\System.Runtime.CompilerServices.Unsafe.dll
+2026-10-23 16:28:48.114   Time stamp of our file: 2021-10-22T23:40:18.000Z
+2026-10-23 16:28:48.114   Dest file exists.
+2026-10-23 16:28:48.114   Time stamp of existing file: 2021-10-22T23:40:18.000Z
+2026-10-23 16:28:48.114   Installing the file.
+2026-10-23 16:28:48.115   Successfully installed the file.
+2026-10-23 16:28:48.115   -- File entry --
+2026-10-23 16:28:48.115   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\xbVP_Control.dll
+2026-10-23 16:28:48.115   Time stamp of our file: 2026-10-23T08:09:56.000Z
+2026-10-23 16:28:48.115   Dest file exists.
+2026-10-23 16:28:48.115   Time stamp of existing file: 2026-10-23T08:09:56.000Z
+2026-10-23 16:28:48.115   Installing the file.
+2026-10-23 16:28:48.118   Successfully installed the file.
+2026-10-23 16:28:48.118   -- File entry --
+2026-10-23 16:28:48.119   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\电极帽缺陷检测.exe
+2026-10-23 16:28:48.119   Time stamp of our file: 2026-10-23T08:09:58.000Z
+2026-10-23 16:28:48.119   Dest file exists.
+2026-10-23 16:28:48.119   Time stamp of existing file: 2026-10-23T08:09:58.000Z
+2026-10-23 16:28:48.119   Installing the file.
+2026-10-23 16:28:48.175   Successfully installed the file.
+2026-10-23 16:28:48.175   -- File entry --
+2026-10-23 16:28:48.176   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\电极帽缺陷检测.exe.config
+2026-10-23 16:28:48.176   Time stamp of our file: 2026-09-16T13:24:08.000Z
+2026-10-23 16:28:48.176   Dest file exists.
+2026-10-23 16:28:48.176   Time stamp of existing file: 2026-09-16T13:24:08.000Z
+2026-10-23 16:28:48.176   Installing the file.
+2026-10-23 16:28:48.177   Successfully installed the file.
+2026-10-23 16:28:48.177   -- File entry --
+2026-10-23 16:28:48.177   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Assets\Deployment\InitialParameters.json
+2026-10-23 16:28:48.177   Time stamp of our file: 2026-10-23T08:15:44.000Z
+2026-10-23 16:28:48.177   Dest file exists.
+2026-10-23 16:28:48.177   Time stamp of existing file: 2026-10-23T08:15:44.000Z
+2026-10-23 16:28:48.177   Installing the file.
+2026-10-23 16:28:48.178   Successfully installed the file.
+2026-10-23 16:28:48.178   -- File entry --
+2026-10-23 16:28:48.178   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Assets\Models\Default\inference_model\.success
+2026-10-23 16:28:48.178   Time stamp of our file: 2026-07-08T02:42:00.000Z
+2026-10-23 16:28:48.178   Dest file exists.
+2026-10-23 16:28:48.178   Time stamp of existing file: 2026-07-08T02:42:00.000Z
+2026-10-23 16:28:48.178   Installing the file.
+2026-10-23 16:28:48.179   Successfully installed the file.
+2026-10-23 16:28:48.179   -- File entry --
+2026-10-23 16:28:48.179   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Assets\Models\Default\inference_model\model.pdiparams
+2026-10-23 16:28:48.179   Time stamp of our file: 2026-07-08T02:42:00.000Z
+2026-10-23 16:28:48.179   Dest file exists.
+2026-10-23 16:28:48.179   Time stamp of existing file: 2026-07-08T02:42:00.000Z
+2026-10-23 16:28:48.179   Installing the file.
+2026-10-23 16:28:56.011   Successfully installed the file.
+2026-10-23 16:28:56.011   -- File entry --
+2026-10-23 16:28:56.011   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Assets\Models\Default\inference_model\model.pdiparams.info
+2026-10-23 16:28:56.011   Time stamp of our file: 2026-07-08T02:42:00.000Z
+2026-10-23 16:28:56.011   Dest file exists.
+2026-10-23 16:28:56.011   Time stamp of existing file: 2026-07-08T02:42:00.000Z
+2026-10-23 16:28:56.011   Installing the file.
+2026-10-23 16:28:56.012   Successfully installed the file.
+2026-10-23 16:28:56.012   -- File entry --
+2026-10-23 16:28:56.012   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Assets\Models\Default\inference_model\model.pdmodel
+2026-10-23 16:28:56.012   Time stamp of our file: 2026-07-08T02:41:58.000Z
+2026-10-23 16:28:56.012   Dest file exists.
+2026-10-23 16:28:56.012   Time stamp of existing file: 2026-07-08T02:41:58.000Z
+2026-10-23 16:28:56.013   Installing the file.
+2026-10-23 16:28:56.033   Successfully installed the file.
+2026-10-23 16:28:56.033   -- File entry --
+2026-10-23 16:28:56.033   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Assets\Models\Default\inference_model\model.yml
+2026-10-23 16:28:56.033   Time stamp of our file: 2026-07-08T02:42:00.000Z
+2026-10-23 16:28:56.033   Dest file exists.
+2026-10-23 16:28:56.033   Time stamp of existing file: 2026-07-08T02:42:00.000Z
+2026-10-23 16:28:56.033   Installing the file.
+2026-10-23 16:28:56.033   Successfully installed the file.
+2026-10-23 16:28:56.033   -- File entry --
+2026-10-23 16:28:56.034   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Assets\Models\Default\inference_model\pipeline.yml
+2026-10-23 16:28:56.034   Time stamp of our file: 2026-07-08T02:42:00.000Z
+2026-10-23 16:28:56.034   Dest file exists.
+2026-10-23 16:28:56.034   Time stamp of existing file: 2026-07-08T02:42:00.000Z
+2026-10-23 16:28:56.034   Installing the file.
+2026-10-23 16:28:56.034   Successfully installed the file.
+2026-10-23 16:28:56.034   -- File entry --
+2026-10-23 16:28:56.034   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\Assets\Models\Default\inference_model\predefined_classes.txt
+2026-10-23 16:28:56.034   Time stamp of our file: 2026-07-08T04:38:14.000Z
+2026-10-23 16:28:56.034   Dest file exists.
+2026-10-23 16:28:56.034   Time stamp of existing file: 2026-07-08T04:38:14.000Z
+2026-10-23 16:28:56.034   Installing the file.
+2026-10-23 16:28:56.035   Successfully installed the file.
+2026-10-23 16:28:56.035   -- File entry --
+2026-10-23 16:28:56.035   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\dll\x64\OpenCvSharpExtern.dll
+2026-10-23 16:28:56.035   Time stamp of our file: 2023-01-15T09:44:42.000Z
+2026-10-23 16:28:56.035   Dest file exists.
+2026-10-23 16:28:56.035   Time stamp of existing file: 2023-01-15T09:44:42.000Z
+2026-10-23 16:28:56.035   Installing the file.
+2026-10-23 16:28:56.805   Successfully installed the file.
+2026-10-23 16:28:56.806   -- File entry --
+2026-10-23 16:28:56.806   Dest filename: \\?\C:\Program Files\ElectrodeDet\App\VPP\LD.vpp
+2026-10-23 16:28:56.806   Time stamp of our file: 2026-10-22T13:31:40.000Z
+2026-10-23 16:28:56.806   Dest file exists.
+2026-10-23 16:28:56.806   Time stamp of existing file: 2026-10-22T13:31:40.000Z
+2026-10-23 16:28:56.806   Installing the file.
+2026-10-23 16:28:59.112   Successfully installed the file.
+2026-10-23 16:28:59.112   -- File entry --
+2026-10-23 16:28:59.112   Dest filename: \\?\C:\Program Files\ElectrodeDet\Diagnostics\GpuProbe.exe
+2026-10-23 16:28:59.112   Time stamp of our file: 2026-10-20T10:30:36.000Z
+2026-10-23 16:28:59.112   Dest file exists.
+2026-10-23 16:28:59.112   Time stamp of existing file: 2026-10-20T10:30:36.000Z
+2026-10-23 16:28:59.112   Installing the file.
+2026-10-23 16:28:59.113   Successfully installed the file.
+2026-10-23 16:28:59.113   -- File entry --
+2026-10-23 16:28:59.113   Dest filename: \\?\C:\Program Files\ElectrodeDet\Maintenance\Apply-Update.ps1
+2026-10-23 16:28:59.113   Time stamp of our file: 2026-10-21T14:35:10.000Z
+2026-10-23 16:28:59.113   Dest file exists.
+2026-10-23 16:28:59.113   Time stamp of existing file: 2026-10-21T14:35:10.000Z
+2026-10-23 16:28:59.113   Installing the file.
+2026-10-23 16:28:59.114   Successfully installed the file.
+2026-10-23 16:28:59.114   -- File entry --
+2026-10-23 16:28:59.114   Dest filename: \\?\C:\Program Files\ElectrodeDet\Maintenance\Collect-Logs.ps1
+2026-10-23 16:28:59.114   Time stamp of our file: 2026-10-23T08:20:36.000Z
+2026-10-23 16:28:59.114   Dest file exists.
+2026-10-23 16:28:59.114   Time stamp of existing file: 2026-10-23T08:20:36.000Z
+2026-10-23 16:28:59.114   Installing the file.
+2026-10-23 16:28:59.115   Successfully installed the file.
+2026-10-23 16:28:59.115   -- File entry --
+2026-10-23 16:28:59.115   Dest filename: \\?\C:\Program Files\ElectrodeDet\Maintenance\InstallLifecycle.ps1
+2026-10-23 16:28:59.115   Time stamp of our file: 2026-10-23T08:24:22.000Z
+2026-10-23 16:28:59.115   Dest file exists.
+2026-10-23 16:28:59.115   Time stamp of existing file: 2026-10-23T08:24:22.000Z
+2026-10-23 16:28:59.115   Installing the file.
+2026-10-23 16:28:59.116   Successfully installed the file.
+2026-10-23 16:28:59.116   -- File entry --
+2026-10-23 16:28:59.116   Dest filename: \\?\C:\Program Files\ElectrodeDet\Maintenance\ReleaseFunctions.ps1
+2026-10-23 16:28:59.116   Time stamp of our file: 2026-10-21T14:35:10.000Z
+2026-10-23 16:28:59.116   Dest file exists.
+2026-10-23 16:28:59.116   Time stamp of existing file: 2026-10-21T14:35:10.000Z
+2026-10-23 16:28:59.116   Installing the file.
+2026-10-23 16:28:59.117   Successfully installed the file.
+2026-10-23 16:28:59.117   -- File entry --
+2026-10-23 16:28:59.117   Dest filename: \\?\C:\Program Files\ElectrodeDet\Maintenance\Remove-ManagedFiles.ps1
+2026-10-23 16:28:59.117   Time stamp of our file: 2026-10-21T14:35:10.000Z
+2026-10-23 16:28:59.117   Dest file exists.
+2026-10-23 16:28:59.117   Time stamp of existing file: 2026-10-21T14:35:10.000Z
+2026-10-23 16:28:59.117   Installing the file.
+2026-10-23 16:29:14.541   Successfully installed the file.
+2026-10-23 16:29:14.542   -- File entry --
+2026-10-23 16:29:14.542   Dest filename: \\?\C:\Program Files\ElectrodeDet\Maintenance\UiRemovalAudit.json
+2026-10-23 16:29:14.542   Time stamp of our file: 2026-10-22T04:43:20.000Z
+2026-10-23 16:29:14.542   Dest file exists.
+2026-10-23 16:29:14.542   Time stamp of existing file: 2026-10-22T04:43:20.000Z
+2026-10-23 16:29:14.542   Installing the file.
+2026-10-23 16:29:14.543   Successfully installed the file.
+2026-10-23 16:29:14.543   -- File entry --
+2026-10-23 16:29:14.543   Dest filename: \\?\C:\Program Files\ElectrodeDet\Prerequisites\Configure-Runtime.ps1
+2026-10-23 16:29:14.543   Time stamp of our file: 2026-10-23T08:15:44.000Z
+2026-10-23 16:29:14.543   Dest file exists.
+2026-10-23 16:29:14.543   Time stamp of existing file: 2026-10-23T08:15:44.000Z
+2026-10-23 16:29:14.543   Installing the file.
+2026-10-23 16:29:14.543   Successfully installed the file.
+2026-10-23 16:29:14.544   -- File entry --
+2026-10-23 16:29:14.544   Dest filename: \\?\C:\Program Files\ElectrodeDet\Prerequisites\GPU50-runtime-lock.json
+2026-10-23 16:29:14.544   Time stamp of our file: 2026-10-23T08:24:28.000Z
+2026-10-23 16:29:14.544   Dest file exists.
+2026-10-23 16:29:14.544   Time stamp of existing file: 2026-10-23T08:24:28.000Z
+2026-10-23 16:29:14.544   Installing the file.
+2026-10-23 16:29:14.545   Successfully installed the file.
+2026-10-23 16:29:14.545   -- File entry --
+2026-10-23 16:29:14.545   Dest filename: \\?\C:\Program Files\ElectrodeDet\Prerequisites\Mvs-required-exports.txt
+2026-10-23 16:29:14.545   Time stamp of our file: 2026-10-21T14:09:50.000Z
+2026-10-23 16:29:14.545   Dest file exists.
+2026-10-23 16:29:14.545   Time stamp of existing file: 2026-10-21T14:09:50.000Z
+2026-10-23 16:29:14.545   Installing the file.
+2026-10-23 16:29:14.545   Successfully installed the file.
+2026-10-23 16:29:14.545   -- File entry --
+2026-10-23 16:29:14.546   Dest filename: \\?\C:\Program Files\ElectrodeDet\Prerequisites\RuntimeDetection.ps1
+2026-10-23 16:29:14.546   Time stamp of our file: 2026-10-23T08:15:44.000Z
+2026-10-23 16:29:14.546   Dest file exists.
+2026-10-23 16:29:14.546   Time stamp of existing file: 2026-10-23T08:15:44.000Z
+2026-10-23 16:29:14.546   Installing the file.
+2026-10-23 16:29:14.546   Successfully installed the file.
+2026-10-23 16:29:14.546   -- File entry --
+2026-10-23 16:29:14.546   Dest filename: \\?\C:\Program Files\ElectrodeDet\Prerequisites\RuntimeSupport.ps1
+2026-10-23 16:29:14.546   Time stamp of our file: 2026-10-23T08:15:44.000Z
+2026-10-23 16:29:14.546   Dest file exists.
+2026-10-23 16:29:14.546   Time stamp of existing file: 2026-10-23T08:15:44.000Z
+2026-10-23 16:29:14.546   Installing the file.
+2026-10-23 16:29:14.547   Successfully installed the file.
+2026-10-23 16:29:14.547   -- File entry --
+2026-10-23 16:29:14.547   Dest filename: \\?\C:\Program Files\ElectrodeDet\Prerequisites\SdkProbe.exe
+2026-10-23 16:29:14.547   Time stamp of our file: 2026-10-21T14:09:50.000Z
+2026-10-23 16:29:14.547   Dest file exists.
+2026-10-23 16:29:14.547   Time stamp of existing file: 2026-10-21T14:09:50.000Z
+2026-10-23 16:29:14.547   Installing the file.
+2026-10-23 16:29:14.548   Successfully installed the file.
+2026-10-23 16:29:14.548   -- Icon entry --
+2026-10-23 16:29:14.548   Dest filename: C:\ProgramData\Microsoft\Windows\Start Menu\Programs\电极帽缺陷检测\电极帽缺陷检测.lnk
+2026-10-23 16:29:14.549   Creating the icon.
+2026-10-23 16:29:14.652   Successfully created the icon.
+2026-10-23 16:29:14.657   Saving uninstall information.
+2026-10-23 16:29:14.657   Renaming uninstaller.
+2026-10-23 16:29:14.658   Deleting uninstall key left over from previous administrative 64-bit install.
+2026-10-23 16:29:14.659   Creating new uninstall key: HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Uninstall\{E38CA144-9F6A-4980-BB09-AC7CB6FB3030}_is1
+2026-10-23 16:29:14.659   Writing uninstall key values.
+2026-10-23 16:29:14.668   Detected previous non administrative install? No
+2026-10-23 16:29:14.668   Detected previous administrative 32-bit install? No
+2026-10-23 16:29:14.693   Installation process succeeded.
+2026-10-23 16:29:48.249   Need to restart Windows? No
+2026-10-23 16:29:48.253   Deinitializing Setup.
+2026-10-23 16:29:48.258   Log closed.

@@ -1,0 +1,196 @@
+2026-10-19 19:40:02.426 | 计算机已授权 | 执行正常 |  | status=0 | user=
+2026-10-19 19:40:02.427 | 身份验证 | 执行正常 | 0 | status=0 | user=
+2026-10-19 19:40:06.034 | 加载深度学习模型 | 执行正常 |  | status=0 | user=
+2026-10-19 19:40:30.959 | 初始化相机 | 执行正常 |  | status=0 | user=
+2026-10-19 19:40:33.119 | 启动推理预热 | 执行正常 |  | status=0 | user=
+2026-10-19 19:40:33.151 | 串口2(COM5)打开成功 | 执行正常 |  | status=0 | user=
+2026-10-19 19:40:33.196 | 串口4(COM4)打开成功 | 执行正常 |  | status=0 | user=
+2026-10-19 19:40:33.260 | [Light] | 执行正常 | job=0 controllerSlot=2 port=COM5 channel=INIT values=[55,55,55,55] | status=0 | user=
+2026-10-19 19:40:33.299 | 启动相机采集-Cam0 | 执行正常 | cameraIndex=0, serial=U3V: Hikrobot MV-CU060-10UC DA8696075, StartGrabbing SDK=0x00000000 | status=0 | user=
+2026-10-19 19:40:33.313 | 启动相机采集-Cam1 | 执行正常 | cameraIndex=1, serial=U3V: Hikrobot MV-CU060-10UC DA8696070, StartGrabbing SDK=0x00000000 | status=0 | user=
+2026-10-19 19:40:40.945 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070: Preview线程已启动，ThreadId=39，等待首帧 | status=2 | user=
+2026-10-19 19:40:40.945 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070, ThreadId=39: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7 | status=2 | user=
+2026-10-19 19:40:40.945 | 实时预览-工位1/相机2 | 执行正常 | 目标工位的Preview线程已启动，等待逐路首帧确认 | status=0 | user=
+2026-10-19 19:40:40.947 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070, ThreadId=39: 预览首帧取帧成功时间=2026-10-19 19:40:40.946 | status=2 | user=
+2026-10-19 19:40:40.964 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8 | status=0 | user=
+2026-10-19 19:40:43.079 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070, ThreadId=39: 预览线程退出 reason=停止请求, firstFrame=2026-10-19 19:40:40.946, successfulFrames=67, subsequentFrames=66, displayedFrames=67, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-19 19:40:43.071, lastDisplay=2026-10-19 19:40:43.078 | status=2 | user=
+2026-10-19 19:40:43.119 | 关闭图像预览 | 执行正常 |  | status=0 | user=
+2026-10-19 19:40:45.670 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070: Preview线程已启动，ThreadId=40，等待首帧 | status=2 | user=
+2026-10-19 19:40:45.673 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070, ThreadId=40: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7 | status=2 | user=
+2026-10-19 19:40:45.673 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070, ThreadId=40: 预览首帧取帧成功时间=2026-10-19 19:40:45.673 | status=2 | user=
+2026-10-19 19:40:45.682 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075: Preview线程已启动，ThreadId=41，等待首帧 | status=2 | user=
+2026-10-19 19:40:45.685 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075, ThreadId=41: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7 | status=2 | user=
+2026-10-19 19:40:45.685 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8 | status=0 | user=
+2026-10-19 19:40:45.685 | 实时预览-工位2/相机1 | 执行正常 | 目标工位的Preview线程已启动，等待逐路首帧确认 | status=0 | user=
+2026-10-19 19:40:45.685 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075, ThreadId=41: 预览首帧取帧成功时间=2026-10-19 19:40:45.685 | status=2 | user=
+2026-10-19 19:40:45.795 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8 | status=0 | user=
+2026-10-19 19:40:47.885 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070, ThreadId=40: 预览线程退出 reason=停止请求, firstFrame=2026-10-19 19:40:45.673, successfulFrames=58, subsequentFrames=57, displayedFrames=58, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-19 19:40:47.878, lastDisplay=2026-10-19 19:40:47.885 | status=2 | user=
+2026-10-19 19:40:47.922 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075, ThreadId=41: 预览线程退出 reason=停止请求, firstFrame=2026-10-19 19:40:45.685, successfulFrames=59, subsequentFrames=58, displayedFrames=59, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-19 19:40:47.916, lastDisplay=2026-10-19 19:40:47.922 | status=2 | user=
+2026-10-19 19:40:47.965 | 关闭图像预览 | 执行正常 |  | status=0 | user=
+2026-10-19 19:40:49.273 | 采集图像-工位1 | 执行正常 | 真实相机: Job0 已取得并显示本轮原图 | status=0 | user=
+2026-10-19 19:40:49.299 | 采集图像-工位2 | 执行正常 | 真实相机: Job1 已取得并显示本轮原图 | status=0 | user=
+2026-10-19 19:40:49.304 | 采集图像 | 执行正常 | 当前工位模式的目标工位均已采集并显示原图 | status=0 | user=
+2026-10-19 19:40:50.115 | 采集图像-工位1 | 执行正常 | 真实相机: Job0 已取得并显示本轮原图 | status=0 | user=
+2026-10-19 19:40:50.157 | 采集图像-工位2 | 执行正常 | 真实相机: Job1 已取得并显示本轮原图 | status=0 | user=
+2026-10-19 19:40:50.162 | 采集图像 | 执行正常 | 当前工位模式的目标工位均已采集并显示原图 | status=0 | user=
+2026-10-19 19:40:53.036 | 采集图像-工位1 | 执行正常 | 真实相机: Job0 已取得并显示本轮原图 | status=0 | user=
+2026-10-19 19:40:53.060 | 采集图像-工位2 | 执行正常 | 真实相机: Job1 已取得并显示本轮原图 | status=0 | user=
+2026-10-19 19:40:53.065 | 采集图像 | 执行正常 | 当前工位模式的目标工位均已采集并显示原图 | status=0 | user=
+2026-10-19 19:40:55.215 | IO结果就绪 | 执行正常 | 批次1 Job0=NG，等待其他参与工位 | status=0 | user=
+2026-10-19 19:40:55.275 | A面 缺陷检测完成 | 执行正常 | NG，缺陷: usable(0.64) | status=-2 | user=
+2026-10-19 19:40:56.498 | IO组合输出 | 执行正常 | 批次1 位图0x0A发送完成，保持1000ms后Y1～Y8已关闭 | status=0 | user=
+2026-10-19 19:40:56.561 | B面 缺陷检测完成 | 执行正常 | NG，缺陷: sunhuai(0.75) | status=-2 | user=
+2026-10-19 19:40:57.437 | IO结果就绪 | 执行正常 | 批次2 Job0=NG，等待其他参与工位 | status=0 | user=
+2026-10-19 19:40:57.506 | A面 缺陷检测完成 | 执行正常 | NG，缺陷: usable(0.67) | status=-2 | user=
+2026-10-19 19:40:58.686 | IO组合输出 | 执行正常 | 批次2 位图0x0A发送完成，保持1000ms后Y1～Y8已关闭 | status=0 | user=
+2026-10-19 19:40:58.758 | B面 缺陷检测完成 | 执行正常 | NG，缺陷: sunhuai(0.76) | status=-2 | user=
+2026-10-19 19:40:59.567 | IO结果就绪 | 执行正常 | 批次3 Job0=NG，等待其他参与工位 | status=0 | user=
+2026-10-19 19:40:59.633 | A面 缺陷检测完成 | 执行正常 | NG，缺陷: usable(0.59) | status=-2 | user=
+2026-10-19 19:41:00.820 | IO组合输出 | 执行正常 | 批次3 位图0x0A发送完成，保持1000ms后Y1～Y8已关闭 | status=0 | user=
+2026-10-19 19:41:00.880 | B面 缺陷检测完成 | 执行正常 | NG，缺陷: sunhuai(0.73) | status=-2 | user=
+2026-10-19 19:41:02.427 | IO结果就绪 | 执行正常 | 批次4 Job0=NG，等待其他参与工位 | status=0 | user=
+2026-10-19 19:41:02.498 | A面 缺陷检测完成 | 执行正常 | NG，缺陷: usable(0.62) | status=-2 | user=
+2026-10-19 19:41:03.640 | IO组合输出 | 执行正常 | 批次4 位图0x0A发送完成，保持1000ms后Y1～Y8已关闭 | status=0 | user=
+2026-10-19 19:41:03.706 | B面 缺陷检测完成 | 执行正常 | NG，缺陷: sunhuai(0.76) | status=-2 | user=
+2026-10-19 19:41:04.380 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070: Preview线程已启动，ThreadId=9，等待首帧 | status=2 | user=
+2026-10-19 19:41:04.383 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070, ThreadId=9: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7 | status=2 | user=
+2026-10-19 19:41:04.383 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070, ThreadId=9: 预览首帧取帧成功时间=2026-10-19 19:41:04.383 | status=2 | user=
+2026-10-19 19:41:04.392 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8 | status=0 | user=
+2026-10-19 19:41:04.397 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075: Preview线程已启动，ThreadId=39，等待首帧 | status=2 | user=
+2026-10-19 19:41:04.400 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075, ThreadId=39: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7 | status=2 | user=
+2026-10-19 19:41:04.400 | 实时预览-工位2/相机1 | 执行正常 | 目标工位的Preview线程已启动，等待逐路首帧确认 | status=0 | user=
+2026-10-19 19:41:04.400 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075, ThreadId=39: 预览首帧取帧成功时间=2026-10-19 19:41:04.400 | status=2 | user=
+2026-10-19 19:41:04.565 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8 | status=0 | user=
+2026-10-19 19:41:06.173 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070, ThreadId=9: 预览线程退出 reason=停止请求, firstFrame=2026-10-19 19:41:04.383, successfulFrames=42, subsequentFrames=41, displayedFrames=42, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-19 19:41:06.165, lastDisplay=2026-10-19 19:41:06.173 | status=2 | user=
+2026-10-19 19:41:06.217 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075, ThreadId=39: 预览线程退出 reason=停止请求, firstFrame=2026-10-19 19:41:04.400, successfulFrames=42, subsequentFrames=41, displayedFrames=42, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-19 19:41:06.210, lastDisplay=2026-10-19 19:41:06.217 | status=2 | user=
+2026-10-19 19:41:06.259 | 关闭图像预览 | 执行正常 |  | status=0 | user=
+2026-10-19 19:41:07.376 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070: Preview线程已启动，ThreadId=41，等待首帧 | status=2 | user=
+2026-10-19 19:41:07.380 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070, ThreadId=41: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7 | status=2 | user=
+2026-10-19 19:41:07.380 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070, ThreadId=41: 预览首帧取帧成功时间=2026-10-19 19:41:07.380 | status=2 | user=
+2026-10-19 19:41:07.383 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075: Preview线程已启动，ThreadId=42，等待首帧 | status=2 | user=
+2026-10-19 19:41:07.387 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075, ThreadId=42: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7 | status=2 | user=
+2026-10-19 19:41:07.387 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075, ThreadId=42: 预览首帧取帧成功时间=2026-10-19 19:41:07.387 | status=2 | user=
+2026-10-19 19:41:07.387 | 实时预览-工位2/相机1 | 执行正常 | 目标工位的Preview线程已启动，等待逐路首帧确认 | status=0 | user=
+2026-10-19 19:41:07.424 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8 | status=0 | user=
+2026-10-19 19:41:07.517 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8 | status=0 | user=
+2026-10-19 19:41:09.110 | [Light] | 执行正常 | job=0 controllerSlot=2 port=COM5 channel=SYNC values=[55,55,55,55] | status=0 | user=
+2026-10-19 19:41:10.566 | [Light] | 执行正常 | job=0 controllerSlot=2 port=COM5 channel=SYNC values=[52,52,52,52] | status=0 | user=
+2026-10-19 19:41:10.631 | [Light] | 执行正常 | job=0 controllerSlot=2 port=COM5 channel=SYNC values=[41,41,41,41] | status=0 | user=
+2026-10-19 19:41:10.694 | [Light] | 执行正常 | job=0 controllerSlot=2 port=COM5 channel=SYNC values=[22,22,22,22] | status=0 | user=
+2026-10-19 19:41:10.757 | [Light] | 执行正常 | job=0 controllerSlot=2 port=COM5 channel=SYNC values=[3,3,3,3] | status=0 | user=
+2026-10-19 19:41:10.837 | [Light] | 执行正常 | job=0 controllerSlot=2 port=COM5 channel=SYNC values=[0,0,0,0] | status=0 | user=
+2026-10-19 19:41:11.358 | [Light] | 执行正常 | job=0 controllerSlot=2 port=COM5 channel=SYNC values=[3,3,3,3] | status=0 | user=
+2026-10-19 19:41:11.419 | [Light] | 执行正常 | job=0 controllerSlot=2 port=COM5 channel=SYNC values=[19,19,19,19] | status=0 | user=
+2026-10-19 19:41:11.480 | [Light] | 执行正常 | job=0 controllerSlot=2 port=COM5 channel=SYNC values=[22,22,22,22] | status=0 | user=
+2026-10-19 19:41:11.545 | [Light] | 执行正常 | job=0 controllerSlot=2 port=COM5 channel=SYNC values=[27,27,27,27] | status=0 | user=
+2026-10-19 19:41:11.712 | [Light] | 执行正常 | job=0 controllerSlot=2 port=COM5 channel=SYNC values=[30,30,30,30] | status=0 | user=
+2026-10-19 19:41:11.781 | [Light] | 执行正常 | job=0 controllerSlot=2 port=COM5 channel=SYNC values=[33,33,33,33] | status=0 | user=
+2026-10-19 19:41:11.842 | [Light] | 执行正常 | job=0 controllerSlot=2 port=COM5 channel=SYNC values=[36,36,36,36] | status=0 | user=
+2026-10-19 19:41:16.040 | 用户参数设置 | 执行失败 | 用户权限等级不够 | status=-1 | user=
+2026-10-19 19:41:17.411 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070, ThreadId=41: 预览统计 running=True, firstFrame=2026-10-19 19:41:07.380, successfulFrames=283, subsequentFrames=282, displayedFrames=283, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-19 19:41:17.404, lastDisplay=2026-10-19 19:41:17.411 | status=2 | user=
+2026-10-19 19:41:17.411 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075, ThreadId=42: 预览统计 running=True, firstFrame=2026-10-19 19:41:07.387, successfulFrames=281, subsequentFrames=280, displayedFrames=281, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-19 19:41:17.404, lastDisplay=2026-10-19 19:41:17.411 | status=2 | user=
+2026-10-19 19:41:18.693 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070, ThreadId=41: 预览线程退出 reason=停止请求, firstFrame=2026-10-19 19:41:07.380, successfulFrames=319, subsequentFrames=318, displayedFrames=319, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-19 19:41:18.686, lastDisplay=2026-10-19 19:41:18.693 | status=2 | user=
+2026-10-19 19:41:18.729 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075, ThreadId=42: 预览线程退出 reason=停止请求, firstFrame=2026-10-19 19:41:07.387, successfulFrames=318, subsequentFrames=317, displayedFrames=318, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-19 19:41:18.722, lastDisplay=2026-10-19 19:41:18.729 | status=2 | user=
+2026-10-19 19:41:18.771 | 关闭图像预览 | 执行正常 |  | status=0 | user=
+2026-10-19 19:41:22.373 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070: Preview线程已启动，ThreadId=43，等待首帧 | status=2 | user=
+2026-10-19 19:41:22.376 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070, ThreadId=43: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7 | status=2 | user=
+2026-10-19 19:41:22.376 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070, ThreadId=43: 预览首帧取帧成功时间=2026-10-19 19:41:22.376 | status=2 | user=
+2026-10-19 19:41:22.378 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075: Preview线程已启动，ThreadId=44，等待首帧 | status=2 | user=
+2026-10-19 19:41:22.382 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075, ThreadId=44: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7 | status=2 | user=
+2026-10-19 19:41:22.382 | 实时预览-工位2/相机1 | 执行正常 | 目标工位的Preview线程已启动，等待逐路首帧确认 | status=0 | user=
+2026-10-19 19:41:22.382 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075, ThreadId=44: 预览首帧取帧成功时间=2026-10-19 19:41:22.382 | status=2 | user=
+2026-10-19 19:41:22.415 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8 | status=0 | user=
+2026-10-19 19:41:22.540 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8 | status=0 | user=
+2026-10-19 19:41:23.016 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070, ThreadId=43: 预览线程退出 reason=停止请求, firstFrame=2026-10-19 19:41:22.376, successfulFrames=6, subsequentFrames=5, displayedFrames=6, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-19 19:41:23.008, lastDisplay=2026-10-19 19:41:23.016 | status=2 | user=
+2026-10-19 19:41:23.053 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075, ThreadId=44: 预览线程退出 reason=停止请求, firstFrame=2026-10-19 19:41:22.382, successfulFrames=7, subsequentFrames=6, displayedFrames=7, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-19 19:41:23.044, lastDisplay=2026-10-19 19:41:23.053 | status=2 | user=
+2026-10-19 19:41:23.092 | 关闭图像预览 | 执行正常 |  | status=0 | user=
+2026-10-19 19:41:30.087 | [Light] | 执行正常 | job=1 controllerSlot=2 port=COM5 | status=0 | user=
+2026-10-19 19:41:30.999 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070: Preview线程已启动，ThreadId=43，等待首帧 | status=2 | user=
+2026-10-19 19:41:31.003 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070, ThreadId=43: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7 | status=2 | user=
+2026-10-19 19:41:31.003 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070, ThreadId=43: 预览首帧取帧成功时间=2026-10-19 19:41:31.003 | status=2 | user=
+2026-10-19 19:41:31.006 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075: Preview线程已启动，ThreadId=42，等待首帧 | status=2 | user=
+2026-10-19 19:41:31.010 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075, ThreadId=42: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7 | status=2 | user=
+2026-10-19 19:41:31.010 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075, ThreadId=42: 预览首帧取帧成功时间=2026-10-19 19:41:31.010 | status=2 | user=
+2026-10-19 19:41:31.011 | 实时预览-工位2/相机1 | 执行正常 | 目标工位的Preview线程已启动，等待逐路首帧确认 | status=0 | user=
+2026-10-19 19:41:31.054 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8 | status=0 | user=
+2026-10-19 19:41:31.148 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8 | status=0 | user=
+2026-10-19 19:41:39.536 | [Light] | 执行正常 | job=1 controllerSlot=2 port=COM5 channel=CH1-OFF values=[0,36,36,36] | status=0 | user=
+2026-10-19 19:41:39.933 | [Light] | 执行正常 | job=1 controllerSlot=2 port=COM5 channel=CH1-ON values=[36,36,36,36] | status=0 | user=
+2026-10-19 19:41:41.011 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070, ThreadId=43: 预览统计 running=True, firstFrame=2026-10-19 19:41:31.003, successfulFrames=296, subsequentFrames=295, displayedFrames=296, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-19 19:41:41.005, lastDisplay=2026-10-19 19:41:41.011 | status=2 | user=
+2026-10-19 19:41:41.011 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075, ThreadId=42: 预览统计 running=True, firstFrame=2026-10-19 19:41:31.010, successfulFrames=296, subsequentFrames=295, displayedFrames=296, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-19 19:41:41.005, lastDisplay=2026-10-19 19:41:41.011 | status=2 | user=
+2026-10-19 19:41:44.182 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070, ThreadId=43: 预览线程退出 reason=停止请求, firstFrame=2026-10-19 19:41:31.003, successfulFrames=392, subsequentFrames=391, displayedFrames=392, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-19 19:41:44.174, lastDisplay=2026-10-19 19:41:44.182 | status=2 | user=
+2026-10-19 19:41:44.220 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075, ThreadId=42: 预览线程退出 reason=停止请求, firstFrame=2026-10-19 19:41:31.010, successfulFrames=393, subsequentFrames=392, displayedFrames=393, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-19 19:41:44.212, lastDisplay=2026-10-19 19:41:44.220 | status=2 | user=
+2026-10-19 19:41:44.261 | 关闭图像预览 | 执行正常 |  | status=0 | user=
+2026-10-19 19:41:25.200 | 用户参数设置 | 执行失败 | 用户权限等级不够 | 重复6次，最后发生=2026-10-19 19:41:25.200 | status=-1 | user=
+2026-10-19 19:42:20.600 | 用户参数设置 | 执行失败 | 用户权限等级不够 | status=-1 | user=
+2026-10-19 19:42:31.559 | 全部串口关闭 | 执行正常 |  | status=0 | user=
+2026-10-19 19:42:30.327 | 用户参数设置 | 执行失败 | 用户权限等级不够 | 重复3次，最后发生=2026-10-19 19:42:30.327 | status=-1 | user=
+2026-10-19 19:42:39.101 | 计算机已授权 | 执行正常 |  | status=0 | user=
+2026-10-19 19:42:39.101 | 身份验证 | 执行正常 | 0 | status=0 | user=
+2026-10-19 19:42:42.261 | 加载深度学习模型 | 执行正常 |  | status=0 | user=
+2026-10-19 19:43:00.584 | 初始化相机 | 执行正常 |  | status=0 | user=
+2026-10-19 19:43:01.548 | 启动推理预热 | 执行正常 |  | status=0 | user=
+2026-10-19 19:43:01.574 | 串口2(COM5)打开成功 | 执行正常 |  | status=0 | user=
+2026-10-19 19:43:01.638 | 串口4(COM4)打开成功 | 执行正常 |  | status=0 | user=
+2026-10-19 19:43:01.696 | [Light] | 执行正常 | job=0 controllerSlot=2 port=COM5 channel=INIT values=[36,36,36,36] | status=0 | user=
+2026-10-19 19:43:02.137 | 启动相机采集-Cam0 | 执行正常 | cameraIndex=0, serial=U3V: Hikrobot MV-CU060-10UC DA8696075, StartGrabbing SDK=0x00000000 | status=0 | user=
+2026-10-19 19:43:02.156 | 启动相机采集-Cam1 | 执行正常 | cameraIndex=1, serial=U3V: Hikrobot MV-CU060-10UC DA8696070, StartGrabbing SDK=0x00000000 | status=0 | user=
+2026-10-19 19:43:04.189 | 用户参数设置 | 执行失败 | 用户权限等级不够 | status=-1 | user=
+2026-10-19 19:43:14.578 | 用户登录 | 执行正常 |  | status=0 | user=管理员
+2026-10-19 19:43:39.354 | 流程设置 | 执行失败 | 用户权限不够 | status=-1 | user=管理员
+2026-10-19 19:43:46.518 | 身份验证 | 执行异常 | 3 | status=3 | user=管理员
+2026-10-19 19:43:04.654 | 用户参数设置 | 执行失败 | 用户权限等级不够 | 重复1次，最后发生=2026-10-19 19:43:04.654 | status=-1 | user=
+2026-10-19 19:44:07.508 | 用户登录 | 执行正常 |  | status=0 | user=管理员
+2026-10-19 19:44:12.221 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070: Preview线程已启动，ThreadId=9，等待首帧 | status=2 | user=管理员
+2026-10-19 19:44:12.221 | 实时预览-工位1/相机2 | 执行正常 | 目标工位的Preview线程已启动，等待逐路首帧确认 | status=0 | user=管理员
+2026-10-19 19:44:12.221 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070, ThreadId=9: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7 | status=2 | user=管理员
+2026-10-19 19:44:12.222 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070, ThreadId=9: 预览首帧取帧成功时间=2026-10-19 19:44:12.222 | status=2 | user=管理员
+2026-10-19 19:44:12.312 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8 | status=0 | user=管理员
+2026-10-19 19:44:13.032 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070, ThreadId=9: 预览线程退出 reason=停止请求, firstFrame=2026-10-19 19:44:12.222, successfulFrames=23, subsequentFrames=22, displayedFrames=23, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-19 19:44:13.024, lastDisplay=2026-10-19 19:44:13.032 | status=2 | user=管理员
+2026-10-19 19:44:13.088 | 关闭图像预览 | 执行正常 |  | status=0 | user=管理员
+2026-10-19 19:44:16.985 | 采集图像-工位1 | 执行正常 | 真实相机: Job0 已取得并显示本轮原图 | status=0 | user=管理员
+2026-10-19 19:44:16.990 | 采集图像 | 执行正常 | 当前工位模式的目标工位均已采集并显示原图 | status=0 | user=管理员
+2026-10-19 19:44:19.057 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: 本轮视觉工具组运行失败
+   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1251 | status=-1 | user=管理员
+2026-10-19 19:44:19.133 | IO反馈批次取消 | 执行失败 | 批次1因Job0失败而清除：本轮长度测量结果无效 | status=-1 | user=管理员
+2026-10-19 19:44:30.844 | 保存配置文件 | 执行正常 |  | status=0 | user=管理员
+2026-10-19 19:44:36.009 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070: Preview线程已启动，ThreadId=40，等待首帧 | status=2 | user=管理员
+2026-10-19 19:44:36.013 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070, ThreadId=40: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7 | status=2 | user=管理员
+2026-10-19 19:44:36.013 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070, ThreadId=40: 预览首帧取帧成功时间=2026-10-19 19:44:36.013 | status=2 | user=管理员
+2026-10-19 19:44:36.020 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075: Preview线程已启动，ThreadId=41，等待首帧 | status=2 | user=管理员
+2026-10-19 19:44:36.024 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075, ThreadId=41: 预览采集状态; AcquisitionMode=2, TriggerMode=0, TriggerSource=7 | status=2 | user=管理员
+2026-10-19 19:44:36.024 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8 | status=0 | user=管理员
+2026-10-19 19:44:36.024 | 实时预览-工位2/相机1 | 执行正常 | 目标工位的Preview线程已启动，等待逐路首帧确认 | status=0 | user=管理员
+2026-10-19 19:44:36.024 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075, ThreadId=41: 预览首帧取帧成功时间=2026-10-19 19:44:36.024 | status=2 | user=管理员
+2026-10-19 19:44:36.251 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075: 已收到并显示首帧，PixelFormat=PixelType_Gvsp_BayerRG8 | status=0 | user=管理员
+2026-10-19 19:44:36.790 | 实时预览-工位1/相机2 | 执行正常 | Job0, Cam1, Serial=U3V: Hikrobot MV-CU060-10UC DA8696070, ThreadId=40: 预览线程退出 reason=停止请求, firstFrame=2026-10-19 19:44:36.013, successfulFrames=11, subsequentFrames=10, displayedFrames=11, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-19 19:44:36.784, lastDisplay=2026-10-19 19:44:36.790 | status=2 | user=管理员
+2026-10-19 19:44:36.834 | 实时预览-工位2/相机1 | 执行正常 | Job1, Cam0, Serial=U3V: Hikrobot MV-CU060-10UC DA8696075, ThreadId=41: 预览线程退出 reason=停止请求, firstFrame=2026-10-19 19:44:36.024, successfulFrames=11, subsequentFrames=10, displayedFrames=11, consecutiveNoData=0, totalNoData=0, lastFrame=2026-10-19 19:44:36.827, lastDisplay=2026-10-19 19:44:36.834 | status=2 | user=管理员
+2026-10-19 19:44:36.875 | 关闭图像预览 | 执行正常 |  | status=0 | user=管理员
+2026-10-19 19:44:37.977 | IO结果就绪 | 执行正常 | 批次2 Job0=OK，等待其他参与工位 | status=0 | user=管理员
+2026-10-19 19:44:38.043 | A面 长度测量完成 | 执行正常 | OK，长度: 1028.78 | status=2 | user=管理员
+2026-10-19 19:44:39.410 | 运行一次 | 执行失败 | 当前任务没有结束 | status=-1 | user=管理员
+2026-10-19 19:44:39.681 | IO组合输出 | 执行正常 | 批次2 位图0x09发送完成，保持1000ms后Y1～Y8已关闭 | status=0 | user=管理员
+2026-10-19 19:44:39.745 | B面 长度测量完成 | 执行正常 | NG，长度: 0.00 | status=-2 | user=管理员
+2026-10-19 19:44:53.192 | 设置定位搜索区域 | 执行失败 | PMA仅支持已启用的单工位，当前jobIndex=-1，有效范围[0,1]；同步/全部工位或预留工位不能直接执行该操作 | status=-1 | user=管理员
+2026-10-19 19:44:56.336 | 获取边缘定位参数 | 执行失败 | PMA仅支持已启用的单工位，当前jobIndex=-1，有效范围[0,1]；同步/全部工位或预留工位不能直接执行该操作 | status=-1 | user=管理员
+2026-10-19 19:44:58.069 | 获取定位搜索结果 | 执行失败 | PMA仅支持已启用的单工位，当前jobIndex=-1，有效范围[0,1]；同步/全部工位或预留工位不能直接执行该操作 | status=-1 | user=管理员
+2026-10-19 19:45:14.370 | 获取边缘定位参数 | 执行正常 |  | status=0 | user=管理员
+2026-10-19 19:45:17.387 | 获取边缘定位参数 | 执行正常 |  | status=0 | user=管理员
+2026-10-19 19:45:18.421 | 设置边缘定位参数 | 执行正常 |  | status=0 | user=管理员
+2026-10-19 19:45:25.575 | IO组合输出 | 执行正常 | 批次3 位图0x01发送完成，保持1000ms后Y1～Y8已关闭 | status=0 | user=管理员
+2026-10-19 19:45:25.638 | A面 长度测量完成 | 执行正常 | OK，长度: 983.25 | status=2 | user=管理员
+2026-10-19 19:45:28.830 | IO组合输出 | 执行正常 | 批次4 位图0x01发送完成，保持1000ms后Y1～Y8已关闭 | status=0 | user=管理员
+2026-10-19 19:45:28.894 | A面 长度测量完成 | 执行正常 | OK，长度: 1112.62 | status=2 | user=管理员
+2026-10-19 19:45:28.519 | 运行一次 | 执行失败 | 当前任务没有结束 | 重复2次，最后发生=2026-10-19 19:45:28.519 | status=-1 | user=管理员
+2026-10-19 19:45:00.842 | 设置定位搜索区域 | 执行失败 | PMA仅支持已启用的单工位，当前jobIndex=-1，有效范围[0,1]；同步/全部工位或预留工位不能直接执行该操作 | 重复1次，最后发生=2026-10-19 19:45:00.842 | status=-1 | user=管理员
+2026-10-19 19:45:59.346 | 获取边缘定位参数 | 执行正常 |  | status=0 | user=管理员
+2026-10-19 19:45:59.795 | 设置边缘定位参数 | 执行正常 |  | status=0 | user=管理员
+2026-10-19 19:46:05.678 | 运行一次 | 执行失败 | 当前任务没有结束 | status=-1 | user=管理员
+2026-10-19 19:46:05.785 | IO组合输出 | 执行正常 | 批次5 位图0x04发送完成，保持1000ms后Y1～Y8已关闭 | status=0 | user=管理员
+2026-10-19 19:46:05.843 | B面 长度测量完成 | 执行正常 | OK，长度: 1198.89 | status=2 | user=管理员
+2026-10-19 19:46:09.231 | IO组合输出 | 执行正常 | 批次6 位图0x04发送完成，保持1000ms后Y1～Y8已关闭 | status=0 | user=管理员
+2026-10-19 19:46:09.303 | B面 长度测量完成 | 执行正常 | OK，长度: 1189.18 | status=2 | user=管理员
+2026-10-19 19:46:12.365 | IO组合输出 | 执行正常 | 批次7 位图0x04发送完成，保持1000ms后Y1～Y8已关闭 | status=0 | user=管理员
+2026-10-19 19:46:12.429 | B面 长度测量完成 | 执行正常 | OK，长度: 1199.81 | status=2 | user=管理员
+2026-10-19 19:46:12.947 | 全部串口关闭 | 执行正常 |  | status=0 | user=管理员
+2026-10-19 19:46:08.880 | 运行一次 | 执行失败 | 当前任务没有结束 | 重复1次，最后发生=2026-10-19 19:46:08.880 | status=-1 | user=管理员

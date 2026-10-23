@@ -1,0 +1,143 @@
+﻿[
+    {
+        "Passed":  true,
+        "Time":  "2026-10-23T16:27:50.1590593+08:00",
+        "Evidence":  {
+                         "ExitCode":  0,
+                         "AllowMissingDependencies":  false,
+                         "Target":  "C:\\Program Files\\ElectrodeDet",
+                         "AuditDataRoot":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\InstallerData"
+                     },
+        "Test":  "New-strict-install-and-complete-manifest"
+    },
+    {
+        "Passed":  true,
+        "Time":  "2026-10-23T16:30:02.5834636+08:00",
+        "Evidence":  {
+                         "ExitCode":  0,
+                         "AllowMissingDependencies":  false,
+                         "Target":  "C:\\Program Files\\ElectrodeDet",
+                         "AuditDataRoot":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\InstallerData"
+                     },
+        "Test":  "Repair-strict-install-and-complete-manifest"
+    },
+    {
+        "Passed":  true,
+        "Time":  "2026-10-23T16:35:00.2281456+08:00",
+        "Evidence":  {
+                         "ExitCode":  0,
+                         "AllowMissingDependencies":  false,
+                         "Target":  "C:\\Program Files\\ElectrodeDet",
+                         "AuditDataRoot":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\InstallerData"
+                     },
+        "Test":  "Repair-strict-install-and-complete-manifest"
+    },
+    {
+        "Passed":  true,
+        "Time":  "2026-10-23T16:38:14.4851800+08:00",
+        "Evidence":  {
+                         "ExitCode":  10
+                     },
+        "Test":  "Post-install-failure-restores-software-and-retains-original-parameters"
+    },
+    {
+        "Passed":  true,
+        "Time":  "2026-10-23T16:38:35.1113669+08:00",
+        "Evidence":  true,
+        "Test":  "Uninstall-removes-software-preserves-field-data"
+    },
+    {
+        "Passed":  true,
+        "Time":  "2026-10-23T16:39:26.5952440+08:00",
+        "Evidence":  {
+                         "ExitCode":  0,
+                         "AllowMissingDependencies":  false,
+                         "Target":  "C:\\Program Files\\ElectrodeDet",
+                         "AuditDataRoot":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\InstallerData"
+                     },
+        "Test":  "RC04-strict-install-and-complete-manifest"
+    },
+    {
+        "Passed":  true,
+        "Time":  "2026-10-23T16:41:17.2929659+08:00",
+        "Evidence":  {
+                         "ExitCode":  0,
+                         "AllowMissingDependencies":  false,
+                         "Target":  "C:\\Program Files\\ElectrodeDet",
+                         "AuditDataRoot":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\InstallerData"
+                     },
+        "Test":  "Upgrade04-strict-install-and-complete-manifest"
+    },
+    {
+        "Passed":  true,
+        "Time":  "2026-10-23T16:41:37.1826997+08:00",
+        "Evidence":  true,
+        "Test":  "Uninstall-removes-software-preserves-field-data"
+    },
+    {
+        "Passed":  true,
+        "Time":  "2026-10-23T16:42:27.9250898+08:00",
+        "Evidence":  {
+                         "ExitCode":  0,
+                         "AllowMissingDependencies":  false,
+                         "Target":  "C:\\Program Files\\ElectrodeDet",
+                         "AuditDataRoot":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\InstallerData",
+                         "SetupSHA256":  "8F62CE0050B4516273E255AD60A1F5F7EA24599C52D9926CCB94A4D7B27DEF26"
+                     },
+        "Test":  "RC05-strict-install-and-complete-manifest"
+    },
+    {
+        "Passed":  true,
+        "Time":  "2026-10-23T16:44:18.5494911+08:00",
+        "Evidence":  {
+                         "ExitCode":  0,
+                         "AllowMissingDependencies":  false,
+                         "Target":  "C:\\Program Files\\ElectrodeDet",
+                         "AuditDataRoot":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\InstallerData",
+                         "SetupSHA256":  "77851FEF050CB09BC42B4D9334A294CA4F5DB7C572D752365E459834397CE033"
+                     },
+        "Test":  "Upgrade05-strict-install-and-complete-manifest"
+    },
+    {
+        "Passed":  true,
+        "Time":  "2026-10-23T16:44:35.3753228+08:00",
+        "Evidence":  true,
+        "Test":  "Uninstall-removes-software-preserves-field-data"
+    },
+    {
+        "Passed":  true,
+        "Time":  "2026-10-23T16:46:16.7404039+08:00",
+        "Evidence":  {
+                         "ExitCode":  0,
+                         "AllowMissingDependencies":  false,
+                         "Target":  "C:\\Program Files\\ElectrodeDet",
+                         "AuditDataRoot":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\InstallerDataNew_164435",
+                         "SetupSHA256":  "77851FEF050CB09BC42B4D9334A294CA4F5DB7C572D752365E459834397CE033"
+                     },
+        "Test":  "New-strict-install-and-complete-manifest"
+    },
+    {
+        "Passed":  true,
+        "Time":  "2026-10-23T16:46:37.9444310+08:00",
+        "Evidence":  true,
+        "Test":  "Uninstall-removes-software-preserves-field-data"
+    },
+    {
+        "Passed":  true,
+        "Time":  "2026-10-23T16:50:22.6010301+08:00",
+        "Evidence":  {
+                         "ExitCode":  0,
+                         "AllowMissingDependencies":  false,
+                         "Target":  "C:\\Program Files\\ElectrodeDet",
+                         "AuditDataRoot":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\InstallerDataNew_164843",
+                         "SetupSHA256":  "6FEA5E4681054D007D17C011981280F9634E65934D7A2A7F66D023B501077F50"
+                     },
+        "Test":  "New-strict-install-and-complete-manifest"
+    },
+    {
+        "Passed":  true,
+        "Time":  "2026-10-23T16:51:45.2397033+08:00",
+        "Evidence":  true,
+        "Test":  "Uninstall-removes-software-preserves-field-data"
+    }
+]

@@ -1,0 +1,30 @@
+2026-10-20 14:32:17.225 | 启动相机采集-Cam0 | status=-1 | 阶段=StartGrabbing, Cam0, cameraNum=2, cameraArrayLength=0, exception=System.ArgumentOutOfRangeException: 指定的参数已超出有效值的范围。
+参数名: index
+   在 CommonCls.HIKVisionCamera.StartGrabbing(Int32 index) 位置 E:\jieyawenjian\VB_Det\CommonCls\HIKDeviceSource.cs:行号 1069
+   在 VisionApplication.FrmMainUI.StartGrab(Int32 iCamInd) 位置 E:\jieyawenjian\VB_Det\VisionApplication\FrmMainUI.cs:行号 2213
+2026-10-20 14:32:17.284 | 启动相机采集-Cam1 | status=-1 | 阶段=StartGrabbing, Cam1, cameraNum=2, cameraArrayLength=0, exception=System.ArgumentOutOfRangeException: 指定的参数已超出有效值的范围。
+参数名: index
+   在 CommonCls.HIKVisionCamera.StartGrabbing(Int32 index) 位置 E:\jieyawenjian\VB_Det\CommonCls\HIKDeviceSource.cs:行号 1069
+   在 VisionApplication.FrmMainUI.StartGrab(Int32 iCamInd) 位置 E:\jieyawenjian\VB_Det\VisionApplication\FrmMainUI.cs:行号 2213
+2026-10-20 14:32:41.974 | 手动连接 | status=0 | 枚举设备 cameraIndex=0, serial=DA8696070, info=U3V: Hikrobot MV-CU060-10UC DA8696070
+2026-10-20 14:32:41.974 | 手动连接 | status=0 | 枚举设备 cameraIndex=1, serial=DA8696075, info=U3V: Hikrobot MV-CU060-10UC DA8696075
+2026-10-20 14:32:41.982 | 手动连接 | status=-1 | 连接结果: 成功=0, 启用工位=0, 枚举设备=2, 映射有效=True
+2026-10-20 14:33:21.575 | 启动相机采集-Cam0 | status=-1 | 阶段=StartGrabbing, Cam0, cameraNum=2, cameraArrayLength=0, exception=System.ArgumentOutOfRangeException: 指定的参数已超出有效值的范围。
+参数名: index
+   在 CommonCls.HIKVisionCamera.StartGrabbing(Int32 index) 位置 E:\jieyawenjian\VB_Det\CommonCls\HIKDeviceSource.cs:行号 1069
+   在 VisionApplication.FrmMainUI.StartGrab(Int32 iCamInd) 位置 E:\jieyawenjian\VB_Det\VisionApplication\FrmMainUI.cs:行号 2213
+2026-10-20 14:33:21.645 | 启动相机采集-Cam1 | status=-1 | 阶段=StartGrabbing, Cam1, cameraNum=2, cameraArrayLength=0, exception=System.ArgumentOutOfRangeException: 指定的参数已超出有效值的范围。
+参数名: index
+   在 CommonCls.HIKVisionCamera.StartGrabbing(Int32 index) 位置 E:\jieyawenjian\VB_Det\CommonCls\HIKDeviceSource.cs:行号 1069
+   在 VisionApplication.FrmMainUI.StartGrab(Int32 iCamInd) 位置 E:\jieyawenjian\VB_Det\VisionApplication\FrmMainUI.cs:行号 2213
+2026-10-20 14:40:10.639 | 手动连接 | status=0 | 枚举设备 cameraIndex=0, serial=DA8696070, info=U3V: Hikrobot MV-CU060-10UC DA8696070
+2026-10-20 14:40:10.639 | 手动连接 | status=0 | 枚举设备 cameraIndex=1, serial=DA8696075, info=U3V: Hikrobot MV-CU060-10UC DA8696075
+2026-10-20 14:40:10.641 | 手动连接 | status=-1 | 连接结果: 成功=0, 启用工位=0, 枚举设备=2, 映射有效=True
+2026-10-20 14:41:05.970 | 启动相机采集-Cam0 | status=-1 | 阶段=StartGrabbing, Cam0, cameraNum=2, cameraArrayLength=0, exception=System.ArgumentOutOfRangeException: 指定的参数已超出有效值的范围。
+参数名: index
+   在 CommonCls.HIKVisionCamera.StartGrabbing(Int32 index) 位置 E:\jieyawenjian\VB_Det\CommonCls\HIKDeviceSource.cs:行号 1069
+   在 VisionApplication.FrmMainUI.StartGrab(Int32 iCamInd) 位置 E:\jieyawenjian\VB_Det\VisionApplication\FrmMainUI.cs:行号 2213
+2026-10-20 14:41:06.041 | 启动相机采集-Cam1 | status=-1 | 阶段=StartGrabbing, Cam1, cameraNum=2, cameraArrayLength=0, exception=System.ArgumentOutOfRangeException: 指定的参数已超出有效值的范围。
+参数名: index
+   在 CommonCls.HIKVisionCamera.StartGrabbing(Int32 index) 位置 E:\jieyawenjian\VB_Det\CommonCls\HIKDeviceSource.cs:行号 1069
+   在 VisionApplication.FrmMainUI.StartGrab(Int32 iCamInd) 位置 E:\jieyawenjian\VB_Det\VisionApplication\FrmMainUI.cs:行号 2213

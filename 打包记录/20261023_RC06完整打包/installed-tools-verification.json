@@ -1,0 +1,7 @@
+{
+  "Shortcut": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\电极帽缺陷检测\\电极帽缺陷检测.lnk",
+  "Target": "C:\\Program Files\\ElectrodeDet\\Launch.cmd",
+  "WorkingDirectory": "C:\\Program Files\\ElectrodeDet\\App",
+  "LogCollector": "Passed",
+  "CollectedFiles": 71
+}

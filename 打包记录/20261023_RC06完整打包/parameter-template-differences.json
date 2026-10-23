@@ -1,0 +1,173 @@
+[
+  {
+    "Field": "p_Paf.strVPPFilePath",
+    "Before": "E:\\jieyawenjian\\VB_Det\\bin\\VPP\\LD.vpp",
+    "After": "@WORKVPP@"
+  },
+  {
+    "Field": "p_Paf.strSigSavePath",
+    "Before": "D:\\data\\SingleSave",
+    "After": "Images/Single"
+  },
+  {
+    "Field": "p_Paf.strConSavePath",
+    "Before": "D:\\data\\ContSave",
+    "After": "Images/Continuous"
+  },
+  {
+    "Field": "p_Paf.strLogPath",
+    "Before": "D:\\data\\Log",
+    "After": "Logs"
+  },
+  {
+    "Field": "p_Paf.strResSavePath",
+    "Before": "C:\\ProgramData\\ElectrodeDet\\data",
+    "After": "data"
+  },
+  {
+    "Field": "p_Paf.strPlaybackPath",
+    "Before": "D:\\data\\images",
+    "After": "Images/Playback"
+  },
+  {
+    "Field": "p_Paf.strErrPath",
+    "Before": "C:\\ProgramData\\ElectrodeDet\\Images\\Error",
+    "After": "Images/Error"
+  },
+  {
+    "Field": "p_Paf.MarkPicPath",
+    "Before": "C:\\ProgramData\\ElectrodeDet\\Annotations\\Images",
+    "After": "Annotations/Images"
+  },
+  {
+    "Field": "p_Paf.AutoMarkPath",
+    "Before": "C:\\ProgramData\\ElectrodeDet\\Annotations\\Auto",
+    "After": "Annotations/Auto"
+  },
+  {
+    "Field": "p_Paf.ManuMarkPath",
+    "Before": "C:\\ProgramData\\ElectrodeDet\\Annotations\\Manual",
+    "After": "Annotations/Manual"
+  },
+  {
+    "Field": "p_Paf.strExportPath",
+    "Before": "C:\\ProgramData\\ElectrodeDet\\Export",
+    "After": "Export"
+  },
+  {
+    "Field": "p_CD.camInd",
+    "Before": [
+      1,
+      0,
+      -1,
+      -1,
+      -1
+    ],
+    "After": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ]
+  },
+  {
+    "Field": "p_CD.camSerial",
+    "Before": [
+      "DA8696079",
+      "DA8654562",
+      "",
+      "",
+      ""
+    ],
+    "After": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "Field": "p_CD.bListProcess",
+    "Before": [
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    "After": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "Field": "p_SD.serInd",
+    "Before": [
+      1,
+      1,
+      -1,
+      0
+    ],
+    "After": [
+      -1,
+      -1,
+      -1,
+      -1
+    ]
+  },
+  {
+    "Field": "p_SD.portNames",
+    "Before": [
+      "COM5",
+      "COM5",
+      "",
+      "COM4"
+    ],
+    "After": [
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "Field": "p_SD.deviceIds",
+    "Before": [
+      "FTDIBUS\\VID_0403+PID_6011+FT8G5CYGB\\0000",
+      "FTDIBUS\\VID_0403+PID_6011+FT8G5CYGB\\0000",
+      "",
+      "FTDIBUS\\VID_0403+PID_6011+FT8G5CYGA\\0000"
+    ],
+    "After": [
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "Field": "p_SD.bUsed",
+    "Before": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "After": [
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "Field": "p_DL.modelPath",
+    "Before": "D:\\data\\inference_model",
+    "After": "Assets\\Models\\Default\\inference_model"
+  }
+]

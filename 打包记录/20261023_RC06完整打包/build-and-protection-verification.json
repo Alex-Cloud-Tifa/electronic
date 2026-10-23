@@ -1,0 +1,139 @@
+﻿{
+    "PublicBin":  "Unchanged",
+    "ProtectedFileCount":  701,
+    "FreshCompilerProjects":  11,
+    "Solution":  "VisionDection.sln",
+    "SourceChecks":  51,
+    "Dependencies":  [
+                         {
+                             "Assembly":  "System.Memory",
+                             "Directory":  "E:\\jieyawenjian\\VB_Det\\bin",
+                             "Version":  "4.0.1.2"
+                         },
+                         {
+                             "Assembly":  "System.Runtime.CompilerServices.Unsafe",
+                             "Directory":  "E:\\jieyawenjian\\VB_Det\\bin",
+                             "Version":  "6.0.0.0"
+                         },
+                         {
+                             "Assembly":  "System.Buffers",
+                             "Directory":  "E:\\jieyawenjian\\VB_Det\\bin",
+                             "Version":  "4.0.3.0"
+                         },
+                         {
+                             "Assembly":  "System.Numerics.Vectors",
+                             "Directory":  "E:\\jieyawenjian\\VB_Det\\bin",
+                             "Version":  "4.1.4.0"
+                         },
+                         {
+                             "Assembly":  "System.Memory",
+                             "Directory":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\Build\\Output",
+                             "Version":  "4.0.1.2"
+                         },
+                         {
+                             "Assembly":  "System.Runtime.CompilerServices.Unsafe",
+                             "Directory":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\Build\\Output",
+                             "Version":  "6.0.0.0"
+                         },
+                         {
+                             "Assembly":  "System.Buffers",
+                             "Directory":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\Build\\Output",
+                             "Version":  "4.0.3.0"
+                         },
+                         {
+                             "Assembly":  "System.Numerics.Vectors",
+                             "Directory":  "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\Build\\Output",
+                             "Version":  "4.1.4.0"
+                         },
+                         {
+                             "Assembly":  "System.Memory",
+                             "Directory":  "E:\\VB_Det_PACK\\20261023_50Series_RC06_Installer\\Input\\App",
+                             "Version":  "4.0.1.2"
+                         },
+                         {
+                             "Assembly":  "System.Runtime.CompilerServices.Unsafe",
+                             "Directory":  "E:\\VB_Det_PACK\\20261023_50Series_RC06_Installer\\Input\\App",
+                             "Version":  "6.0.0.0"
+                         },
+                         {
+                             "Assembly":  "System.Buffers",
+                             "Directory":  "E:\\VB_Det_PACK\\20261023_50Series_RC06_Installer\\Input\\App",
+                             "Version":  "4.0.3.0"
+                         },
+                         {
+                             "Assembly":  "System.Numerics.Vectors",
+                             "Directory":  "E:\\VB_Det_PACK\\20261023_50Series_RC06_Installer\\Input\\App",
+                             "Version":  "4.1.4.0"
+                         }
+                     ],
+    "ManagedFiles":  99,
+    "Configuration":  "Debug/x64",
+    "OriginalChanges":  [
+                            "E:\\jieyawenjian\\VB_Det\\VisionApplication\\Properties\\AssemblyInfo.cs"
+                        ],
+    "HardwareValidated":  false,
+    "Errors":  0,
+    "Assemblies":  [
+                       {
+                           "SHA256":  "2FA6061ABBEE7B53E4C68FC660E892BB1A96CFF375E6DB3219F8145385A4AAD2",
+                           "File":  "电极帽缺陷检测.exe",
+                           "References":  [
+                                              {
+                                                  "Name":  "CommonCls",
+                                                  "Referenced":  "1.0.0.0",
+                                                  "Actual":  "1.0.0.0"
+                                              },
+                                              {
+                                                  "Name":  "xbVP_Control",
+                                                  "Referenced":  "1.0.9792.29098",
+                                                  "Actual":  "1.0.9792.29098"
+                                              },
+                                              {
+                                                  "Name":  "PipeChanel",
+                                                  "Referenced":  "1.0.0.0",
+                                                  "Actual":  "1.0.0.0"
+                                              }
+                                          ],
+                           "Version":  "1.0.0.0"
+                       },
+                       {
+                           "SHA256":  "B6A3D78CA6779A7FC3258B5336A58C38D9B0F94BFB5CB8D86F8DF59A4BD57018",
+                           "File":  "CommonCls.dll",
+                           "References":  [
+
+                                          ],
+                           "Version":  "1.0.0.0"
+                       },
+                       {
+                           "SHA256":  "5C9F8B66C56C96C8EAC7F4309AACB98A2CC1582F660D7874BC71750A3469DD2D",
+                           "File":  "xbVP_Control.dll",
+                           "References":  [
+                                              {
+                                                  "Name":  "CommonCls",
+                                                  "Referenced":  "1.0.0.0",
+                                                  "Actual":  "1.0.0.0"
+                                              }
+                                          ],
+                           "Version":  "1.0.9792.29098"
+                       },
+                       {
+                           "SHA256":  "41569C60893F5C16EDAAE7A2934B1373504F2859EEB694729CA73149C4E1C678",
+                           "File":  "PipeChanel.dll",
+                           "References":  [
+
+                                          ],
+                           "Version":  "1.0.0.0"
+                       }
+                   ],
+    "AuthorizationChecks":  48,
+    "FirstBuildWarnings":  80,
+    "VPPHash":  "ABF58B941443C87812DC8D32514957E4AA140C5FE8144C0233DA584D439DD5EB",
+    "PrincipalBuilds":  [
+                            "CommonCls",
+                            "VisionControl",
+                            "VisionApplication"
+                        ],
+    "PublicBinFiles":  274,
+    "FinalBuildWarnings":  46,
+    "SaveRoundtripPassed":  true
+}

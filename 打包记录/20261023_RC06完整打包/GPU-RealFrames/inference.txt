@@ -1,0 +1,13 @@
+﻿REAL_FRAME Job0 repeat=0 size=3072x2048 ret=0 boxes=16 elapsedMs=1923
+REAL_FRAME Job0 repeat=1 size=3072x2048 ret=0 boxes=16 elapsedMs=37
+REAL_FRAME Job1 repeat=0 size=3072x2048 ret=0 boxes=24 elapsedMs=33
+REAL_FRAME Job1 repeat=1 size=3072x2048 ret=0 boxes=24 elapsedMs=33
+[model_infer] model.yml: target 640x640, is_scale true, 4 class names
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+W1023 16:30:51.471886 12280 gpu_resources.cc:116] Please NOTE: device: 0, GPU Compute Capability: 12.0, Driver API Version: 13.4, Runtime API Version: 12.8
+[model_infer] InitModel OK (GPU, device 0)
+[model_infer] graph outputs (2):
+[model_infer]   matrix_nms_0.tmp_0  float32 [16,6]   <- boxes
+[model_infer]   matrix_nms_0.tmp_2  int32 [1]   <- count
+[model_infer] using boxes='matrix_nms_0.tmp_0' count='matrix_nms_0.tmp_2'
+

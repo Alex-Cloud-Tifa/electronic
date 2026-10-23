@@ -1,0 +1,2862 @@
+[
+  {
+    "File": "电极帽缺陷检测.exe",
+    "Name": "电极帽缺陷检测",
+    "Version": "1.0.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Windows.Forms",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "CommonCls",
+        "Version": "1.0.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "MvCameraControl.Net",
+        "Version": "3.4.0.1",
+        "Framework": false
+      },
+      {
+        "Name": "System.Drawing",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.ImageFile",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.Controls",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.PMAlign.Controls",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.Blob.Controls",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.CalibFix.Controls",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.Caliper.Controls",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "xbVP_Control",
+        "Version": "1.0.9792.29098",
+        "Framework": false
+      },
+      {
+        "Name": "PipeChanel",
+        "Version": "1.0.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Core",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Xml",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.ServiceProcess",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Display.Controls",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.Caliper",
+        "Version": "59.2.0.0",
+        "Framework": false
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.Caliper.dll",
+    "Name": "Cognex.VisionPro.Caliper",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Core",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Data",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Microsoft.VisualC",
+        "Version": "10.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.dll",
+    "Name": "Cognex.VisionPro",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Design",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Drawing",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Windows.Forms",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Core",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Runtime.Serialization.Formatters.Soap",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Xml",
+        "Version": "4.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.Core.dll",
+    "Name": "Cognex.VisionPro.Core",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.Interop.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "stdole",
+        "Version": "7.0.3300.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Core",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Data",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Drawing",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Runtime.Serialization.Formatters.Soap",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Windows.Forms",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Xml",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Microsoft.VisualC",
+        "Version": "10.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "stdole.dll",
+    "Name": "stdole",
+    "Version": "7.0.3300.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "1.0.3300.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.Interop.Core.dll",
+    "Name": "Cognex.VisionPro.Interop.Core",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "stdole",
+        "Version": "7.0.3300.0",
+        "Framework": false
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.Display.Controls.dll",
+    "Name": "Cognex.VisionPro.Display.Controls",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Windows.Forms",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.Interop.DisplayCtl",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Drawing",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.CorePlus",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.Interop.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Xml",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "stdole",
+        "Version": "7.0.3300.0",
+        "Framework": false
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.CorePlus.dll",
+    "Name": "Cognex.VisionPro.CorePlus",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.Interop.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro3D.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "stdole",
+        "Version": "7.0.3300.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Core",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Data",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Drawing",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Xml",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Microsoft.VisualC",
+        "Version": "10.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro3D.Core.dll",
+    "Name": "Cognex.VisionPro3D.Core",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.Interop.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Core",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Data",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Drawing",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Xml",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Microsoft.VisualC",
+        "Version": "10.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.Interop.DisplayCtl.dll",
+    "Name": "Cognex.VisionPro.Interop.DisplayCtl",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Interop.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "stdole",
+        "Version": "7.0.3300.0",
+        "Framework": false
+      }
+    ]
+  },
+  {
+    "File": "PipeChanel.dll",
+    "Name": "PipeChanel",
+    "Version": "1.0.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Core",
+        "Version": "4.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "xbVP_Control.dll",
+    "Name": "xbVP_Control",
+    "Version": "1.0.9792.29098",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Windows.Forms",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "CommonCls",
+        "Version": "1.0.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "halcondotnet",
+        "Version": "12.0.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.ImageFile",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "MvCameraControl.Net",
+        "Version": "3.4.0.1",
+        "Framework": false
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.PMAlign",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.CalibFix",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.QuickBuild.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.Controls",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.ToolGroup",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.Blob",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.ImageProcessing",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.Display.Controls",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.Caliper",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Drawing",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.QuickBuild.Controls",
+        "Version": "59.2.0.0",
+        "Framework": false
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.QuickBuild.Controls.dll",
+    "Name": "Cognex.VisionPro.QuickBuild.Controls",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Windows.Forms",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Controls",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.ToolGroup.Controls",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Design",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.QuickBuild.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.QuickBuild.IO",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Xml",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Drawing",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.ToolGroup",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Data",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Display.Controls",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.ResultsAnalysis",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.FG1394DCAM",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.DirectoryServices",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Runtime.Serialization.Formatters.Soap",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.ImageFile",
+        "Version": "59.2.0.0",
+        "Framework": false
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.ImageFile.dll",
+    "Name": "Cognex.VisionPro.ImageFile",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Core",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Data",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Microsoft.VisualC",
+        "Version": "10.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.FG1394DCAM.dll",
+    "Name": "Cognex.VisionPro.FG1394DCAM",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Core",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Data",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Microsoft.VisualC",
+        "Version": "10.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.ResultsAnalysis.dll",
+    "Name": "Cognex.VisionPro.ResultsAnalysis",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.ToolGroup.dll",
+    "Name": "Cognex.VisionPro.ToolGroup",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Windows.Forms",
+        "Version": "4.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.QuickBuild.IO.dll",
+    "Name": "Cognex.VisionPro.QuickBuild.IO",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.QuickBuild.Core.dll",
+    "Name": "Cognex.VisionPro.QuickBuild.Core",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.QuickBuild.IO",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.ImageFile",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.ToolGroup",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Windows.Forms",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.FG8100",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.FG8100L",
+        "Version": "59.2.0.0",
+        "Framework": false
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.FG8100L.dll",
+    "Name": "Cognex.VisionPro.FG8100L",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Core",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Data",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Microsoft.VisualC",
+        "Version": "10.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.FG8100.dll",
+    "Name": "Cognex.VisionPro.FG8100",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Core",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Data",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Microsoft.VisualC",
+        "Version": "10.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.ToolGroup.Controls.dll",
+    "Name": "Cognex.VisionPro.ToolGroup.Controls",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "Cognex.VisionPro.Controls",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Windows.Forms",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.ToolGroup",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Drawing",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Inspection.Controls",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Data",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.Inspection",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.Database",
+        "Version": "59.2.0.0",
+        "Framework": false
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.Database.dll",
+    "Name": "Cognex.VisionPro.Database",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.Inspection.dll",
+    "Name": "Cognex.VisionPro.Inspection",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Database",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.ToolGroup",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.ImageFile",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Xml",
+        "Version": "4.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.Inspection.Controls.dll",
+    "Name": "Cognex.VisionPro.Inspection.Controls",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "System.Windows.Forms",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Controls",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Inspection",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Drawing",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Data",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Display.Controls",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.Database",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.ToolGroup",
+        "Version": "59.2.0.0",
+        "Framework": false
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.Controls.dll",
+    "Name": "Cognex.VisionPro.Controls",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "PresentationFramework",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Xaml",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Windows.Forms",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "PresentationCore",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Drawing",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Display.Controls",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "WindowsBase",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Core",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "WindowsFormsIntegration",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro3D.Display.Controls",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Xml",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.CorePlus",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro3D.Graphic",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro3D.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.FGGigE",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "QWhale.Editor",
+        "Version": "1.62.4104.36377",
+        "Framework": false
+      },
+      {
+        "Name": "QWhale.Syntax",
+        "Version": "1.62.4104.36376",
+        "Framework": false
+      },
+      {
+        "Name": "QWhale.Syntax.Parsers",
+        "Version": "1.62.4104.36376",
+        "Framework": false
+      },
+      {
+        "Name": "System.Data",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.ToolGroup",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.ImageProcessing",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro3D",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.ImageFile",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "QWhale.Common",
+        "Version": "1.62.4104.36375",
+        "Framework": false
+      },
+      {
+        "Name": "System.Windows.Forms",
+        "Version": "2.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "mscorlib",
+        "Version": "2.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Drawing",
+        "Version": "2.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "QWhale.Common.dll",
+    "Name": "QWhale.Common",
+    "Version": "1.62.4104.36375",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "2.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Windows.Forms",
+        "Version": "2.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Drawing",
+        "Version": "2.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System",
+        "Version": "2.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro3D.dll",
+    "Name": "Cognex.VisionPro3D",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.CorePlus",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Core",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Data",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Drawing",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Windows.Forms",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Xml",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Microsoft.VisualC",
+        "Version": "10.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro3D.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.ImageProcessing.dll",
+    "Name": "Cognex.VisionPro.ImageProcessing",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.CorePlus",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Core",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Data",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Drawing",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Microsoft.VisualC",
+        "Version": "10.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "QWhale.Syntax.Parsers.dll",
+    "Name": "QWhale.Syntax.Parsers",
+    "Version": "1.62.4104.36376",
+    "References": [
+      {
+        "Name": "QWhale.Syntax",
+        "Version": "1.62.4104.36376",
+        "Framework": false
+      },
+      {
+        "Name": "mscorlib",
+        "Version": "2.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Windows.Forms",
+        "Version": "2.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Drawing",
+        "Version": "2.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "QWhale.Common",
+        "Version": "1.62.4104.36375",
+        "Framework": false
+      },
+      {
+        "Name": "System",
+        "Version": "2.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Xml",
+        "Version": "2.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Microsoft.VisualBasic",
+        "Version": "8.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "QWhale.Syntax.dll",
+    "Name": "QWhale.Syntax",
+    "Version": "1.62.4104.36376",
+    "References": [
+      {
+        "Name": "System",
+        "Version": "2.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "mscorlib",
+        "Version": "2.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "QWhale.Common",
+        "Version": "1.62.4104.36375",
+        "Framework": false
+      },
+      {
+        "Name": "System.Drawing",
+        "Version": "2.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Windows.Forms",
+        "Version": "2.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Xml",
+        "Version": "2.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "QWhale.Editor.dll",
+    "Name": "QWhale.Editor",
+    "Version": "1.62.4104.36377",
+    "References": [
+      {
+        "Name": "QWhale.Common",
+        "Version": "1.62.4104.36375",
+        "Framework": false
+      },
+      {
+        "Name": "QWhale.Syntax",
+        "Version": "1.62.4104.36376",
+        "Framework": false
+      },
+      {
+        "Name": "mscorlib",
+        "Version": "2.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Windows.Forms",
+        "Version": "2.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System",
+        "Version": "2.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Drawing",
+        "Version": "2.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Xml",
+        "Version": "2.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.FGGigE.dll",
+    "Name": "Cognex.VisionPro.FGGigE",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Core",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Data",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Microsoft.VisualC",
+        "Version": "10.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro3D.Graphic.dll",
+    "Name": "Cognex.VisionPro3D.Graphic",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.CorePlus",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro3D.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Core",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Data",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Drawing",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Windows.Forms",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Xml",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Microsoft.VisualC",
+        "Version": "10.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro3D.Display.Controls.dll",
+    "Name": "Cognex.VisionPro3D.Display.Controls",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "PresentationFramework",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Xaml",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Windows.Forms",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Drawing",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro3D.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro3D.Graphic",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "WindowsBase",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "PresentationCore",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "WindowsFormsIntegration",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "HelixToolkit.Wpf",
+        "Version": "2014.2.11.1",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.CorePlus",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro3D.DisplayImpl.HOOPS",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Core",
+        "Version": "4.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro3D.DisplayImpl.HOOPS.dll",
+    "Name": "Cognex.VisionPro3D.DisplayImpl.HOOPS",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Windows.Forms",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "hoops_mvo2120_cs12",
+        "Version": "21.20.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro3D.Graphic",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "PresentationCore",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "hics2120_cs12",
+        "Version": "21.20.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro3D.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "PresentationFramework",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Drawing",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "WindowsBase",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "hoops2120_cs12",
+        "Version": "21.20.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.CorePlus",
+        "Version": "59.2.0.0",
+        "Framework": false
+      }
+    ]
+  },
+  {
+    "File": "hoops2120_cs12.dll",
+    "Name": "hoops2120_cs12",
+    "Version": "21.20.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "hics2120_cs12.dll",
+    "Name": "hics2120_cs12",
+    "Version": "21.20.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "hoops_mvo2120_cs12.dll",
+    "Name": "hoops_mvo2120_cs12",
+    "Version": "21.20.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "hoops_stream2120_cs12",
+        "Version": "21.20.0.0",
+        "Framework": false
+      }
+    ]
+  },
+  {
+    "File": "hoops_stream2120_cs12.dll",
+    "Name": "hoops_stream2120_cs12",
+    "Version": "21.20.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "HelixToolkit.Wpf.dll",
+    "Name": "HelixToolkit.Wpf",
+    "Version": "2014.2.11.1",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "PresentationFramework",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Xaml",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "PresentationCore",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Xml",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "WindowsBase",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Core",
+        "Version": "4.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.Blob.dll",
+    "Name": "Cognex.VisionPro.Blob",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.CorePlus",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.ImageProcessing",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Core",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Data",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Drawing",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Windows.Forms",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Xml",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Microsoft.VisualC",
+        "Version": "10.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.CalibFix.dll",
+    "Name": "Cognex.VisionPro.CalibFix",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.CorePlus",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.Interop.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Core",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Data",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Microsoft.VisualC",
+        "Version": "10.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.PMAlign.dll",
+    "Name": "Cognex.VisionPro.PMAlign",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Core",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Data",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Microsoft.VisualC",
+        "Version": "10.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "MvCameraControl.Net.dll",
+    "Name": "MvCameraControl.Net",
+    "Version": "3.4.0.1",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "2.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System",
+        "Version": "2.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "halcondotnet.dll",
+    "Name": "halcondotnet",
+    "Version": "12.0.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "2.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Windows.Forms",
+        "Version": "2.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "PresentationFramework",
+        "Version": "3.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System",
+        "Version": "2.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Drawing",
+        "Version": "2.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "PresentationCore",
+        "Version": "3.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "WindowsBase",
+        "Version": "3.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "CommonCls.dll",
+    "Name": "CommonCls",
+    "Version": "1.0.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "MvCameraControl.Net",
+        "Version": "3.4.0.1",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "halcondotnet",
+        "Version": "12.0.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.ImageProcessing",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.ImageFile",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Drawing",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "OpenCvSharp",
+        "Version": "1.0.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Xml",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Windows.Forms",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Management",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Newtonsoft.Json",
+        "Version": "13.0.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "OpenCvSharp.Extensions",
+        "Version": "1.0.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Core",
+        "Version": "4.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "OpenCvSharp.Extensions.dll",
+    "Name": "OpenCvSharp.Extensions",
+    "Version": "1.0.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Core",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "OpenCvSharp",
+        "Version": "1.0.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Drawing",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "PresentationCore",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "WindowsBase",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "PresentationFramework",
+        "Version": "4.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "OpenCvSharp.dll",
+    "Name": "OpenCvSharp",
+    "Version": "1.0.0.0",
+    "References": [
+      {
+        "Name": "netstandard",
+        "Version": "2.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Memory",
+        "Version": "4.0.1.1",
+        "Framework": false
+      },
+      {
+        "Name": "System.Runtime.CompilerServices.Unsafe",
+        "Version": "6.0.0.0",
+        "Framework": false
+      }
+    ]
+  },
+  {
+    "File": "System.Runtime.CompilerServices.Unsafe.dll",
+    "Name": "System.Runtime.CompilerServices.Unsafe",
+    "Version": "6.0.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "System.Memory.dll",
+    "Name": "System.Memory",
+    "Version": "4.0.1.2",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Numerics.Vectors",
+        "Version": "4.1.4.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Runtime.CompilerServices.Unsafe",
+        "Version": "4.0.4.1",
+        "Framework": false
+      },
+      {
+        "Name": "System.Buffers",
+        "Version": "4.0.3.0",
+        "Framework": false
+      }
+    ]
+  },
+  {
+    "File": "System.Buffers.dll",
+    "Name": "System.Buffers",
+    "Version": "4.0.3.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "System.Numerics.Vectors.dll",
+    "Name": "System.Numerics.Vectors",
+    "Version": "4.1.4.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Numerics",
+        "Version": "4.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "Newtonsoft.Json.dll",
+    "Name": "Newtonsoft.Json",
+    "Version": "13.0.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Numerics",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Xml",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Xml.Linq",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Core",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Runtime.Serialization",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Data",
+        "Version": "4.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.Caliper.Controls.dll",
+    "Name": "Cognex.VisionPro.Caliper.Controls",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "System.Windows.Forms",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Controls",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Caliper",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.Display.Controls",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Drawing",
+        "Version": "4.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.CalibFix.Controls.dll",
+    "Name": "Cognex.VisionPro.CalibFix.Controls",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "Cognex.VisionPro.Controls",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Windows.Forms",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.CalibFix",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.CalibFixPlus",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Drawing",
+        "Version": "4.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.CalibFixPlus.dll",
+    "Name": "Cognex.VisionPro.CalibFixPlus",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.CalibFix",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.CorePlus",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.Interop.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro3D.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro3D",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "stdole",
+        "Version": "7.0.3300.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Core",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Data",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Drawing",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Xml",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Microsoft.VisualC",
+        "Version": "10.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.Blob.Controls.dll",
+    "Name": "Cognex.VisionPro.Blob.Controls",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "Cognex.VisionPro.Controls",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Blob",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Windows.Forms",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Drawing",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Display.Controls",
+        "Version": "59.2.0.0",
+        "Framework": false
+      }
+    ]
+  },
+  {
+    "File": "Cognex.VisionPro.PMAlign.Controls.dll",
+    "Name": "Cognex.VisionPro.PMAlign.Controls",
+    "Version": "59.2.0.0",
+    "References": [
+      {
+        "Name": "Cognex.VisionPro.Controls",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Windows.Forms",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "mscorlib",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.PMAlign",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.Core",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro.Display.Controls",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "Cognex.VisionPro",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Drawing",
+        "Version": "4.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "Cognex.VisionPro.ImageFile",
+        "Version": "59.2.0.0",
+        "Framework": false
+      },
+      {
+        "Name": "System.Runtime.Serialization.Formatters.Soap",
+        "Version": "4.0.0.0",
+        "Framework": true
+      }
+    ]
+  },
+  {
+    "File": "System.Resources.Extensions.dll",
+    "Name": "System.Resources.Extensions",
+    "Version": "5.0.0.0",
+    "References": [
+      {
+        "Name": "netstandard",
+        "Version": "2.0.0.0",
+        "Framework": true
+      },
+      {
+        "Name": "System.Memory",
+        "Version": "4.0.1.1",
+        "Framework": false
+      }
+    ]
+  }
+]

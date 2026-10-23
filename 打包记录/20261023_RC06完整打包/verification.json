@@ -1,0 +1,316 @@
+{
+  "ReleaseId": "20261023_50Series_RC06_Installer",
+  "Version": "2026.10.23.6",
+  "Setup": {
+    "Path": "E:\\VB_Det_PACK\\20261023_50Series_RC06_Installer\\离线交付\\电极帽缺陷检测_Setup.exe",
+    "Bytes": 464073376,
+    "SHA256": "6FEA5E4681054D007D17C011981280F9634E65934D7A2A7F66D023B501077F50",
+    "Signed": false
+  },
+  "Delivery": "E:\\VB_Det_PACK\\20261023_50Series_RC06_Installer\\离线交付",
+  "BuildAndProtection": {
+    "PublicBin": "Unchanged",
+    "ProtectedFileCount": 701,
+    "FreshCompilerProjects": 11,
+    "Solution": "VisionDection.sln",
+    "SourceChecks": 51,
+    "Dependencies": [
+      {
+        "Assembly": "System.Memory",
+        "Directory": "E:\\jieyawenjian\\VB_Det\\bin",
+        "Version": "4.0.1.2"
+      },
+      {
+        "Assembly": "System.Runtime.CompilerServices.Unsafe",
+        "Directory": "E:\\jieyawenjian\\VB_Det\\bin",
+        "Version": "6.0.0.0"
+      },
+      {
+        "Assembly": "System.Buffers",
+        "Directory": "E:\\jieyawenjian\\VB_Det\\bin",
+        "Version": "4.0.3.0"
+      },
+      {
+        "Assembly": "System.Numerics.Vectors",
+        "Directory": "E:\\jieyawenjian\\VB_Det\\bin",
+        "Version": "4.1.4.0"
+      },
+      {
+        "Assembly": "System.Memory",
+        "Directory": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\Build\\Output",
+        "Version": "4.0.1.2"
+      },
+      {
+        "Assembly": "System.Runtime.CompilerServices.Unsafe",
+        "Directory": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\Build\\Output",
+        "Version": "6.0.0.0"
+      },
+      {
+        "Assembly": "System.Buffers",
+        "Directory": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\Build\\Output",
+        "Version": "4.0.3.0"
+      },
+      {
+        "Assembly": "System.Numerics.Vectors",
+        "Directory": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\Build\\Output",
+        "Version": "4.1.4.0"
+      },
+      {
+        "Assembly": "System.Memory",
+        "Directory": "E:\\VB_Det_PACK\\20261023_50Series_RC06_Installer\\Input\\App",
+        "Version": "4.0.1.2"
+      },
+      {
+        "Assembly": "System.Runtime.CompilerServices.Unsafe",
+        "Directory": "E:\\VB_Det_PACK\\20261023_50Series_RC06_Installer\\Input\\App",
+        "Version": "6.0.0.0"
+      },
+      {
+        "Assembly": "System.Buffers",
+        "Directory": "E:\\VB_Det_PACK\\20261023_50Series_RC06_Installer\\Input\\App",
+        "Version": "4.0.3.0"
+      },
+      {
+        "Assembly": "System.Numerics.Vectors",
+        "Directory": "E:\\VB_Det_PACK\\20261023_50Series_RC06_Installer\\Input\\App",
+        "Version": "4.1.4.0"
+      }
+    ],
+    "ManagedFiles": 99,
+    "Configuration": "Debug/x64",
+    "OriginalChanges": [
+      "E:\\jieyawenjian\\VB_Det\\VisionApplication\\Properties\\AssemblyInfo.cs"
+    ],
+    "HardwareValidated": false,
+    "Errors": 0,
+    "Assemblies": [
+      {
+        "SHA256": "2FA6061ABBEE7B53E4C68FC660E892BB1A96CFF375E6DB3219F8145385A4AAD2",
+        "File": "电极帽缺陷检测.exe",
+        "References": [
+          {
+            "Name": "CommonCls",
+            "Referenced": "1.0.0.0",
+            "Actual": "1.0.0.0"
+          },
+          {
+            "Name": "xbVP_Control",
+            "Referenced": "1.0.9792.29098",
+            "Actual": "1.0.9792.29098"
+          },
+          {
+            "Name": "PipeChanel",
+            "Referenced": "1.0.0.0",
+            "Actual": "1.0.0.0"
+          }
+        ],
+        "Version": "1.0.0.0"
+      },
+      {
+        "SHA256": "B6A3D78CA6779A7FC3258B5336A58C38D9B0F94BFB5CB8D86F8DF59A4BD57018",
+        "File": "CommonCls.dll",
+        "References": [],
+        "Version": "1.0.0.0"
+      },
+      {
+        "SHA256": "5C9F8B66C56C96C8EAC7F4309AACB98A2CC1582F660D7874BC71750A3469DD2D",
+        "File": "xbVP_Control.dll",
+        "References": [
+          {
+            "Name": "CommonCls",
+            "Referenced": "1.0.0.0",
+            "Actual": "1.0.0.0"
+          }
+        ],
+        "Version": "1.0.9792.29098"
+      },
+      {
+        "SHA256": "41569C60893F5C16EDAAE7A2934B1373504F2859EEB694729CA73149C4E1C678",
+        "File": "PipeChanel.dll",
+        "References": [],
+        "Version": "1.0.0.0"
+      }
+    ],
+    "AuthorizationChecks": 48,
+    "FirstBuildWarnings": 80,
+    "VPPHash": "ABF58B941443C87812DC8D32514957E4AA140C5FE8144C0233DA584D439DD5EB",
+    "PrincipalBuilds": [
+      "CommonCls",
+      "VisionControl",
+      "VisionApplication"
+    ],
+    "PublicBinFiles": 274,
+    "FinalBuildWarnings": 46,
+    "SaveRoundtripPassed": true
+  },
+  "InstallerTests": [
+    {
+      "Passed": true,
+      "Time": "2026-10-23T16:27:50.1590593+08:00",
+      "Evidence": {
+        "ExitCode": 0,
+        "AllowMissingDependencies": false,
+        "Target": "C:\\Program Files\\ElectrodeDet",
+        "AuditDataRoot": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\InstallerData"
+      },
+      "Test": "New-strict-install-and-complete-manifest"
+    },
+    {
+      "Passed": true,
+      "Time": "2026-10-23T16:30:02.5834636+08:00",
+      "Evidence": {
+        "ExitCode": 0,
+        "AllowMissingDependencies": false,
+        "Target": "C:\\Program Files\\ElectrodeDet",
+        "AuditDataRoot": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\InstallerData"
+      },
+      "Test": "Repair-strict-install-and-complete-manifest"
+    },
+    {
+      "Passed": true,
+      "Time": "2026-10-23T16:35:00.2281456+08:00",
+      "Evidence": {
+        "ExitCode": 0,
+        "AllowMissingDependencies": false,
+        "Target": "C:\\Program Files\\ElectrodeDet",
+        "AuditDataRoot": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\InstallerData"
+      },
+      "Test": "Repair-strict-install-and-complete-manifest"
+    },
+    {
+      "Passed": true,
+      "Time": "2026-10-23T16:38:14.4851800+08:00",
+      "Evidence": {
+        "ExitCode": 10
+      },
+      "Test": "Post-install-failure-restores-software-and-retains-original-parameters"
+    },
+    {
+      "Passed": true,
+      "Time": "2026-10-23T16:38:35.1113669+08:00",
+      "Evidence": true,
+      "Test": "Uninstall-removes-software-preserves-field-data"
+    },
+    {
+      "Passed": true,
+      "Time": "2026-10-23T16:39:26.5952440+08:00",
+      "Evidence": {
+        "ExitCode": 0,
+        "AllowMissingDependencies": false,
+        "Target": "C:\\Program Files\\ElectrodeDet",
+        "AuditDataRoot": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\InstallerData"
+      },
+      "Test": "RC04-strict-install-and-complete-manifest"
+    },
+    {
+      "Passed": true,
+      "Time": "2026-10-23T16:41:17.2929659+08:00",
+      "Evidence": {
+        "ExitCode": 0,
+        "AllowMissingDependencies": false,
+        "Target": "C:\\Program Files\\ElectrodeDet",
+        "AuditDataRoot": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\InstallerData"
+      },
+      "Test": "Upgrade04-strict-install-and-complete-manifest"
+    },
+    {
+      "Passed": true,
+      "Time": "2026-10-23T16:41:37.1826997+08:00",
+      "Evidence": true,
+      "Test": "Uninstall-removes-software-preserves-field-data"
+    },
+    {
+      "Passed": true,
+      "Time": "2026-10-23T16:42:27.9250898+08:00",
+      "Evidence": {
+        "ExitCode": 0,
+        "AllowMissingDependencies": false,
+        "Target": "C:\\Program Files\\ElectrodeDet",
+        "AuditDataRoot": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\InstallerData",
+        "SetupSHA256": "8F62CE0050B4516273E255AD60A1F5F7EA24599C52D9926CCB94A4D7B27DEF26"
+      },
+      "Test": "RC05-strict-install-and-complete-manifest"
+    },
+    {
+      "Passed": true,
+      "Time": "2026-10-23T16:44:18.5494911+08:00",
+      "Evidence": {
+        "ExitCode": 0,
+        "AllowMissingDependencies": false,
+        "Target": "C:\\Program Files\\ElectrodeDet",
+        "AuditDataRoot": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\InstallerData",
+        "SetupSHA256": "77851FEF050CB09BC42B4D9334A294CA4F5DB7C572D752365E459834397CE033"
+      },
+      "Test": "Upgrade05-strict-install-and-complete-manifest"
+    },
+    {
+      "Passed": true,
+      "Time": "2026-10-23T16:44:35.3753228+08:00",
+      "Evidence": true,
+      "Test": "Uninstall-removes-software-preserves-field-data"
+    },
+    {
+      "Passed": true,
+      "Time": "2026-10-23T16:46:16.7404039+08:00",
+      "Evidence": {
+        "ExitCode": 0,
+        "AllowMissingDependencies": false,
+        "Target": "C:\\Program Files\\ElectrodeDet",
+        "AuditDataRoot": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\InstallerDataNew_164435",
+        "SetupSHA256": "77851FEF050CB09BC42B4D9334A294CA4F5DB7C572D752365E459834397CE033"
+      },
+      "Test": "New-strict-install-and-complete-manifest"
+    },
+    {
+      "Passed": true,
+      "Time": "2026-10-23T16:46:37.9444310+08:00",
+      "Evidence": true,
+      "Test": "Uninstall-removes-software-preserves-field-data"
+    },
+    {
+      "Passed": true,
+      "Time": "2026-10-23T16:50:22.6010301+08:00",
+      "Evidence": {
+        "ExitCode": 0,
+        "AllowMissingDependencies": false,
+        "Target": "C:\\Program Files\\ElectrodeDet",
+        "AuditDataRoot": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\InstallerDataNew_164843",
+        "SetupSHA256": "6FEA5E4681054D007D17C011981280F9634E65934D7A2A7F66D023B501077F50"
+      },
+      "Test": "New-strict-install-and-complete-manifest"
+    },
+    {
+      "Passed": true,
+      "Time": "2026-10-23T16:51:45.2397033+08:00",
+      "Evidence": true,
+      "Test": "Uninstall-removes-software-preserves-field-data"
+    }
+  ],
+  "RealFrameGpu": {
+    "Jobs": 2,
+    "Runs": 4,
+    "ReturnCodes": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Boxes": [
+      16,
+      16,
+      24,
+      24
+    ],
+    "Evidence": "GPU-RealFrames/inference.txt"
+  },
+  "VppSaveRoundtrip": "Checks/SaveRoundtrip.txt",
+  "ManagedFiles": 99,
+  "OriginalBinUnchanged": true,
+  "FieldAcceptancePending": [
+    "target 5070 offline",
+    "real non-administrator Windows account",
+    "real camera/serial/physical IO/external trigger",
+    "measurement accuracy",
+    "long stability"
+  ]
+}

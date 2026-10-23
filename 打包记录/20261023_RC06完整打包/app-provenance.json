@@ -1,0 +1,77 @@
+[
+  {
+    "File": "电极帽缺陷检测.exe",
+    "Source": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\Build\\Output\\电极帽缺陷检测.exe",
+    "SHA256": "2FA6061ABBEE7B53E4C68FC660E892BB1A96CFF375E6DB3219F8145385A4AAD2"
+  },
+  {
+    "File": "电极帽缺陷检测.exe.config",
+    "Source": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\Build\\Output\\电极帽缺陷检测.exe.config",
+    "SHA256": "89E6A1307E22B908688861F05D89F13B0C7FF5300663B5742D323D5FEF774133"
+  },
+  {
+    "File": "CommonCls.dll",
+    "Source": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\Build\\Output\\CommonCls.dll",
+    "SHA256": "B6A3D78CA6779A7FC3258B5336A58C38D9B0F94BFB5CB8D86F8DF59A4BD57018"
+  },
+  {
+    "File": "xbVP_Control.dll",
+    "Source": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\Build\\Output\\xbVP_Control.dll",
+    "SHA256": "5C9F8B66C56C96C8EAC7F4309AACB98A2CC1582F660D7874BC71750A3469DD2D"
+  },
+  {
+    "File": "PipeChanel.dll",
+    "Source": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261023_RC06完整打包\\Build\\Output\\PipeChanel.dll",
+    "SHA256": "41569C60893F5C16EDAAE7A2934B1373504F2859EEB694729CA73149C4E1C678"
+  },
+  {
+    "File": "QWhale.Editor.dll",
+    "Source": "C:\\Windows\\assembly\\GAC_MSIL\\QWhale.Editor\\1.62.4104.36377__da632fd1713dff10\\QWhale.Editor.dll",
+    "SHA256": "0996592819F846D77768F74E4F94C9318D49883AB5D472B89E070F8BBBA45E10"
+  },
+  {
+    "File": "QWhale.Syntax.dll",
+    "Source": "C:\\Windows\\assembly\\GAC_MSIL\\QWhale.Syntax\\1.62.4104.36376__da632fd1713dff10\\QWhale.Syntax.dll",
+    "SHA256": "6482AC684666D2EBFF329375F05BD9C01A9DB6B66BA53EB4BE60A55C662FB05A"
+  },
+  {
+    "File": "QWhale.Syntax.Parsers.dll",
+    "Source": "C:\\Windows\\assembly\\GAC_MSIL\\QWhale.Syntax.Parsers\\1.62.4104.36376__da632fd1713dff10\\QWhale.Syntax.Parsers.dll",
+    "SHA256": "749CED8E2BD1C31898BDADF1BAE295E5CEF9D458ECA2EF5486EC1CF77431A128"
+  },
+  {
+    "File": "QWhale.Common.dll",
+    "Source": "C:\\Windows\\assembly\\GAC_MSIL\\QWhale.Common\\1.62.4104.36375__da632fd1713dff10\\QWhale.Common.dll",
+    "SHA256": "AC2135FD8A1D1441346F56CE648AA166FFFF0BBE6DAAEDC57F95470676CA751B"
+  },
+  {
+    "File": "HelixToolkit.Wpf.dll",
+    "Source": "C:\\Windows\\Microsoft.NET\\assembly\\GAC_MSIL\\HelixToolkit.Wpf\\v4.0_2014.2.11.1__52aa3500039caf0d\\HelixToolkit.Wpf.dll",
+    "SHA256": "C2EE076853A18535F3C884BE8FEDE4272431A5D3B076E9630E03B474A4009732"
+  },
+  {
+    "File": "Cognex.VisionPro3D.DisplayImpl.HOOPS.dll",
+    "Source": "C:\\Windows\\Microsoft.NET\\assembly\\GAC_64\\Cognex.VisionPro3D.DisplayImpl.HOOPS\\v4.0_59.2.0.0__ef0f902af9dee505\\Cognex.VisionPro3D.DisplayImpl.HOOPS.dll",
+    "SHA256": "3EE38B333C027A3EEF90251E92EB37ECB21FDC7B3B16A09E2785BA83D6310BCE"
+  },
+  {
+    "File": "hoops_mvo2120_cs12.dll",
+    "Source": "C:\\Windows\\Microsoft.NET\\assembly\\GAC_64\\hoops_mvo2120_cs12\\v4.0_21.20.0.0__5719c287a5a3450e\\hoops_mvo2120_cs12.dll",
+    "SHA256": "EFDE471CC1F3E1F9884EBE346F507358EEE689090F4346528C585CC5131D078E"
+  },
+  {
+    "File": "hics2120_cs12.dll",
+    "Source": "C:\\Windows\\Microsoft.NET\\assembly\\GAC_64\\hics2120_cs12\\v4.0_21.20.0.0__5719c287a5a3450e\\hics2120_cs12.dll",
+    "SHA256": "126611C2D372E87DD139E9010CD8567805C6AA706E3B4D595AB07D2AE58D9CA6"
+  },
+  {
+    "File": "hoops2120_cs12.dll",
+    "Source": "C:\\Windows\\Microsoft.NET\\assembly\\GAC_64\\hoops2120_cs12\\v4.0_21.20.0.0__5719c287a5a3450e\\hoops2120_cs12.dll",
+    "SHA256": "A628D0C98A9F73F7DA2F4FB221CC1647E7BC5EA0677075F1ACF3986BC7777DDE"
+  },
+  {
+    "File": "hoops_stream2120_cs12.dll",
+    "Source": "C:\\Windows\\Microsoft.NET\\assembly\\GAC_64\\hoops_stream2120_cs12\\v4.0_21.20.0.0__5719c287a5a3450e\\hoops_stream2120_cs12.dll",
+    "SHA256": "2B166996F82287B47953D8CF2032770371135BAF25EBFE39DD974029A1F55250"
+  }
+]

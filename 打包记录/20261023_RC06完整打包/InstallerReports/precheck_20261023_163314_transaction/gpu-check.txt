@@ -1,0 +1,4 @@
+﻿PASS: 99 RC06 release files match SHA256.
+正在检查运行环境，请稍候...
+PASS: 实际CUDA12.8、cuDNN9.14组件路径一致，推理成功且无版本不匹配警告。记录：C:\ProgramData\ElectrodeDet\Logs\Installer\precheck_20261023_163314_transaction\GPU\launch_20261023_163438_299_7292.json
+

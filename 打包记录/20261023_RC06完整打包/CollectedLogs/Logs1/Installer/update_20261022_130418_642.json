@@ -1,0 +1,40 @@
+﻿{
+    "State":  "Completed",
+    "BackupId":  "20261022_130422_1ba4f773",
+    "BaseReleaseId":  "RC05_TEST_ONLY_WITH_OBSOLETE",
+    "TargetReleaseId":  "RC05_TEST_ONLY_REMOVED",
+    "TargetManifestSHA256":  "998634F8C2B20FC71237883F9E4A939DB12659942878D530FE9C201B2C5033C7",
+    "Files":  [
+                  {
+                      "RelativePath":  "Release.json",
+                      "Existed":  true,
+                      "SHA256":  "457598B6CE2DA16B1EF64EA1FB92884BD4BDD22D63B788CD540818DDAA85BFEE"
+                  },
+                  {
+                      "RelativePath":  "Maintenance\\TEST_ONLY_ObsoleteUI.txt",
+                      "Existed":  true,
+                      "SHA256":  "61D94CA642F7114D1CDEF1C5D32FD381D9F0C281C2CDA20635CC51879F807AE8"
+                  },
+                  {
+                      "RelativePath":  "payload-manifest.csv",
+                      "Existed":  true,
+                      "SHA256":  "F6897BBFF4D000CBE0B7F21511988B4E6E7A684B4BC8F225B8B827D75ECC6F54"
+                  },
+                  {
+                      "RelativePath":  "payload-manifest.sha256",
+                      "Existed":  true,
+                      "SHA256":  "706753535F9CB5E154D2DB6C9D8255AD7BF91C96F62FC3210D1D870C88869F89"
+                  },
+                  {
+                      "RelativePath":  "RuntimePaths.json",
+                      "Existed":  true,
+                      "SHA256":  "FA40802D7DC74B6ED4908DDBF975AF0B7CC6018764E5F5D0A31E19DC5F298BB2"
+                  },
+                  {
+                      "RelativePath":  "RuntimePaths.json.bak",
+                      "Existed":  true,
+                      "SHA256":  "FA40802D7DC74B6ED4908DDBF975AF0B7CC6018764E5F5D0A31E19DC5F298BB2"
+                  }
+              ],
+    "Time":  "2026-10-22T13:04:22.1484349+08:00"
+}
