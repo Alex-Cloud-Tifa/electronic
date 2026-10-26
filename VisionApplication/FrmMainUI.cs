@@ -3622,6 +3622,12 @@ namespace VisionApplication
      
         private async void FrmMainUI_FormClosing(object sender, FormClosingEventArgs e)
         {
+            if (System.Threading.Volatile.Read(ref manualSingleRunActive) != 0)
+            {
+                e.Cancel = true;
+                RejectLightChangeDuringSingleRun();
+                return;
+            }
             if (!parametersLoaded)
             {
                 timer1.Stop();
@@ -5436,6 +5442,7 @@ namespace VisionApplication
         /// </summary>
         private void LightControlTurnOn()
         {
+            if (RejectLightChangeDuringSingleRun()) return;
             int cameraIndex;
             int lightJobIndex;
             if (!TryGetSelectedCameraBinding(out cameraIndex, out lightJobIndex))
@@ -7544,6 +7551,7 @@ namespace VisionApplication
         //关闭串口
         public bool disconnect()
         {
+            if (RejectLightChangeDuringSingleRun()) return false;
             bool allClosed = true;
             try {
                 // 光源槽可能共用同一对象，每个物理端口只关闭和释放一次。
@@ -9241,7 +9249,12 @@ namespace VisionApplication
         /// <param name="syncMode">true: 同步执行所有启用工位；false: 仅执行当前选中的工位</param>
         private void RunOneTimeThread(bool syncMode)
         {
-            if (!EnsureBusinessReady("运行检测")) return;
+            if (!EnsureBusinessReady("运行检测"))
+            {
+                System.Threading.Interlocked.Exchange(ref manualSingleRunActive, 0);
+                vpWin.bMainTaskFinished = true;
+                return;
+            }
 
             // 1. 确定需要执行的工位列表
             List<int> jobIndices = new List<int>();
@@ -9287,14 +9300,18 @@ namespace VisionApplication
             int activeIOJobIndex = -1;
             bool independentVisionJobs = syncMode && cup.p_VPPRTP.bVisionInfer;
             bool ioFeedbackCancelled = false;
+            Dictionary<int, SingleRunLight> singleRunLights = null;
             try
             {
                 rts.iIsRunning = 1;
                 vpWin.bMainTaskFinished = false;
 
+                singleRunLights = PrepareSingleRunLights(jobIndices);
                 // 顺序执行每个工位（若需并行，可改为 Parallel.ForEach 或 Task 并行）
                 foreach (int jobIndex in jobIndices)
                 {
+                    try
+                    {
                     string ioFeedbackError;
                     if (!ioFeedbackCancelled && !TryBeginIOFeedbackRun(jobIndex, !syncMode,
                         out activeIOCycleToken, out ioFeedbackError))
@@ -9307,12 +9324,20 @@ namespace VisionApplication
                     }
                     activeIOJobIndex = jobIndex;
 
+                    if (!BeginSingleRunLight(jobIndex, singleRunLights))
+                    {
+                        AbortIOFeedbackCycle(jobIndex, activeIOCycleToken, "单次检测开灯失败");
+                        ioFeedbackCancelled = true;
+                        if (independentVisionJobs) continue;
+                        break;
+                    }
+
                     // VPP入口先检查/恢复该工位busy，再初始化完成标志。
                     if (!cup.p_VPPRTP.bVisionInfer)
                         vpWin._bRunOneTimeFinished[jobIndex] = 0;
 
                     // 执行该工位的检测
-                    if (!vpWin.RunOneTime(jobIndex))
+                    if (!vpWin.RunOneTime(jobIndex, singleRunLights.ContainsKey(jobIndex)))
                     {
                         // 启动失败，强制标记完成并记录错误
                         vpWin._bRunOneTimeFinished[jobIndex] = 2;
@@ -9339,6 +9364,7 @@ namespace VisionApplication
                         count++;
                     }
 
+                    CompleteSingleRunLight(jobIndex, singleRunLights);
                     if (vpWin._bRunOneTimeFinished[jobIndex] != 2)
                     {
                         vpWin.FailDetectionStatistics(jobIndex, statisticsRunToken);
@@ -9379,16 +9405,19 @@ namespace VisionApplication
 
                     if (jobRunFailed && syncMode && activeIOCycleToken > 0)
                         break;
+                    }
+                    finally
+                    {
+                        CompleteSingleRunLight(jobIndex, singleRunLights);
+                    }
                 }
 
                 rts.iIsRunning = 0;
-                vpWin.bMainTaskFinished = true;
             }
             catch (Exception ex)
             {
                 AbortIOFeedbackCycle(activeIOJobIndex, activeIOCycleToken, "单次运行异常");
                 rts.iIsRunning = -1;
-                vpWin.bMainTaskFinished = true;
                 operLog.iEventStatus = -1;
                 operLog.strOperEvent = "单次运行异常";
                 operLog.strFailReason = ex.Message;
@@ -9396,6 +9425,9 @@ namespace VisionApplication
             }
             finally
             {
+                // 正常、启动失败、超时及异常都在释放单次占用前关闭本轮光源。
+                CloseSingleRunLights(singleRunLights);
+                vpWin.bMainTaskFinished = true;
                 // 恢复按钮样式（在 UI 线程执行）
                 System.Threading.Interlocked.Exchange(ref manualSingleRunActive, 0);
                 if (btFunRunOneTime.InvokeRequired)

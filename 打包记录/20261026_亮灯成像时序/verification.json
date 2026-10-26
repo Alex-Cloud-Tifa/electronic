@@ -1,0 +1,128 @@
+{
+  "solution": "VisionDection.sln",
+  "configuration": "Debug/x64",
+  "solutionProjects": 11,
+  "buildOutput": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261026_亮灯成像时序\\Build\\Output",
+  "protectedFiles": 335,
+  "publicBinFiles": 274,
+  "protectedChanges": 0,
+  "behaviorChecks": "TOTAL 134 PASS; extracted production methods with simulated SDK/serial/algorithm boundaries; no physical hardware exercised",
+  "realAssemblyChecks": "TOTAL 22 real assembly checks PASS; no device or production process started",
+  "assemblies": [
+    {
+      "name": "CommonCls.dll",
+      "assemblyVersion": "1.0.0.0",
+      "sha256": "FBA6CA25B2579EF2E57D9F745416CC2E9F002EA8ABC664A8A63E9A50857FF7A8"
+    },
+    {
+      "name": "xbVP_Control.dll",
+      "assemblyVersion": "1.0.9795.22130",
+      "sha256": "1E22700B168486C4D3137CB6613812E1E087E89F20F435AD6FD70AAC43215493"
+    },
+    {
+      "name": "PipeChanel.dll",
+      "assemblyVersion": "1.0.0.0",
+      "sha256": "B00F1A70EBE8EE6BDF17053C8D6C69E5145BC4A093E7493DB4C217D71612ECB9"
+    },
+    {
+      "name": "电极帽缺陷检测.exe",
+      "assemblyVersion": "1.0.0.0",
+      "sha256": "84EAE39E41338BF85870AFA84075EBFF70444E98DB235C54BFDF9AB1A3294A64"
+    }
+  ],
+  "dependencies": [
+    {
+      "directory": "E:\\jieyawenjian\\VB_Det/bin",
+      "name": "System.Memory",
+      "version": "4.0.1.2",
+      "redirect": "4.0.1.2"
+    },
+    {
+      "directory": "E:\\jieyawenjian\\VB_Det/bin",
+      "name": "System.Buffers",
+      "version": "4.0.3.0",
+      "redirect": "4.0.3.0"
+    },
+    {
+      "directory": "E:\\jieyawenjian\\VB_Det/bin",
+      "name": "System.Numerics.Vectors",
+      "version": "4.1.4.0",
+      "redirect": "4.1.4.0"
+    },
+    {
+      "directory": "E:\\jieyawenjian\\VB_Det/bin",
+      "name": "System.Runtime.CompilerServices.Unsafe",
+      "version": "6.0.0.0",
+      "redirect": "6.0.0.0"
+    },
+    {
+      "directory": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261026_亮灯成像时序\\Build\\Output",
+      "name": "System.Memory",
+      "version": "4.0.1.2",
+      "redirect": "4.0.1.2"
+    },
+    {
+      "directory": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261026_亮灯成像时序\\Build\\Output",
+      "name": "System.Buffers",
+      "version": "4.0.3.0",
+      "redirect": "4.0.3.0"
+    },
+    {
+      "directory": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261026_亮灯成像时序\\Build\\Output",
+      "name": "System.Numerics.Vectors",
+      "version": "4.1.4.0",
+      "redirect": "4.1.4.0"
+    },
+    {
+      "directory": "E:\\jieyawenjian\\VB_Det\\打包记录\\20261026_亮灯成像时序\\Build\\Output",
+      "name": "System.Runtime.CompilerServices.Unsafe",
+      "version": "6.0.0.0",
+      "redirect": "6.0.0.0"
+    }
+  ],
+  "deployed": false,
+  "physicalHardwareTested": false,
+  "buildLogs": [
+    "Build/solution-build.log",
+    "Build/CommonCls-build.log",
+    "Build/VisionControl-build.log",
+    "Build/VisionApplication-build.log",
+    "Build/solution-final.log"
+  ],
+  "buildResults": {
+    "Build/solution-build.log": {
+      "warnings": 80,
+      "errors": 0
+    },
+    "Build/CommonCls-build.log": {
+      "warnings": 13,
+      "errors": 0
+    },
+    "Build/VisionControl-build.log": {
+      "warnings": 21,
+      "errors": 0
+    },
+    "Build/VisionApplication-build.log": {
+      "warnings": 0,
+      "errors": 0
+    },
+    "Build/solution-final.log": {
+      "warnings": 46,
+      "errors": 0
+    }
+  },
+  "solutionProjectNames": [
+    "VisionApplication",
+    "VisionControl",
+    "CommonCls",
+    "ParamSet",
+    "LS_UartAssist",
+    "PerMang",
+    "CamDebug",
+    "BJJCZ",
+    "PipeChanel",
+    "xbDet",
+    "MarkManager"
+  ],
+  "actualCompilerReferences": "Build/Output: CommonCls -> VisionControl -> VisionApplication; original ProjectReference entries retained"
+}

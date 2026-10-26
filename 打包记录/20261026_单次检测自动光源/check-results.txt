@@ -1,0 +1,108 @@
+PASS DEEP/SEPARATE/0 fresh frames per selected job
+PASS DEEP/SEPARATE/0 transition buffers returned
+PASS DEEP/SEPARATE/0 selected jobs
+PASS DEEP/SEPARATE/0 task released
+PASS DEEP/SEPARATE/0 ON before OFF
+PASS DEEP/SEPARATE/0 presets preserved
+PASS DEEP/SEPARATE/1 fresh frames per selected job
+PASS DEEP/SEPARATE/1 transition buffers returned
+PASS DEEP/SEPARATE/1 selected jobs
+PASS DEEP/SEPARATE/1 task released
+PASS DEEP/SEPARATE/1 ON before OFF
+PASS DEEP/SEPARATE/1 presets preserved
+PASS DEEP/SEPARATE/-1 fresh frames per selected job
+PASS DEEP/SEPARATE/-1 transition buffers returned
+PASS DEEP/SEPARATE/-1 selected jobs
+PASS DEEP/SEPARATE/-1 task released
+PASS DEEP/SEPARATE/-1 ON before OFF
+PASS DEEP/SEPARATE/-1 separate closes before next job
+PASS DEEP/SEPARATE/-1 presets preserved
+PASS DEEP/SHARED/0 fresh frames per selected job
+PASS DEEP/SHARED/0 transition buffers returned
+PASS DEEP/SHARED/0 selected jobs
+PASS DEEP/SHARED/0 task released
+PASS DEEP/SHARED/0 ON before OFF
+PASS DEEP/SHARED/0 presets preserved
+PASS DEEP/SHARED/1 fresh frames per selected job
+PASS DEEP/SHARED/1 transition buffers returned
+PASS DEEP/SHARED/1 selected jobs
+PASS DEEP/SHARED/1 task released
+PASS DEEP/SHARED/1 ON before OFF
+PASS DEEP/SHARED/1 presets preserved
+PASS DEEP/SHARED/-1 fresh frames per selected job
+PASS DEEP/SHARED/-1 transition buffers returned
+PASS DEEP/SHARED/-1 selected jobs
+PASS DEEP/SHARED/-1 task released
+PASS DEEP/SHARED/-1 ON before OFF
+PASS DEEP/SHARED/-1 shared stays on through both jobs
+PASS DEEP/SHARED/-1 presets preserved
+PASS VPP/SEPARATE/0 fresh frames per selected job
+PASS VPP/SEPARATE/0 transition buffers returned
+PASS VPP/SEPARATE/0 selected jobs
+PASS VPP/SEPARATE/0 task released
+PASS VPP/SEPARATE/0 ON before OFF
+PASS VPP/SEPARATE/0 presets preserved
+PASS VPP/SEPARATE/1 fresh frames per selected job
+PASS VPP/SEPARATE/1 transition buffers returned
+PASS VPP/SEPARATE/1 selected jobs
+PASS VPP/SEPARATE/1 task released
+PASS VPP/SEPARATE/1 ON before OFF
+PASS VPP/SEPARATE/1 presets preserved
+PASS VPP/SEPARATE/-1 fresh frames per selected job
+PASS VPP/SEPARATE/-1 transition buffers returned
+PASS VPP/SEPARATE/-1 selected jobs
+PASS VPP/SEPARATE/-1 task released
+PASS VPP/SEPARATE/-1 ON before OFF
+PASS VPP/SEPARATE/-1 separate closes before next job
+PASS VPP/SEPARATE/-1 presets preserved
+PASS VPP/SHARED/0 fresh frames per selected job
+PASS VPP/SHARED/0 transition buffers returned
+PASS VPP/SHARED/0 selected jobs
+PASS VPP/SHARED/0 task released
+PASS VPP/SHARED/0 ON before OFF
+PASS VPP/SHARED/0 presets preserved
+PASS VPP/SHARED/1 fresh frames per selected job
+PASS VPP/SHARED/1 transition buffers returned
+PASS VPP/SHARED/1 selected jobs
+PASS VPP/SHARED/1 task released
+PASS VPP/SHARED/1 ON before OFF
+PASS VPP/SHARED/1 presets preserved
+PASS VPP/SHARED/-1 fresh frames per selected job
+PASS VPP/SHARED/-1 transition buffers returned
+PASS VPP/SHARED/-1 selected jobs
+PASS VPP/SHARED/-1 task released
+PASS VPP/SHARED/-1 ON before OFF
+PASS VPP/SHARED/-1 shared stays on through both jobs
+PASS VPP/SHARED/-1 presets preserved
+PASS playback never touches light or camera
+PASS closed port prevents detection
+PASS zero presets rejected
+PASS partial ON failure still closes
+PASS shared failed ON cannot masquerade as opened for B
+PASS VPP independent B survives A light failure
+PASS OFF failure not reported as off state
+PASS capture failure closes without inference
+PASS inference exception closes
+PASS VPP timeout closes shared light after B
+PASS IO exception cleanup
+PASS run rejected before light ON
+PASS manual edits blocked during detection
+PASS manual edits restored after detection
+PASS fresh-frame rejection stage 0
+PASS all acquired buffers freed stage 0
+PASS fresh-frame rejection stage 1
+PASS all acquired buffers freed stage 1
+PASS fresh-frame rejection stage 2
+PASS all acquired buffers freed stage 2
+PASS fresh-frame rejection stage 3
+PASS all acquired buffers freed stage 3
+PASS fresh-frame rejection stage 4
+PASS all acquired buffers freed stage 4
+PASS fresh-frame rejection stage 5
+PASS all acquired buffers freed stage 5
+PASS fresh-frame rejection stage 6
+PASS all acquired buffers freed stage 6
+PASS fresh-frame rejection stage 7
+PASS all acquired buffers freed stage 7
+PASS legacy acquisition signature retains old behavior
+TOTAL 107 PASS; extracted production methods with simulated SDK/serial/algorithm boundaries; no physical hardware exercised

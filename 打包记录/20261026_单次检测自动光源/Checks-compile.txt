@@ -1,0 +1,4 @@
+打包记录\20261026_单次检测自动光源\Checks.cs(138,18): warning CS0649: 从未对字段“Runner.SkipImageUpdateForCurrentRun”赋值，字段将一直保持其默认值 false
+打包记录\20261026_单次检测自动光源\Checks.cs(138,52): warning CS0649: 从未对字段“Runner.iFileIndex”赋值，字段将一直保持其默认值 0
+打包记录\20261026_单次检测自动光源\Checks.cs(46,121): warning CS0649: 从未对字段“Acquisition._ci8gAcq”赋值，字段将一直保持其默认值 null
+打包记录\20261026_单次检测自动光源\Checks.cs(138,10): warning CS0649: 从未对字段“Runner.bRecord”赋值，字段将一直保持其默认值 false

@@ -1,0 +1,8 @@
+打包记录\20261026_亮灯成像时序\Checks.cs(55,121): warning CS0649: 从未对字段“Acquisition._ci8gAcq”赋值，字段将一直保持其默认值 null
+打包记录\20261026_亮灯成像时序\Checks.cs(37,122): warning CS0649: 从未对字段“MyCamera.MV_FRAME_OUT_INFO_EX.nHostTimeStamp”赋值，字段将一直保持其默认值 0
+打包记录\20261026_亮灯成像时序\Checks.cs(37,92): warning CS0649: 从未对字段“MyCamera.MV_FRAME_OUT_INFO_EX.nDevTimeStampLow”赋值，字段将一直保持其默认值 0
+打包记录\20261026_亮灯成像时序\Checks.cs(37,151): warning CS0649: 从未对字段“MyCamera.MV_FRAME_OUT_INFO_EX.fExposureTime”赋值，字段将一直保持其默认值 0
+打包记录\20261026_亮灯成像时序\Checks.cs(213,52): warning CS0649: 从未对字段“Runner.iFileIndex”赋值，字段将一直保持其默认值 0
+打包记录\20261026_亮灯成像时序\Checks.cs(213,18): warning CS0649: 从未对字段“Runner.SkipImageUpdateForCurrentRun”赋值，字段将一直保持其默认值 false
+打包记录\20261026_亮灯成像时序\Checks.cs(37,74): warning CS0649: 从未对字段“MyCamera.MV_FRAME_OUT_INFO_EX.nDevTimeStampHigh”赋值，字段将一直保持其默认值 0
+打包记录\20261026_亮灯成像时序\Checks.cs(213,10): warning CS0649: 从未对字段“Runner.bRecord”赋值，字段将一直保持其默认值 false

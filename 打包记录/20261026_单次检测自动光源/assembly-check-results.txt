@@ -1,0 +1,17 @@
+PASS real assembly preserves old acquisition signature
+PASS real assembly has fresh-frame overload
+PASS real assembly preserves old vision signature
+PASS real assembly has vision fresh-frame overload
+PASS real vision IL passes fresh-frame request to acquisition
+PASS real vision IL retains deep and VPP branches
+PASS real manual IL uses fresh-frame vision overload
+PASS real manual IL opens resolved light controllers
+PASS real manual IL has job and batch finally cleanup
+PASS real old signature delegates to new implementation
+PASS real fresh acquisition rejects invalid camera before SDK access
+PASS real fresh acquisition rejects disabled job before SDK access
+PASS xbVP_Control reference CommonCls=1.0.0.0
+PASS 电极帽缺陷检测 reference CommonCls=1.0.0.0
+PASS 电极帽缺陷检测 reference xbVP_Control=1.0.9795.20869
+PASS 电极帽缺陷检测 reference PipeChanel=1.0.0.0
+TOTAL 16 real assembly checks PASS; no device or production process started

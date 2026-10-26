@@ -711,6 +711,11 @@ namespace VisionControl
 
         public bool RunOneTime(int jobIndex)
         {
+            return RunOneTime(jobIndex, false);
+        }
+
+        public bool RunOneTime(int jobIndex, bool requireFreshFrame)
+        {
             bool vppCompletionStarted = false;
             bool runStarted = false;
             long statisticsToken = 0;
@@ -732,7 +737,7 @@ namespace VisionControl
                         statisticsToken = detectionStatistics.Begin(jobIndex, !SkipImageUpdateForCurrentRun);
 
                     //2026年4月12日 修改了采集图像函数
-                    if (cup.p_VPPRTP.bAcqFromCam && acqFIFO.GrabOneFrameCogFormat(bRecord, cup.p_CD.bListProcess[jobIndex], jobIndex, cup.p_CD.camInd[jobIndex]) ||
+                    if (cup.p_VPPRTP.bAcqFromCam && acqFIFO.GrabOneFrameCogFormat(bRecord, cup.p_CD.bListProcess[jobIndex], jobIndex, cup.p_CD.camInd[jobIndex], requireFreshFrame) ||
                         !cup.p_VPPRTP.bAcqFromCam && acqFIFO.GrabOneFrameCogFromFileWithSrcData(iFileIndex, cup.p_CD.bListProcess[jobIndex], jobIndex, cup.p_CD.camInd[jobIndex]) >=0)
                     {
                         ci8gAcq = acqFIFO._ci8gAcq;

@@ -270,6 +270,156 @@ namespace VisionApplication
         /// 初始化A、B面的4分区光源亮度（分别设置每个通道）
         /// </summary>
         private bool _isUpdatingLightUI = false;  // 防止程序化更新控件时触发事件
+
+        private sealed class SingleRunLight
+        {
+            public int JobIndex;
+            public int ControllerSlot;
+            public SerialPort Port;
+            public int[] Values;
+            public readonly HashSet<int> PendingJobs = new HashSet<int>();
+            public bool CloseRequired;
+            public bool Opened;
+        }
+
+        private bool RejectLightChangeDuringSingleRun()
+        {
+            if (System.Threading.Volatile.Read(ref manualSingleRunActive) == 0) return false;
+            operLog.iEventStatus = -1;
+            operLog.strOperEvent = "光源控制";
+            operLog.strFailReason = "单次检测正在控制光源，请等待本轮结束";
+            AddLog();
+            return true;
+        }
+
+        private Dictionary<int, SingleRunLight> PrepareSingleRunLights(IList<int> jobs)
+        {
+            var lights = new Dictionary<int, SingleRunLight>();
+            if (!cup.p_VPPRTP.bAcqFromCam) return lights;
+            foreach (int job in jobs)
+            {
+                string reason;
+                int slot = ResolveLightControllerSlot(job, out reason);
+                if (slot < 0) throw new InvalidOperationException(reason);
+                SerialPort port = GetLightPortForJob(job);
+                if (port == null || !port.IsOpen)
+                    throw new InvalidOperationException($"Job{job} 光源槽{slot + 1}串口未打开");
+                SingleRunLight light = lights.Values.FirstOrDefault(item => ReferenceEquals(item.Port, port));
+                if (light == null)
+                {
+                    int ch1, ch2, ch3, ch4;
+                    if (!TryGetLightValuesForController(slot, out ch1, out ch2, out ch3, out ch4))
+                        throw new InvalidOperationException($"Job{job} 光源槽{slot + 1}亮度参数无效");
+                    int[] values = { ch1, ch2, ch3, ch4 };
+                    if (values.Any(value => value < 0 || value > 255) || values.All(value => value == 0))
+                        throw new InvalidOperationException($"Job{job} 光源槽{slot + 1}需要有效的非零预设亮度");
+                    light = new SingleRunLight { JobIndex = job, ControllerSlot = slot, Port = port, Values = values };
+                }
+                light.PendingJobs.Add(job);
+                lights.Add(job, light);
+            }
+            return lights;
+        }
+
+        private bool BeginSingleRunLight(int job, Dictionary<int, SingleRunLight> lights)
+        {
+            SingleRunLight light;
+            if (!lights.TryGetValue(job, out light)) return true;
+            if (light.CloseRequired) return light.Opened;
+            // 写入抛错也可能已经发送部分字节，finally仍须尝试关闭。
+            light.CloseRequired = true;
+            int[] values = light.Values;
+            if (!SendAllChannelsCommand(light.JobIndex, values[0], values[1], values[2], values[3], "SINGLE-ON"))
+                return false;
+            light.Opened = true;
+            for (int ch = 0; ch < lightChannelCount; ch++)
+                lightOnStates[light.ControllerSlot, ch] = values[ch] > 0;
+            RefreshSingleRunLightUI();
+            light.Opened = WaitSingleRunLightReady(light);
+            return light.Opened;
+        }
+
+        private bool WaitSingleRunLightReady(SingleRunLight light)
+        {
+            var elapsed = System.Diagnostics.Stopwatch.StartNew();
+            try
+            {
+                // Write返回仅表示进入发送队列；先等待排空，再留出控制器响应时间。
+                while (light.Port.BytesToWrite > 0)
+                {
+                    if (elapsed.ElapsedMilliseconds >= 500)
+                        throw new TimeoutException("开灯命令发送队列500ms内未排空");
+                    System.Threading.Thread.Sleep(5);
+                }
+                if (!light.Port.IsOpen) throw new InvalidOperationException("光源串口已关闭");
+                System.Threading.Thread.Sleep(300);
+                operLog.iEventStatus = 0;
+                operLog.strOperEvent = "[Light]";
+                operLog.strFailReason = $"job={light.JobIndex} controllerSlot={light.ControllerSlot + 1} port={light.Port.PortName} " +
+                    $"channel=SINGLE-READY drainAndSettleMs={elapsed.ElapsedMilliseconds} settleMs=300";
+                AddLog();
+                return true;
+            }
+            catch (Exception ex)
+            {
+                operLog.iEventStatus = -1;
+                operLog.strOperEvent = "单次检测开灯准备失败";
+                operLog.strFailReason = $"Job{light.JobIndex}, controllerSlot={light.ControllerSlot + 1}: {ex}";
+                AddLog();
+                return false;
+            }
+        }
+
+        private void CompleteSingleRunLight(int job, Dictionary<int, SingleRunLight> lights)
+        {
+            SingleRunLight light;
+            if (lights.TryGetValue(job, out light))
+            {
+                light.PendingJobs.Remove(job);
+                if (light.PendingJobs.Count == 0) CloseSingleRunLight(light);
+            }
+        }
+
+        private void CloseSingleRunLight(SingleRunLight light)
+        {
+            if (!light.CloseRequired) return;
+            // 不允许串口重绑定后误关另一个控制器。
+            if (!ReferenceEquals(light.Port, GetLightPortForJob(light.JobIndex)))
+                throw new InvalidOperationException($"Job{light.JobIndex} 光源串口在检测中发生改变，关灯失败");
+            if (!SendAllChannelsCommand(light.JobIndex, 0, 0, 0, 0, "SINGLE-OFF"))
+                return;
+            light.CloseRequired = false;
+            light.Opened = false;
+            for (int ch = 0; ch < lightChannelCount; ch++)
+                lightOnStates[light.ControllerSlot, ch] = false;
+            RefreshSingleRunLightUI();
+        }
+
+        private void CloseSingleRunLights(Dictionary<int, SingleRunLight> lights)
+        {
+            if (lights == null) return;
+            foreach (SingleRunLight light in lights.Values.Distinct())
+            {
+                try { CloseSingleRunLight(light); }
+                catch (Exception ex)
+                {
+                    operLog.iEventStatus = -1;
+                    operLog.strOperEvent = "单次检测关灯失败";
+                    operLog.strFailReason = $"Job{light.JobIndex}, controllerSlot={light.ControllerSlot + 1}: {ex}";
+                    AddLog();
+                }
+            }
+        }
+
+        private void RefreshSingleRunLightUI()
+        {
+            if (IsDisposed || Disposing || !IsHandleCreated) return;
+            if (InvokeRequired)
+                BeginInvoke(new Action(RefreshSelectedCameraLightUI));
+            else
+                RefreshSelectedCameraLightUI();
+        }
+
         private bool TryGetSelectedCameraBinding(out int cameraIndex, out int jobIndex)
         {
             cameraIndex = -1;
@@ -566,6 +716,7 @@ namespace VisionApplication
         }
         private bool ApplyLightBrightness(int jobIndex, int? channel = null, int? brightness = null)
         {
+            if (RejectLightChangeDuringSingleRun()) return false;
             string failureReason;
             int controllerSlot = ResolveLightControllerSlot(jobIndex, out failureReason);
             if (controllerSlot < 0)

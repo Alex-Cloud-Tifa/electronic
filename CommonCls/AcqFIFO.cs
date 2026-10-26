@@ -62,6 +62,8 @@ namespace CommonCls
         /// <summary>每台物理相机独立的单帧取图锁。</summary>
         private readonly object[] _cameraFrameLocks = new object[maxCameraNum];
         private readonly int[] _previewOwners = new int[maxCameraNum]; // 0=无预览，Job+1=预览占用
+        private readonly MyCamera.MV_FRAME_OUT_INFO_EX[] _lastAcquiredFrames = new MyCamera.MV_FRAME_OUT_INFO_EX[maxCameraNum];
+        private readonly uint[] _lightedFrameBarriers = new uint[maxCameraNum];
 
         public object GetCameraFrameLock(int cameraIndex)
         {
@@ -424,6 +426,7 @@ namespace CommonCls
                         localImage.SetRoot(localRoot);
                         CogImage8Grey ownedImage = (CogImage8Grey)localImage.Copy();
                         ci8gAcq[iCamIndex] = (CogImage8Grey)CogFlipRotateIm(ownedImage, jobIndex);
+                        _lastAcquiredFrames[iCamIndex] = frameInfo;
                         return ci8gAcq[iCamIndex];
                     }
                     finally
@@ -527,6 +530,7 @@ namespace CommonCls
                         CogImage24PlanarColor ownedImage = new CogImage24PlanarColor(bitmap);
                         ci24ColorAcq[iCamIndex] = (CogImage24PlanarColor)CogFlipRotateIm(ownedImage, jobIndex);
                     }
+                    _lastAcquiredFrames[iCamIndex] = frameInfo;
                     return ci24ColorAcq[iCamIndex];
                 }
                 catch (Exception ex)
@@ -547,6 +551,139 @@ namespace CommonCls
         }
         //采集一帧Cog格式图像
         public bool GrabOneFrameCogFormat(bool bRecord, bool bListProcess,int wsInd, int iCamIndex)
+        {
+            return GrabOneFrameCogFormat(bRecord, bListProcess, wsInd, iCamIndex, false);
+        }
+
+        public bool GrabOneFrameCogFormat(bool bRecord, bool bListProcess, int wsInd, int iCamIndex,
+            bool requireFreshFrame)
+        {
+            if (!requireFreshFrame)
+                return GrabOneFrameCogFormatCore(bRecord, bListProcess, wsInd, iCamIndex);
+
+            if (iCamIndex < 0 || iCamIndex >= maxCameraNum || !bListProcess)
+            {
+                strErrInfo = $"Job{wsInd}, Cam{iCamIndex}: 工位未启用或相机索引无效";
+                OnErrorOccurred(strErrInfo);
+                return false;
+            }
+            lock (_cameraFrameLocks[iCamIndex])
+            {
+                var elapsed = System.Diagnostics.Stopwatch.StartNew();
+                try
+                {
+                    for (int attempt = 1; attempt <= 4; attempt++)
+                    {
+                        if (!PrepareLightedFrame(wsInd, iCamIndex)) return false;
+                        // 候选帧先校验；录制开启时仅保存最终采用帧。
+                        if (!GrabOneFrameCogFormatCore(false, bListProcess, wsInd, iCamIndex)) return false;
+                        MyCamera.MV_FRAME_OUT_INFO_EX frame = _lastAcquiredFrames[iCamIndex];
+                        if (unchecked((int)(frame.nFrameNum - _lightedFrameBarriers[iCamIndex])) <= 0)
+                            throw new InvalidOperationException("检测帧号未超过本轮过渡帧，拒绝旧帧");
+                        double mean, brightFraction;
+                        bool nearBlack = IsNearBlackLightedFrame(iCamIndex, out mean, out brightFraction);
+                        ulong deviceTime = ((ulong)frame.nDevTimeStampHigh << 32) | frame.nDevTimeStampLow;
+                        RuntimeLog.Camera(nearBlack ? "亮灯单次暗帧重取" : "亮灯单次采用帧", nearBlack ? 1 : 0,
+                            $"Job{wsInd}, Cam{iCamIndex}, attempt={attempt}, frame={frame.nFrameNum}, " +
+                            $"barrier={_lightedFrameBarriers[iCamIndex]}, deviceTimestamp={deviceTime}, hostTimestamp={frame.nHostTimeStamp}, " +
+                            $"exposureUs={frame.fExposureTime:F1}, mean={mean:F3}, brightFraction={brightFraction:F5}, elapsedMs={elapsed.ElapsedMilliseconds}");
+                        if (!nearBlack)
+                        {
+                            if (bRecord) SaveCogImage(wsInd, iCamIndex);
+                            return true;
+                        }
+                        if (attempt == 4 || elapsed.ElapsedMilliseconds >= 1500) break;
+                        Thread.Sleep(50);
+                    }
+                    throw new InvalidOperationException("开灯后连续取得近全黑图像，检查光源输出/通道及相机曝光；本轮不执行检测");
+                }
+                catch (Exception ex)
+                {
+                    strErrInfo = $"Job{wsInd}, Cam{iCamIndex}: 亮灯单次采集失败: {ex}";
+                    OnErrorOccurred(strErrInfo);
+                    return false;
+                }
+            }
+        }
+
+        private bool IsNearBlackLightedFrame(int cameraIndex, out double mean, out double brightFraction)
+        {
+            byte[] data = bImgSrcData[cameraIndex];
+            int channels = cup.p_Cam[cameraIndex].iMonoType == 0 ? 1 : 3;
+            if (data == null || data.Length < channels)
+                throw new InvalidOperationException("本轮原始图像字节为空");
+            int pixels = data.Length / channels;
+            int step = Math.Max(1, pixels / 4096);
+            int samples = 0, bright = 0;
+            double sum = 0;
+            for (int pixel = 0; pixel < pixels; pixel += step)
+            {
+                int offset = pixel * channels;
+                int maximum = data[offset];
+                for (int ch = 0; ch < channels; ch++)
+                {
+                    sum += data[offset + ch];
+                    maximum = Math.Max(maximum, data[offset + ch]);
+                }
+                if (maximum > 16) bright++;
+                samples++;
+            }
+            mean = sum / (samples * channels);
+            brightFraction = (double)bright / samples;
+            // 仅拦截接近全黑的采集，不以亮度判断工件OK/NG或执行PMA。
+            return mean <= 1.0 && brightFraction < 0.001;
+        }
+
+        // 仅手动亮灯单次使用；不改相机触发方式，不影响预览/连续/IO的既有取图。
+        private bool PrepareLightedFrame(int jobIndex, int cameraIndex)
+        {
+            try
+            {
+                MyCamera device = _cameras[cameraIndex];
+                if (device == null || !IsCameraGrabbing(cameraIndex) || _previewOwners[cameraIndex] != 0)
+                    throw new InvalidOperationException("相机未采集或仍被预览占用");
+
+                MyCamera.MVCC_ENUMVALUE trigger = new MyCamera.MVCC_ENUMVALUE();
+                int result = device.MV_CC_GetEnumValue_NET("TriggerMode", ref trigger);
+                if (result != MyCamera.MV_OK || trigger.nCurValue != 0)
+                    throw new InvalidOperationException($"亮灯单次要求连续采集，TriggerMode={trigger.nCurValue}, SDK=0x{unchecked((uint)result):X8}");
+
+                // 上层已排空开灯命令并等待稳定；清旧缓冲后逐帧归还过渡帧。
+                result = device.MV_CC_ClearImageBuffer_NET();
+                if (result != MyCamera.MV_OK)
+                    throw new InvalidOperationException($"ClearImageBuffer失败，SDK=0x{unchecked((uint)result):X8}");
+                for (int i = 0; i < 2; i++)
+                {
+                    MyCamera.MV_FRAME_OUT discarded = new MyCamera.MV_FRAME_OUT();
+                    result = device.MV_CC_GetImageBuffer_NET(ref discarded, 1000);
+                    if (result != MyCamera.MV_OK)
+                        throw new InvalidOperationException($"过渡帧{i + 1}取图失败，SDK=0x{unchecked((uint)result):X8}");
+                    try
+                    {
+                        if (discarded.pBufAddr == IntPtr.Zero || discarded.stFrameInfo.nFrameLen == 0)
+                            throw new InvalidOperationException($"过渡帧{i + 1}为空帧");
+                        RuntimeLog.Camera("亮灯单次过渡帧", 0,
+                            $"Job{jobIndex}, Cam{cameraIndex}, discarded={i + 1}, frame={discarded.stFrameInfo.nFrameNum}");
+                        _lightedFrameBarriers[cameraIndex] = discarded.stFrameInfo.nFrameNum;
+                    }
+                    finally
+                    {
+                        int freeResult = device.MV_CC_FreeImageBuffer_NET(ref discarded);
+                        if (freeResult != MyCamera.MV_OK)
+                            throw new InvalidOperationException($"过渡帧归还失败，SDK=0x{unchecked((uint)freeResult):X8}");
+                    }
+                }
+                return true;
+            }
+            catch (Exception ex)
+            {
+                strErrInfo = $"Job{jobIndex}, Cam{cameraIndex}: 亮灯后新帧准备失败: {ex}";
+                OnErrorOccurred(strErrInfo);
+                return false;
+            }
+        }
+
+        private bool GrabOneFrameCogFormatCore(bool bRecord, bool bListProcess, int wsInd, int iCamIndex)
         {
             //根据工位获取相机编号
             //   int iCamIndex = cup.p_CD.camInd[wsInd];

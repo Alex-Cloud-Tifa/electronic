@@ -1,0 +1,5 @@
+适用于 .NET Framework MSBuild 版本 18.6.3+84d3e95b4
+
+  CommonCls -> E:\jieyawenjian\VB_Det\打包记录\20261026_单次检测自动光源\Build\Output\CommonCls.dll
+  VisionControl -> E:\jieyawenjian\VB_Det\打包记录\20261026_单次检测自动光源\Build\Output\xbVP_Control.dll
+  VisionApplication -> E:\jieyawenjian\VB_Det\打包记录\20261026_单次检测自动光源\Build\Output\电极帽缺陷检测.exe

@@ -1,0 +1,16 @@
+适用于 .NET Framework MSBuild 版本 18.6.3+84d3e95b4
+
+E:\jieyawenjian\VB_Det\CommonCls\CDL.cs(159,17): warning CS0219: 变量“dir_load_flag”已被赋值，但从未使用过它的值 [E:\jieyawenjian\VB_Det\CommonCls\CommonCls.csproj]
+E:\jieyawenjian\VB_Det\CommonCls\Protect.cs(285,20): warning CS0168: 声明了变量“accessLevelString”，但从未使用过 [E:\jieyawenjian\VB_Det\CommonCls\CommonCls.csproj]
+E:\jieyawenjian\VB_Det\CommonCls\CDL.cs(379,30): warning CS0168: 声明了变量“e”，但从未使用过 [E:\jieyawenjian\VB_Det\CommonCls\CommonCls.csproj]
+E:\jieyawenjian\VB_Det\CommonCls\AcqFIFO.cs(907,17): warning CS0219: 变量“tWait”已被赋值，但从未使用过它的值 [E:\jieyawenjian\VB_Det\CommonCls\CommonCls.csproj]
+E:\jieyawenjian\VB_Det\CommonCls\AcqFIFO.cs(908,21): warning CS0168: 声明了变量“objTmp”，但从未使用过 [E:\jieyawenjian\VB_Det\CommonCls\CommonCls.csproj]
+E:\jieyawenjian\VB_Det\CommonCls\AcqFIFO.cs(966,17): warning CS0219: 变量“tWait”已被赋值，但从未使用过它的值 [E:\jieyawenjian\VB_Det\CommonCls\CommonCls.csproj]
+E:\jieyawenjian\VB_Det\CommonCls\AcqFIFO.cs(967,21): warning CS0168: 声明了变量“objTmp”，但从未使用过 [E:\jieyawenjian\VB_Det\CommonCls\CommonCls.csproj]
+E:\jieyawenjian\VB_Det\CommonCls\AcqFIFO.cs(1029,17): warning CS0219: 变量“tWait”已被赋值，但从未使用过它的值 [E:\jieyawenjian\VB_Det\CommonCls\CommonCls.csproj]
+E:\jieyawenjian\VB_Det\CommonCls\AcqFIFO.cs(1030,21): warning CS0168: 声明了变量“objTmp”，但从未使用过 [E:\jieyawenjian\VB_Det\CommonCls\CommonCls.csproj]
+E:\jieyawenjian\VB_Det\CommonCls\AcqFIFO.cs(1432,30): warning CS0168: 声明了变量“ex”，但从未使用过 [E:\jieyawenjian\VB_Det\CommonCls\CommonCls.csproj]
+E:\jieyawenjian\VB_Det\CommonCls\CameraManager.cs(30,49): warning CS0169: 从不使用字段“CameraManager._deviceList” [E:\jieyawenjian\VB_Det\CommonCls\CommonCls.csproj]
+E:\jieyawenjian\VB_Det\CommonCls\CDL.cs(80,16): warning CS0414: 字段“CDL.path”已被赋值，但从未使用过它的值 [E:\jieyawenjian\VB_Det\CommonCls\CommonCls.csproj]
+E:\jieyawenjian\VB_Det\CommonCls\HIKDeviceSource.cs(62,48): warning CS0414: 字段“HIKVisionCamera._frameInfo”已被赋值，但从未使用过它的值 [E:\jieyawenjian\VB_Det\CommonCls\CommonCls.csproj]
+  CommonCls -> E:\jieyawenjian\VB_Det\打包记录\20261026_亮灯成像时序\Build\Output\CommonCls.dll
