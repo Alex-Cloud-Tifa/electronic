@@ -1,0 +1,130 @@
+[
+  {
+    "path": "打包记录/20261021_RC04安装基线/Regression/LD_现场帧校准候选.vpp",
+    "largest_bytes": 167482553
+  },
+  {
+    "path": "打包记录/20261021_RC04安装基线/Regression/ui-save-test.vpp",
+    "largest_bytes": 173774151
+  },
+  {
+    "path": "打包记录/20261021_RC04安装基线/Regression/ui-save-test.vpp.bak",
+    "largest_bytes": 167482553
+  },
+  {
+    "path": "打包记录/20261021_相机长度校准与错误提示/saved-test.vpp",
+    "largest_bytes": 161194392
+  },
+  {
+    "path": "打包记录/20261021_相机长度校准与错误提示/saved-test.vpp.bak",
+    "largest_bytes": 161192500
+  },
+  {
+    "path": "打包记录/20261021_长度测量修正/saved-test.vpp",
+    "largest_bytes": 161194392
+  },
+  {
+    "path": "打包记录/20261021_长度测量修正/saved-test.vpp.bak",
+    "largest_bytes": 161192500
+  },
+  {
+    "path": "打包记录/20261021_长度测量显示与按钮分工/LD_现场帧校准候选.vpp",
+    "largest_bytes": 167481279
+  },
+  {
+    "path": "打包记录/20261021_长度测量显示与按钮分工/deploy-original/config-before/VPP/LD.vpp",
+    "largest_bytes": 161194277
+  },
+  {
+    "path": "打包记录/20261021_长度测量显示与按钮分工/deploy-original/config-before/VPP/Measure.vpp",
+    "largest_bytes": 125916917
+  },
+  {
+    "path": "打包记录/20261021_长度测量显示与按钮分工/ui-save-test.vpp",
+    "largest_bytes": 173772877
+  },
+  {
+    "path": "打包记录/20261021_长度测量显示与按钮分工/ui-save-test.vpp.bak",
+    "largest_bytes": 167481279
+  },
+  {
+    "path": "打包记录/20261022_RC05界面清理/Regression/LD_现场帧校准候选.vpp",
+    "largest_bytes": 167482553
+  },
+  {
+    "path": "打包记录/20261022_RC05界面清理/Regression/ui-save-test.vpp",
+    "largest_bytes": 173774151
+  },
+  {
+    "path": "打包记录/20261022_RC05界面清理/Regression/ui-save-test.vpp.bak",
+    "largest_bytes": 167482553
+  },
+  {
+    "path": "打包记录/20261022_RC05界面清理/UpdateTests/TEST_ONLY_Fixtures/PostcheckFailure/App/Assets/Models/Default/inference_model/model.pdiparams",
+    "largest_bytes": 217052894
+  },
+  {
+    "path": "打包记录/20261022_RC05界面清理/UpdateTests/TEST_ONLY_Fixtures/PostcheckFailure/App/VPP/LD.vpp",
+    "largest_bytes": 161191028
+  },
+  {
+    "path": "打包记录/20261022_RC05界面清理/UpdateTests/TEST_ONLY_Fixtures/PostcheckFailure/App/phi.dll",
+    "largest_bytes": 405883904
+  },
+  {
+    "path": "打包记录/20261022_RC05界面清理/UpdateTests/TEST_ONLY_Fixtures/WithObsolete/App/Assets/Models/Default/inference_model/model.pdiparams",
+    "largest_bytes": 217052894
+  },
+  {
+    "path": "打包记录/20261022_RC05界面清理/UpdateTests/TEST_ONLY_Fixtures/WithObsolete/App/VPP/LD.vpp",
+    "largest_bytes": 161191028
+  },
+  {
+    "path": "打包记录/20261022_RC05界面清理/UpdateTests/TEST_ONLY_Fixtures/WithObsolete/App/phi.dll",
+    "largest_bytes": 405883904
+  },
+  {
+    "path": "打包记录/20261022_RC05界面清理/UpdateTests/TEST_ONLY_Fixtures/WithoutObsolete/App/Assets/Models/Default/inference_model/model.pdiparams",
+    "largest_bytes": 217052894
+  },
+  {
+    "path": "打包记录/20261022_RC05界面清理/UpdateTests/TEST_ONLY_Fixtures/WithoutObsolete/App/VPP/LD.vpp",
+    "largest_bytes": 161191028
+  },
+  {
+    "path": "打包记录/20261022_RC05界面清理/UpdateTests/TEST_ONLY_Fixtures/WithoutObsolete/App/phi.dll",
+    "largest_bytes": 405883904
+  },
+  {
+    "path": "打包记录/20261023_RC06完整打包/Checks/SaveRoundtrip/save-copy.vpp",
+    "largest_bytes": 161194055
+  },
+  {
+    "path": "打包记录/20261023_RC06完整打包/Checks/SaveRoundtrip/save-copy.vpp.bak",
+    "largest_bytes": 161194033
+  },
+  {
+    "path": "打包记录/20261023_RC06完整打包/InstallerData/Upgrade04-old-working.vpp",
+    "largest_bytes": 161191028
+  },
+  {
+    "path": "打包记录/20261023_RC06完整打包/InstallerData/Upgrade05-old-working.vpp",
+    "largest_bytes": 161191028
+  },
+  {
+    "path": "打包记录/20261023_RC06完整打包/InstallerData/Workspaces/20261023_50Series_RC06_Installer/VPP/LD.vpp",
+    "largest_bytes": 161194033
+  },
+  {
+    "path": "打包记录/20261023_RC06完整打包/InstallerData/Workspaces/Default/VPP/LD.vpp",
+    "largest_bytes": 161194033
+  },
+  {
+    "path": "打包记录/20261023_RC06完整打包/InstallerDataNew_164435/Workspaces/Default/VPP/LD.vpp",
+    "largest_bytes": 161194033
+  },
+  {
+    "path": "打包记录/20261023_RC06完整打包/InstallerDataNew_164843/Workspaces/Default/VPP/LD.vpp",
+    "largest_bytes": 161194033
+  }
+]

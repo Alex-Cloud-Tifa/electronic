@@ -1,0 +1,17 @@
+{
+  "original_tip": "e9da5d85a0152b4878d5a0f8aeebc892d72f90c8",
+  "remote_baseline": "662cf0810e0010cff555f2ea3a893633a40d5628",
+  "rewritten_tip": "d8c90cac013f5d09ba83682ee390b21bb9013895",
+  "commits_preserved": 7,
+  "precise_removed_paths": 32,
+  "non_target_entries_verified_across_seven_commits": 52148,
+  "all_non_target_file_modes_and_object_ids_identical": true,
+  "author_committer_dates_and_messages_preserved": true,
+  "remaining_pending_blobs_over_100MiB": 0,
+  "pending_uncompressed_blob_bytes_after_cleanup": 600674568,
+  "backup_bundle_bytes": 1027940539,
+  "backup_bundle_sha256": "2ea8ba6aa9cad23fd234da74fc0d9037494d264ae7f5728b64f0b7bc36426a6d",
+  "build_executed": false,
+  "hardware_validation_executed": false,
+  "push_executed": false
+}
