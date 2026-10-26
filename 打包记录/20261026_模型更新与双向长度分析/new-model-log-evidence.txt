@@ -1,0 +1,40 @@
+
+> D:\data\Log\Model\dl_init_debug_20261026.log:101:2026-10-26 10:30:31.521 [InitDL] calling InitModel
+  D:\data\Log\Model\dl_init_debug_20261026.log:102:modelPath=E:\VB_Det_PACK\inference_model
+  D:\data\Log\Model\dl_init_debug_20261026.log:103:dirPath=E:\VB_Det_PACK\inference_model
+  D:\data\Log\Model\dl_init_debug_20261026.log:104:modelType=paddlex
+  D:\data\Log\Model\dl_init_debug_20261026.log:105:useGPU=True
+  D:\data\Log\Model\dl_init_debug_20261026.log:106:gpuID=0
+  D:\data\Log\Model\dl_init_debug_20261026.log:107:pdmodel=E:\VB_Det_PACK\inference_model\model.pdmodel
+  D:\data\Log\Model\dl_init_debug_20261026.log:108:pdiparams=E:\VB_Det_PACK\inference_model\model.pdiparams
+  D:\data\Log\Model\dl_init_debug_20261026.log:109:yml/yaml=E:\VB_Det_PACK\inference_model\model.yml; E:\VB_Det_PACK\inference_model\pipeline.yml
+  D:\data\Log\Model\dl_init_debug_20261026.log:110:selectedCfg=E:\VB_Det_PACK\inference_model\model.yml
+  D:\data\Log\Model\dl_init_debug_20261026.log:111:
+> D:\data\Log\Model\dl_init_debug_20261026.log:112:2026-10-26 10:30:34.999 [InitDL] return 0: InitModel success
+  D:\data\Log\Model\dl_init_debug_20261026.log:113:modelPath=E:\VB_Det_PACK\inference_model
+  D:\data\Log\Model\dl_init_debug_20261026.log:114:dirPath=E:\VB_Det_PACK\inference_model
+  D:\data\Log\Model\dl_init_debug_20261026.log:115:modelType=paddlex
+  D:\data\Log\Model\dl_init_debug_20261026.log:116:useGPU=True
+  D:\data\Log\Model\dl_init_debug_20261026.log:117:gpuID=0
+  D:\data\Log\Model\dl_init_debug_20261026.log:118:pdmodel=E:\VB_Det_PACK\inference_model\model.pdmodel
+  D:\data\Log\Model\dl_init_debug_20261026.log:119:pdiparams=E:\VB_Det_PACK\inference_model\model.pdiparams
+  D:\data\Log\Model\dl_init_debug_20261026.log:120:yml/yaml=E:\VB_Det_PACK\inference_model\model.yml; E:\VB_Det_PACK\inference_model\pipeline.yml
+  D:\data\Log\Model\dl_init_debug_20261026.log:121:selectedCfg=E:\VB_Det_PACK\inference_model\model.yml
+  D:\data\Log\Model\dl_init_debug_20261026.log:122:
+  D:\data\Log\Model\dl_init_debug_20261026.log:123:2026-10-26 10:30:35.000 [Startup] DeepInfer InitDL returned=0
+  D:\data\Log\Model\dl_init_debug_20261026.log:124:2026-10-26 10:30:35.002 [VPP] load start
+> D:\data\Log\Model\dl_init_debug_20261026.log:131:2026-10-26 10:30:58.389 [Warmup] success; returnCode=0; boxes=0; elapsedMs=805
+  D:\data\Log\Model\dl_init_debug_20261026.log:132:2026-10-26 10:30:58.391 [VisionControl] init start
+  D:\data\Log\Model\dl_init_debug_20261026.log:133:2026-10-26 10:30:58.397 [VisionControl] init completed
+  D:\data\Log\Model\dl_init_debug_20261026.log:134:2026-10-26 10:31:26.655 [VPP] load start
+  D:\data\Log\Model\dl_init_debug_20261026.log:135:2026-10-26 10:31:26.655 [VPP] configured=E:\jieyawenjian\VB_Det\bin\VPP\LD.vpp
+  D:\data\Log\Model\dl_init_debug_20261026.log:136:2026-10-26 10:31:26.655 [VPP] bundled=E:\jieyawenjian\VB_Det\bin\VPP\LD.vpp
+  D:\data\Log\Model\dl_init_debug_20261026.log:137:2026-10-26 10:31:26.655 [VPP] selected=E:\jieyawenjian\VB_Det\bin\VPP\LD.vpp
+  D:\data\Log\Model\dl_init_debug_20261026.log:138:2026-10-26 10:31:26.655 [VPP] load success
+  D:\data\Log\Model\dl_init_debug_20261026.log:139:2026-10-26 10:31:26.664 [VisionControl] init start
+  D:\data\Log\Model\dl_init_debug_20261026.log:140:2026-10-26 10:31:26.665 [VisionControl] init completed
+  D:\data\Log\Model\dl_init_debug_20261026.log:141:2026-10-26 10:38:35.635 [VPP] load start
+  D:\data\Log\Model\dl_init_debug_20261026.log:142:2026-10-26 10:38:35.635 [VPP] configured=E:\jieyawenjian\VB_Det\bin\VPP\LD.vpp
+  D:\data\Log\Model\dl_init_debug_20261026.log:143:2026-10-26 10:38:35.635 [VPP] bundled=E:\jieyawenjian\VB_Det\bin\VPP\LD.vpp
+
+

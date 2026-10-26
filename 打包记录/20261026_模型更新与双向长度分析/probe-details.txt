@@ -1,0 +1,1710 @@
+FILE project E:\jieyawenjian\VB_Det\bin\VPP\LD.vpp
+JOB 0
+IMAGE OPERATOR 0
+
+
+OperationInPixelSpace : Flip
+ChangedEventSuspended : 0
+HasChanged            : False
+OperatorName          : 翻转/旋转
+Enabled               : False
+StateFlags            : {Enabled, OperatorName, OperationInPixelSpace}
+
+
+
+
+IMAGE OPERATOR 1
+
+
+ChangedEventSuspended : 0
+HasChanged            : False
+OperatorName          : 均衡
+Enabled               : False
+StateFlags            : {Enabled, OperatorName}
+
+
+
+
+TERMINAL
+
+TERMINAL
+
+TERMINAL
+
+TERMINAL
+
+ZONE ANGLE
+
+
+Overlap               : 6.28318530717959
+High                  : 0.0872664625997165
+Low                   : -0.0872664625997165
+Nominal               : 0
+Configuration         : LowHigh
+ChangedEventSuspended : 0
+HasChanged            : False
+StateFlags            : {Overlap, Low, High, Configuration...}
+
+
+
+
+ZONE SCALE
+
+
+Overlap               : 1.4
+High                  : 1.2
+Low                   : 0.8
+Nominal               : 1
+Configuration         : LowHigh
+ChangedEventSuspended : 0
+HasChanged            : False
+StateFlags            : {Overlap, Low, High, Configuration...}
+
+
+
+
+TRAIN REGION
+
+
+Perimeter                       : 4584.8986171305
+Area                            : 1309672.23808532
+Skew                            : 0
+Rotation                        : 0
+YDirectionAdornment             : None
+XDirectionAdornment             : None
+SideYLength                     : 1210.71279272684
+SideXLength                     : 1081.73651583841
+CornerOppositeY                 : 1591.72659491045
+CornerOppositeX                 : 1541.17819332698
+CornerYY                        : 1591.72659491045
+CornerYX                        : 459.441677488566
+CornerXY                        : 381.01380218361
+CornerXX                        : 1541.17819332698
+CornerOriginY                   : 381.01380218361
+CornerOriginX                   : 459.441677488566
+CenterY                         : 986.370198547029
+CenterX                         : 1000.30993540777
+GraphicDOFEnable                : All
+Children                        : {}
+Parent                          : 
+GraphicDOFEnableBase            : All
+MouseCursor                     : ManipulableGraphic
+DragLineWidthInScreenPixels     : 1
+DragLineStyle                   : Solid
+DragColor                       : Yellow
+SelectedLineWidthInScreenPixels : 1
+SelectedLineStyle               : Solid
+SelectedColor                   : Blue
+Selected                        : True
+TipText                         : 
+Interactive                     : True
+LineWidthInScreenPixels         : 1
+LineStyle                       : Solid
+Color                           : Cyan
+Visible                         : True
+SelectedSpaceName               : .
+ChangedEventSuspended           : 0
+HasChanged                      : False
+StateFlags                      : {CornerXY, CornerYY, CornerXX, CornerYX...}
+
+
+
+
+TRAIN ORIGIN
+
+
+TranslationY          : 975.643126785029
+TranslationX          : 1129.03479655178
+ScalingY              : 1
+ScalingX              : 1
+RotationY             : 0
+RotationX             : 0
+MatrixDeterminant     : 1
+Aspect                : 1
+Scaling               : 1
+Skew                  : 0
+Rotation              : 0
+ChangedEventSuspended : 0
+HasChanged            : False
+Linear                : True
+StateFlags            : {Skew, ScalingX, Scaling, GetMatrixElement...}
+
+
+
+
+FIXTURE
+
+
+TranslationY          : 976.971048384339
+TranslationX          : 1166.57852051829
+ScalingY              : 1.00181686876655
+ScalingX              : 1.00181686876655
+RotationY             : -0.000809198392688235
+RotationX             : -0.000809198392688235
+MatrixDeterminant     : 1.00363703854522
+Aspect                : 1
+Scaling               : 1.00181686876655
+Skew                  : 0
+Rotation              : -0.000809198392688235
+ChangedEventSuspended : 0
+HasChanged            : True
+Linear                : True
+StateFlags            : {Skew, ScalingX, Scaling, GetMatrixElement...}
+
+
+
+
+TOOL 0 Image Source DISABLED=False
+TOOL 1 CogIPOneImageToolInfo DISABLED=False
+TOOL 2 CogImageConvertTool1 DISABLED=False
+BINDING
+
+
+Destination                : Cognex.VisionPro.ImageProcessing.CogImageConvertTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.ImageProcessing.CogIPOneImageTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 3 CogCalibNPointToNPointTool1 DISABLED=True
+BINDING
+
+
+Destination                : Cognex.VisionPro.CalibFix.CogCalibNPointToNPointTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.ImageProcessing.CogIPOneImageTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 4 CogPMAlignTool1 DISABLED=False
+BINDING
+
+
+Destination                : Cognex.VisionPro.PMAlign.CogPMAlignTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.ImageProcessing.CogImageConvertTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 5 CogFixtureTool1 DISABLED=False
+BINDING
+
+
+Destination                : Cognex.VisionPro.CalibFix.CogFixtureTool
+DestinationPath            : RunParams.UnfixturedFromFixturedTransform
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.PMAlign.CogPMAlignTool
+SourcePath                 : Results.Item[0].GetPose()
+SourceProperty             : Cognex.VisionPro.Implementation.CogMethodDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding, Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+BINDING
+
+
+Destination                : Cognex.VisionPro.CalibFix.CogFixtureTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.ImageProcessing.CogImageConvertTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding, Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 6 CogToolBlock1 DISABLED=True
+TOOL 7 CogToolBlock2 DISABLED=True
+BINDING
+
+
+Destination                : Cognex.VisionPro.ToolBlock.CogToolBlock
+DestinationPath            : Inputs.Item["15b1af42-6f69-4d06-bb51-1d0b89cce719"].Value.(Cognex.VisionPro.ICogRegion)
+DestinationProperty        : Cognex.VisionPro.Implementation.CogTypeDescriptor
+Source                     : Cognex.VisionPro.PMAlign.CogPMAlignTool
+SourcePath                 : Pattern.TrainRegion
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding, Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+BINDING
+
+
+Destination                : Cognex.VisionPro.ToolBlock.CogToolBlock
+DestinationPath            : Inputs.Item["31ace9fe-5702-4778-9361-c85a727a28f3"].Value.(Cognex.VisionPro.ICogImage)
+DestinationProperty        : Cognex.VisionPro.Implementation.CogTypeDescriptor
+Source                     : Cognex.VisionPro.PMAlign.CogPMAlignTool
+SourcePath                 : Pattern.TrainImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding, Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 8 CogFindLineTool1 DISABLED=True
+BINDING
+
+
+Destination                : Cognex.VisionPro.Caliper.CogFindLineTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.CalibFix.CogFixtureTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 9 CogFindLineTool2 DISABLED=True
+BINDING
+
+
+Destination                : Cognex.VisionPro.Caliper.CogFindLineTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.CalibFix.CogFixtureTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 10 CogCaliperTool1 DISABLED=False
+BINDING
+
+
+Destination                : Cognex.VisionPro.Caliper.CogCaliperTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.CalibFix.CogFixtureTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 11 CogCaliperTool2 DISABLED=False
+BINDING
+
+
+Destination                : Cognex.VisionPro.Caliper.CogCaliperTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.CalibFix.CogFixtureTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+IMAGE 3072x2048
+BASELINE GROUP Accept 
+PMA COUNT 1
+PMA POSE
+
+
+TranslationY          : 976.971048384339
+TranslationX          : 1166.57852051829
+ScalingY              : 1.00181686876655
+ScalingX              : 1.00181686876655
+RotationY             : -0.000809198392688235
+RotationX             : -0.000809198392688235
+MatrixDeterminant     : 1.00363703854522
+Aspect                : 1
+Scaling               : 1.00181686876655
+Skew                  : 0
+Rotation              : -0.000809198392688235
+ChangedEventSuspended : 0
+HasChanged            : True
+Linear                : True
+StateFlags            : {Skew, ScalingX, Scaling, GetMatrixElement...}
+
+
+
+
+PMA SCORE 0.888064980506897
+EDGE 1 Accept COUNT=1 
+EDGE RESULT
+
+
+PositionY : -16.872257289461
+PositionX : -180.573971833389
+Contrast  : -5.18388106416275
+Position  : 75.6858663619443
+
+
+
+
+EDGE 2 Accept COUNT=1 
+EDGE RESULT
+
+
+PositionY : -24.0775934003125
+PositionX : 752.119932860154
+Contrast  : 15.1573877590965
+Position  : 102.117356379967
+
+
+
+
+RESULT NG LENGTH=932.693904693543
+JOB 1
+IMAGE OPERATOR 0
+
+
+OperationInPixelSpace : Flip
+ChangedEventSuspended : 0
+HasChanged            : False
+OperatorName          : 翻转/旋转
+Enabled               : False
+StateFlags            : {Enabled, OperatorName, OperationInPixelSpace}
+
+
+
+
+IMAGE OPERATOR 1
+
+
+ChangedEventSuspended : 0
+HasChanged            : False
+OperatorName          : 均衡
+Enabled               : False
+StateFlags            : {Enabled, OperatorName}
+
+
+
+
+TERMINAL
+
+TERMINAL
+
+TERMINAL
+
+TERMINAL
+
+ZONE ANGLE
+
+
+Overlap               : 6.28318530717959
+High                  : 0.0872664625997165
+Low                   : -0.0872664625997165
+Nominal               : 0
+Configuration         : LowHigh
+ChangedEventSuspended : 0
+HasChanged            : False
+StateFlags            : {Overlap, Low, High, Configuration...}
+
+
+
+
+ZONE SCALE
+
+
+Overlap               : 1.4
+High                  : 1.2
+Low                   : 0.8
+Nominal               : 1
+Configuration         : Nominal
+ChangedEventSuspended : 0
+HasChanged            : False
+StateFlags            : {Overlap, Low, High, Configuration...}
+
+
+
+
+TRAIN REGION
+
+
+Perimeter                       : 5373.34456783461
+Area                            : 1802059.05450187
+Skew                            : 0
+Rotation                        : 0
+YDirectionAdornment             : None
+XDirectionAdornment             : None
+SideYLength                     : 1293.40683402745
+SideXLength                     : 1393.26544988986
+CornerOppositeY                 : 1621.51371471823
+CornerOppositeX                 : 2073.41384137587
+CornerYY                        : 1621.51371471823
+CornerYX                        : 680.148391486011
+CornerXY                        : 328.106880690786
+CornerXX                        : 2073.41384137587
+CornerOriginY                   : 328.106880690786
+CornerOriginX                   : 680.148391486011
+CenterY                         : 974.810297704509
+CenterX                         : 1376.78111643094
+GraphicDOFEnable                : All
+Children                        : {}
+Parent                          : 
+GraphicDOFEnableBase            : All
+MouseCursor                     : ManipulableGraphic
+DragLineWidthInScreenPixels     : 1
+DragLineStyle                   : Solid
+DragColor                       : Yellow
+SelectedLineWidthInScreenPixels : 1
+SelectedLineStyle               : Solid
+SelectedColor                   : Blue
+Selected                        : True
+TipText                         : 
+Interactive                     : True
+LineWidthInScreenPixels         : 1
+LineStyle                       : Solid
+Color                           : Cyan
+Visible                         : True
+SelectedSpaceName               : .
+ChangedEventSuspended           : 0
+HasChanged                      : False
+StateFlags                      : {CornerXY, CornerYY, CornerXX, CornerYX...}
+
+
+
+
+TRAIN ORIGIN
+
+
+TranslationY          : 974.810297704509
+TranslationX          : 1376.78111643094
+ScalingY              : 1
+ScalingX              : 1
+RotationY             : 0
+RotationX             : 0
+MatrixDeterminant     : 1
+Aspect                : 1
+Scaling               : 1
+Skew                  : 0
+Rotation              : 0
+ChangedEventSuspended : 0
+HasChanged            : False
+Linear                : True
+StateFlags            : {Skew, ScalingX, Scaling, GetMatrixElement...}
+
+
+
+
+FIXTURE
+
+
+TranslationY          : 981.990954177952
+TranslationX          : 1590.12114993116
+ScalingY              : 1.0000874977463
+ScalingX              : 1.0000874977463
+RotationY             : 0.0351410194695851
+RotationX             : 0.0351410194695851
+MatrixDeterminant     : 1.00017500314845
+Aspect                : 1
+Scaling               : 1.0000874977463
+Skew                  : 0
+Rotation              : 0.0351410194695851
+ChangedEventSuspended : 0
+HasChanged            : True
+Linear                : True
+StateFlags            : {Skew, ScalingX, Scaling, GetMatrixElement...}
+
+
+
+
+TOOL 0 Image Source DISABLED=False
+TOOL 1 CogIPOneImageToolInfo DISABLED=False
+TOOL 2 CogImageConvertTool1 DISABLED=False
+BINDING
+
+
+Destination                : Cognex.VisionPro.ImageProcessing.CogImageConvertTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.ImageProcessing.CogIPOneImageTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 3 CogCalibNPointToNPointTool1 DISABLED=False
+BINDING
+
+
+Destination                : Cognex.VisionPro.CalibFix.CogCalibNPointToNPointTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.ImageProcessing.CogIPOneImageTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 4 CogPMAlignTool1 DISABLED=False
+BINDING
+
+
+Destination                : Cognex.VisionPro.PMAlign.CogPMAlignTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.ImageProcessing.CogImageConvertTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 5 CogFixtureTool1 DISABLED=False
+BINDING
+
+
+Destination                : Cognex.VisionPro.CalibFix.CogFixtureTool
+DestinationPath            : RunParams.UnfixturedFromFixturedTransform
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.PMAlign.CogPMAlignTool
+SourcePath                 : Results.Item[0].GetPose()
+SourceProperty             : Cognex.VisionPro.Implementation.CogMethodDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding, Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+BINDING
+
+
+Destination                : Cognex.VisionPro.CalibFix.CogFixtureTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.ImageProcessing.CogImageConvertTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding, Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 6 CogToolBlock1 DISABLED=True
+TOOL 7 CogToolBlock2 DISABLED=True
+BINDING
+
+
+Destination                : Cognex.VisionPro.ToolBlock.CogToolBlock
+DestinationPath            : Inputs.Item["80725b05-17ba-4a4c-b0a3-6627cf961fd3"].Value.(Cognex.VisionPro.ICogRegion)
+DestinationProperty        : Cognex.VisionPro.Implementation.CogTypeDescriptor
+Source                     : Cognex.VisionPro.PMAlign.CogPMAlignTool
+SourcePath                 : Pattern.TrainRegion
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding, Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+BINDING
+
+
+Destination                : Cognex.VisionPro.ToolBlock.CogToolBlock
+DestinationPath            : Inputs.Item["31ace9fe-5702-4778-9361-c85a727a28f3"].Value.(Cognex.VisionPro.ICogImage)
+DestinationProperty        : Cognex.VisionPro.Implementation.CogTypeDescriptor
+Source                     : Cognex.VisionPro.PMAlign.CogPMAlignTool
+SourcePath                 : Pattern.TrainImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding, Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 8 CogFindLineTool1 DISABLED=True
+BINDING
+
+
+Destination                : Cognex.VisionPro.Caliper.CogFindLineTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.CalibFix.CogFixtureTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 9 CogFindLineTool2 DISABLED=True
+BINDING
+
+
+Destination                : Cognex.VisionPro.Caliper.CogFindLineTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.CalibFix.CogFixtureTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 10 CogCaliperTool1 DISABLED=False
+BINDING
+
+
+Destination                : Cognex.VisionPro.Caliper.CogCaliperTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.CalibFix.CogFixtureTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 11 CogCaliperTool2 DISABLED=False
+BINDING
+
+
+Destination                : Cognex.VisionPro.Caliper.CogCaliperTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.CalibFix.CogFixtureTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+IMAGE 3072x2048
+BASELINE GROUP Accept 
+PMA COUNT 1
+PMA POSE
+
+
+TranslationY          : 981.990954177952
+TranslationX          : 1590.12114993116
+ScalingY              : 1.0000874977463
+ScalingX              : 1.0000874977463
+RotationY             : 0.0351410194695851
+RotationX             : 0.0351410194695851
+MatrixDeterminant     : 1.00017500314845
+Aspect                : 1
+Scaling               : 1.0000874977463
+Skew                  : 0
+Rotation              : 0.0351410194695851
+ChangedEventSuspended : 0
+HasChanged            : True
+Linear                : True
+StateFlags            : {Skew, ScalingX, Scaling, GetMatrixElement...}
+
+
+
+
+PMA SCORE 0.671589195728302
+EDGE 1 Accept COUNT=1 
+EDGE RESULT
+
+
+PositionY : 37.1416375392937
+PositionX : -658.050385347028
+Contrast  : -3.75924333619948
+Position  : -127.014305528367
+
+
+
+
+EDGE 2 Accept COUNT=1 
+EDGE RESULT
+
+
+PositionY : -39.6958378114186
+PositionX : 541.692926878404
+Contrast  : 16.8375717801477
+Position  : 46.6663703914584
+
+
+
+
+RESULT OK LENGTH=1199.74331222543
+FILE rc06 E:\VB_Det_PACK\20261023_50Series_RC06_Installer\Input\App\VPP\LD.vpp
+JOB 0
+IMAGE OPERATOR 0
+
+
+OperationInPixelSpace : Flip
+ChangedEventSuspended : 0
+HasChanged            : False
+OperatorName          : 翻转/旋转
+Enabled               : False
+StateFlags            : {Enabled, OperatorName, OperationInPixelSpace}
+
+
+
+
+IMAGE OPERATOR 1
+
+
+ChangedEventSuspended : 0
+HasChanged            : False
+OperatorName          : 均衡
+Enabled               : False
+StateFlags            : {Enabled, OperatorName}
+
+
+
+
+TERMINAL
+
+TERMINAL
+
+TERMINAL
+
+TERMINAL
+
+ZONE ANGLE
+
+
+Overlap               : 6.28318530717959
+High                  : 0.0872664625997165
+Low                   : -0.0872664625997165
+Nominal               : 0
+Configuration         : LowHigh
+ChangedEventSuspended : 0
+HasChanged            : False
+StateFlags            : {Overlap, Low, High, Configuration...}
+
+
+
+
+ZONE SCALE
+
+
+Overlap               : 1.4
+High                  : 1.2
+Low                   : 0.8
+Nominal               : 1
+Configuration         : LowHigh
+ChangedEventSuspended : 0
+HasChanged            : False
+StateFlags            : {Overlap, Low, High, Configuration...}
+
+
+
+
+TRAIN REGION
+
+
+Perimeter                       : 4584.8986171305
+Area                            : 1309672.23808532
+Skew                            : 0
+Rotation                        : 0
+YDirectionAdornment             : None
+XDirectionAdornment             : None
+SideYLength                     : 1210.71279272684
+SideXLength                     : 1081.73651583841
+CornerOppositeY                 : 1591.72659491045
+CornerOppositeX                 : 1541.17819332698
+CornerYY                        : 1591.72659491045
+CornerYX                        : 459.441677488566
+CornerXY                        : 381.01380218361
+CornerXX                        : 1541.17819332698
+CornerOriginY                   : 381.01380218361
+CornerOriginX                   : 459.441677488566
+CenterY                         : 986.370198547029
+CenterX                         : 1000.30993540777
+GraphicDOFEnable                : All
+Children                        : {}
+Parent                          : 
+GraphicDOFEnableBase            : All
+MouseCursor                     : ManipulableGraphic
+DragLineWidthInScreenPixels     : 1
+DragLineStyle                   : Solid
+DragColor                       : Yellow
+SelectedLineWidthInScreenPixels : 1
+SelectedLineStyle               : Solid
+SelectedColor                   : Blue
+Selected                        : True
+TipText                         : 
+Interactive                     : True
+LineWidthInScreenPixels         : 1
+LineStyle                       : Solid
+Color                           : Cyan
+Visible                         : True
+SelectedSpaceName               : .
+ChangedEventSuspended           : 0
+HasChanged                      : False
+StateFlags                      : {CornerXY, CornerYY, CornerXX, CornerYX...}
+
+
+
+
+TRAIN ORIGIN
+
+
+TranslationY          : 975.643126785029
+TranslationX          : 1129.03479655178
+ScalingY              : 1
+ScalingX              : 1
+RotationY             : 0
+RotationX             : 0
+MatrixDeterminant     : 1
+Aspect                : 1
+Scaling               : 1
+Skew                  : 0
+Rotation              : 0
+ChangedEventSuspended : 0
+HasChanged            : False
+Linear                : True
+StateFlags            : {Skew, ScalingX, Scaling, GetMatrixElement...}
+
+
+
+
+FIXTURE
+
+
+TranslationY          : 976.971048384339
+TranslationX          : 1166.57852051829
+ScalingY              : 1.00181686876655
+ScalingX              : 1.00181686876655
+RotationY             : -0.000809198392688235
+RotationX             : -0.000809198392688235
+MatrixDeterminant     : 1.00363703854522
+Aspect                : 1
+Scaling               : 1.00181686876655
+Skew                  : 0
+Rotation              : -0.000809198392688235
+ChangedEventSuspended : 0
+HasChanged            : True
+Linear                : True
+StateFlags            : {Skew, ScalingX, Scaling, GetMatrixElement...}
+
+
+
+
+TOOL 0 Image Source DISABLED=False
+TOOL 1 CogIPOneImageToolInfo DISABLED=False
+TOOL 2 CogImageConvertTool1 DISABLED=False
+BINDING
+
+
+Destination                : Cognex.VisionPro.ImageProcessing.CogImageConvertTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.ImageProcessing.CogIPOneImageTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 3 CogCalibNPointToNPointTool1 DISABLED=True
+BINDING
+
+
+Destination                : Cognex.VisionPro.CalibFix.CogCalibNPointToNPointTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.ImageProcessing.CogIPOneImageTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 4 CogPMAlignTool1 DISABLED=False
+BINDING
+
+
+Destination                : Cognex.VisionPro.PMAlign.CogPMAlignTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.ImageProcessing.CogImageConvertTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 5 CogFixtureTool1 DISABLED=False
+BINDING
+
+
+Destination                : Cognex.VisionPro.CalibFix.CogFixtureTool
+DestinationPath            : RunParams.UnfixturedFromFixturedTransform
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.PMAlign.CogPMAlignTool
+SourcePath                 : Results.Item[0].GetPose()
+SourceProperty             : Cognex.VisionPro.Implementation.CogMethodDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding, Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+BINDING
+
+
+Destination                : Cognex.VisionPro.CalibFix.CogFixtureTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.ImageProcessing.CogImageConvertTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding, Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 6 CogToolBlock1 DISABLED=True
+TOOL 7 CogToolBlock2 DISABLED=True
+BINDING
+
+
+Destination                : Cognex.VisionPro.ToolBlock.CogToolBlock
+DestinationPath            : Inputs.Item["15b1af42-6f69-4d06-bb51-1d0b89cce719"].Value.(Cognex.VisionPro.ICogRegion)
+DestinationProperty        : Cognex.VisionPro.Implementation.CogTypeDescriptor
+Source                     : Cognex.VisionPro.PMAlign.CogPMAlignTool
+SourcePath                 : Pattern.TrainRegion
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding, Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+BINDING
+
+
+Destination                : Cognex.VisionPro.ToolBlock.CogToolBlock
+DestinationPath            : Inputs.Item["31ace9fe-5702-4778-9361-c85a727a28f3"].Value.(Cognex.VisionPro.ICogImage)
+DestinationProperty        : Cognex.VisionPro.Implementation.CogTypeDescriptor
+Source                     : Cognex.VisionPro.PMAlign.CogPMAlignTool
+SourcePath                 : Pattern.TrainImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding, Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 8 CogFindLineTool1 DISABLED=True
+BINDING
+
+
+Destination                : Cognex.VisionPro.Caliper.CogFindLineTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.CalibFix.CogFixtureTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 9 CogFindLineTool2 DISABLED=True
+BINDING
+
+
+Destination                : Cognex.VisionPro.Caliper.CogFindLineTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.CalibFix.CogFixtureTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 10 CogCaliperTool1 DISABLED=False
+BINDING
+
+
+Destination                : Cognex.VisionPro.Caliper.CogCaliperTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.CalibFix.CogFixtureTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 11 CogCaliperTool2 DISABLED=False
+BINDING
+
+
+Destination                : Cognex.VisionPro.Caliper.CogCaliperTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.CalibFix.CogFixtureTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+IMAGE 3072x2048
+BASELINE GROUP Accept 
+PMA COUNT 1
+PMA POSE
+
+
+TranslationY          : 976.971048384339
+TranslationX          : 1166.57852051829
+ScalingY              : 1.00181686876655
+ScalingX              : 1.00181686876655
+RotationY             : -0.000809198392688235
+RotationX             : -0.000809198392688235
+MatrixDeterminant     : 1.00363703854522
+Aspect                : 1
+Scaling               : 1.00181686876655
+Skew                  : 0
+Rotation              : -0.000809198392688235
+ChangedEventSuspended : 0
+HasChanged            : True
+Linear                : True
+StateFlags            : {Skew, ScalingX, Scaling, GetMatrixElement...}
+
+
+
+
+PMA SCORE 0.888064980506897
+EDGE 1 Accept COUNT=1 
+EDGE RESULT
+
+
+PositionY : -5.07534668894345
+PositionX : -180.590009782082
+Contrast  : -5.2063146571201
+Position  : 92.4253549043
+
+
+
+
+EDGE 2 Accept COUNT=1 
+EDGE RESULT
+
+
+PositionY : 4.39154587509159
+PositionX : 752.029060643474
+Contrast  : 15.2149165848871
+Position  : 49.5805670824582
+
+
+
+
+RESULT NG LENGTH=932.619070425556
+JOB 1
+IMAGE OPERATOR 0
+
+
+OperationInPixelSpace : Flip
+ChangedEventSuspended : 0
+HasChanged            : False
+OperatorName          : 翻转/旋转
+Enabled               : False
+StateFlags            : {Enabled, OperatorName, OperationInPixelSpace}
+
+
+
+
+IMAGE OPERATOR 1
+
+
+ChangedEventSuspended : 0
+HasChanged            : False
+OperatorName          : 均衡
+Enabled               : False
+StateFlags            : {Enabled, OperatorName}
+
+
+
+
+TERMINAL
+
+TERMINAL
+
+TERMINAL
+
+TERMINAL
+
+ZONE ANGLE
+
+
+Overlap               : 6.28318530717959
+High                  : 0.0872664625997165
+Low                   : -0.0872664625997165
+Nominal               : 0
+Configuration         : LowHigh
+ChangedEventSuspended : 0
+HasChanged            : False
+StateFlags            : {Overlap, Low, High, Configuration...}
+
+
+
+
+ZONE SCALE
+
+
+Overlap               : 1.4
+High                  : 1.2
+Low                   : 0.8
+Nominal               : 1
+Configuration         : Nominal
+ChangedEventSuspended : 0
+HasChanged            : False
+StateFlags            : {Overlap, Low, High, Configuration...}
+
+
+
+
+TRAIN REGION
+
+
+Perimeter                       : 5373.34456783461
+Area                            : 1802059.05450187
+Skew                            : 0
+Rotation                        : 0
+YDirectionAdornment             : None
+XDirectionAdornment             : None
+SideYLength                     : 1293.40683402745
+SideXLength                     : 1393.26544988986
+CornerOppositeY                 : 1621.51371471823
+CornerOppositeX                 : 2073.41384137587
+CornerYY                        : 1621.51371471823
+CornerYX                        : 680.148391486011
+CornerXY                        : 328.106880690786
+CornerXX                        : 2073.41384137587
+CornerOriginY                   : 328.106880690786
+CornerOriginX                   : 680.148391486011
+CenterY                         : 974.810297704509
+CenterX                         : 1376.78111643094
+GraphicDOFEnable                : All
+Children                        : {}
+Parent                          : 
+GraphicDOFEnableBase            : All
+MouseCursor                     : ManipulableGraphic
+DragLineWidthInScreenPixels     : 1
+DragLineStyle                   : Solid
+DragColor                       : Yellow
+SelectedLineWidthInScreenPixels : 1
+SelectedLineStyle               : Solid
+SelectedColor                   : Blue
+Selected                        : True
+TipText                         : 
+Interactive                     : True
+LineWidthInScreenPixels         : 1
+LineStyle                       : Solid
+Color                           : Cyan
+Visible                         : True
+SelectedSpaceName               : .
+ChangedEventSuspended           : 0
+HasChanged                      : False
+StateFlags                      : {CornerXY, CornerYY, CornerXX, CornerYX...}
+
+
+
+
+TRAIN ORIGIN
+
+
+TranslationY          : 974.810297704509
+TranslationX          : 1376.78111643094
+ScalingY              : 1
+ScalingX              : 1
+RotationY             : 0
+RotationX             : 0
+MatrixDeterminant     : 1
+Aspect                : 1
+Scaling               : 1
+Skew                  : 0
+Rotation              : 0
+ChangedEventSuspended : 0
+HasChanged            : False
+Linear                : True
+StateFlags            : {Skew, ScalingX, Scaling, GetMatrixElement...}
+
+
+
+
+FIXTURE
+
+
+TranslationY          : 980.989178946978
+TranslationX          : 1591.75708249897
+ScalingY              : 1.00003555893413
+ScalingX              : 1.00003555893413
+RotationY             : 0.0260656551344915
+RotationX             : 0.0260656551344915
+MatrixDeterminant     : 1.00007111913269
+Aspect                : 1
+Scaling               : 1.00003555893413
+Skew                  : 0
+Rotation              : 0.0260656551344915
+ChangedEventSuspended : 0
+HasChanged            : True
+Linear                : True
+StateFlags            : {Skew, ScalingX, Scaling, GetMatrixElement...}
+
+
+
+
+TOOL 0 Image Source DISABLED=False
+TOOL 1 CogIPOneImageToolInfo DISABLED=False
+TOOL 2 CogImageConvertTool1 DISABLED=False
+BINDING
+
+
+Destination                : Cognex.VisionPro.ImageProcessing.CogImageConvertTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.ImageProcessing.CogIPOneImageTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 3 CogCalibNPointToNPointTool1 DISABLED=False
+BINDING
+
+
+Destination                : Cognex.VisionPro.CalibFix.CogCalibNPointToNPointTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.ImageProcessing.CogIPOneImageTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 4 CogPMAlignTool1 DISABLED=False
+BINDING
+
+
+Destination                : Cognex.VisionPro.PMAlign.CogPMAlignTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.ImageProcessing.CogImageConvertTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 5 CogFixtureTool1 DISABLED=False
+BINDING
+
+
+Destination                : Cognex.VisionPro.CalibFix.CogFixtureTool
+DestinationPath            : RunParams.UnfixturedFromFixturedTransform
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.PMAlign.CogPMAlignTool
+SourcePath                 : Results.Item[0].GetPose()
+SourceProperty             : Cognex.VisionPro.Implementation.CogMethodDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding, Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+BINDING
+
+
+Destination                : Cognex.VisionPro.CalibFix.CogFixtureTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.ImageProcessing.CogImageConvertTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding, Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 6 CogToolBlock1 DISABLED=True
+TOOL 7 CogToolBlock2 DISABLED=True
+BINDING
+
+
+Destination                : Cognex.VisionPro.ToolBlock.CogToolBlock
+DestinationPath            : Inputs.Item["80725b05-17ba-4a4c-b0a3-6627cf961fd3"].Value.(Cognex.VisionPro.ICogRegion)
+DestinationProperty        : Cognex.VisionPro.Implementation.CogTypeDescriptor
+Source                     : Cognex.VisionPro.PMAlign.CogPMAlignTool
+SourcePath                 : Pattern.TrainRegion
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding, Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+BINDING
+
+
+Destination                : Cognex.VisionPro.ToolBlock.CogToolBlock
+DestinationPath            : Inputs.Item["31ace9fe-5702-4778-9361-c85a727a28f3"].Value.(Cognex.VisionPro.ICogImage)
+DestinationProperty        : Cognex.VisionPro.Implementation.CogTypeDescriptor
+Source                     : Cognex.VisionPro.PMAlign.CogPMAlignTool
+SourcePath                 : Pattern.TrainImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding, Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 8 CogFindLineTool1 DISABLED=True
+BINDING
+
+
+Destination                : Cognex.VisionPro.Caliper.CogFindLineTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.CalibFix.CogFixtureTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 9 CogFindLineTool2 DISABLED=True
+BINDING
+
+
+Destination                : Cognex.VisionPro.Caliper.CogFindLineTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.CalibFix.CogFixtureTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 10 CogCaliperTool1 DISABLED=False
+BINDING
+
+
+Destination                : Cognex.VisionPro.Caliper.CogCaliperTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.CalibFix.CogFixtureTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+TOOL 11 CogCaliperTool2 DISABLED=False
+BINDING
+
+
+Destination                : Cognex.VisionPro.Caliper.CogCaliperTool
+DestinationPath            : InputImage
+DestinationProperty        : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+Source                     : Cognex.VisionPro.CalibFix.CogFixtureTool
+SourcePath                 : OutputImage
+SourceProperty             : Cognex.VisionPro.Implementation.CogPropertyDescriptor
+UpdateException            : 
+Container                  : {Cognex.VisionPro.CogDataBinding}
+OptimizeIneffectiveChanges : True
+HasChanged                 : False
+ChangedEventSuspended      : 0
+StateFlags                 : {}
+
+
+
+
+IMAGE 3072x2048
+BASELINE GROUP Accept 
+PMA COUNT 1
+PMA POSE
+
+
+TranslationY          : 980.989178946978
+TranslationX          : 1591.75708249897
+ScalingY              : 1.00003555893413
+ScalingX              : 1.00003555893413
+RotationY             : 0.0260656551344915
+RotationX             : 0.0260656551344915
+MatrixDeterminant     : 1.00007111913269
+Aspect                : 1
+Scaling               : 1.00003555893413
+Skew                  : 0
+Rotation              : 0.0260656551344915
+ChangedEventSuspended : 0
+HasChanged            : True
+Linear                : True
+StateFlags            : {Skew, ScalingX, Scaling, GetMatrixElement...}
+
+
+
+
+PMA SCORE 0.654849290847778
+EDGE 1 Accept COUNT=1 
+EDGE RESULT
+
+
+PositionY : 37.1416375392937
+PositionX : -654.279303364076
+Contrast  : -5.12553740326741
+Position  : -123.243223545416
+
+
+
+
+EDGE 2 Accept COUNT=1 
+EDGE RESULT
+
+
+PositionY : -39.6958378114186
+PositionX : 542.186428732945
+Contrast  : 15.9811320754717
+Position  : 47.1598722459992
+
+
+
+
+RESULT OK LENGTH=1196.46573209702

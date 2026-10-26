@@ -1,0 +1,11 @@
+{
+  "Date": "2026-10-26",
+  "ReadOnlyBusinessAnalysis": true,
+  "VppUnchanged": true,
+  "NewModelUnchanged": true,
+  "RC06ManifestCheck": "PASS: 99 RC06 release files match SHA256.\r\n",
+  "DirectionCases": 20,
+  "SolutionBuild": "Not run: no business C# changes",
+  "TargetComputerValidation": "Not run",
+  "HardwareAccess": "Not performed"
+}

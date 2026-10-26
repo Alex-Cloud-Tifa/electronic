@@ -1,0 +1,26 @@
+
+> D:\data\Log\Error\ErrorLog_20261026.txt:30:2026-10-26 10:15:22.640 | 加载深度学习模型 | 执行失败 | 未找到类别文件 predefined_classes.txt
+  D:\data\Log\Error\ErrorLog_20261026.txt:31:2026-10-26 10:31:01.998 | 工位1相机映射失败 | 执行失败 | 未找到绑定序列号:DA8696070; 当前相机:DA8696079,DA8654562
+  D:\data\Log\Error\ErrorLog_20261026.txt:32:2026-10-26 10:31:01.998 | 工位2相机映射失败 | 执行失败 | 未找到绑定序列号:DA8696075; 当前相机:DA8696079,DA8654562
+  D:\data\Log\Error\ErrorLog_20261026.txt:33:2026-10-26 10:31:02.009 | 手动连接 | 执行失败 | 2026-10-26 10:31:02.009 工位Job0未找到唯一绑定相机，serial=DA8696070
+  D:\data\Log\Error\ErrorLog_20261026.txt:34:2026-10-26 10:31:02.009 | 手动连接 | 执行失败 | 2026-10-26 10:31:02.009 工位Job1未找到唯一绑定相机，serial=DA8696075
+> D:\data\Log\Error\ErrorLog_20261026.txt:37:2026-10-26 10:31:29.598 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: 边缘1未找到，结果数=0；请检查定位、搜索区域与极性
+  D:\data\Log\Error\ErrorLog_20261026.txt:38:   在 VisionControl.VisionControl.ReadLengthMeasurement(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1359
+  D:\data\Log\Error\ErrorLog_20261026.txt:39:   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1388
+  D:\data\Log\Error\ErrorLog_20261026.txt:40:2026-10-26 10:31:29.672 | IO反馈批次取消 | 执行失败 | 批次2因Job0失败而清除：本轮长度测量结果无效
+  D:\data\Log\Error\ErrorLog_20261026.txt:41:2026-10-26 10:31:31.376 | IO反馈批次取消 | 执行失败 | 批次3因Job0失败而清除：本轮长度测量结果无效
+> D:\data\Log\Error\ErrorLog_20261026.txt:57:2026-10-26 10:39:26.275 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: 视觉工具组运行失败：User Script (0:0): Tool "CogCaliperTool2" failed. 指定的区域在图像之外。 ---> System.Exception: User Script (0:0): Tool "CogCaliperTool2" failed. 指定的区域在图像之外。 ---> System.Exception: Tool "CogCaliperTool2" fail
+ed. 指定的区域在图像之外。
+  D:\data\Log\Error\ErrorLog_20261026.txt:58:   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.RunTool(ICogTool subTool, String& message, CogToolResultConstants& result)
+  D:\data\Log\Error\ErrorLog_20261026.txt:59:   在 UserScript.GroupRun(String& message, CogToolResultConstants& result)
+  D:\data\Log\Error\ErrorLog_20261026.txt:60:   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+  D:\data\Log\Error\ErrorLog_20261026.txt:61:   --- 内部异常堆栈跟踪的结尾 ---
+> D:\data\Log\Error\ErrorLog_20261026.txt:69:2026-10-26 10:39:28.281 | 视觉工位1异常 | 执行失败 | jobIndex=0 本轮长度测量失败: System.InvalidOperationException: 视觉工具组运行失败：User Script (0:0): Tool "CogCaliperTool2" failed. 指定的区域在图像之外。 ---> System.Exception: User Script (0:0): Tool "CogCaliperTool2" failed. 指定的区域在图像之外。 ---> System.Exception: Tool "CogCaliperTool2" fail
+ed. 指定的区域在图像之外。
+  D:\data\Log\Error\ErrorLog_20261026.txt:70:   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.RunTool(ICogTool subTool, String& message, CogToolResultConstants& result)
+  D:\data\Log\Error\ErrorLog_20261026.txt:71:   在 UserScript.GroupRun(String& message, CogToolResultConstants& result)
+  D:\data\Log\Error\ErrorLog_20261026.txt:72:   在 Cognex.VisionPro.Implementation.Internal.CogUserTool.InternalRun(String& message)
+  D:\data\Log\Error\ErrorLog_20261026.txt:73:   --- 内部异常堆栈跟踪的结尾 ---
+> D:\data\Log\Error\ErrorLog_20261026.txt:78:   在 VisionControl.VisionControl.RunOneTimeFinished(Int32 jobIndex) 位置 E:\jieyawenjian\VB_Det\VisionControl\VisionControl.cs:行号 1388 | 重复1次，最后发生=2026-10-26 10:39:28.281
+
+

@@ -1,0 +1,225 @@
+using System;
+using System.IO;
+using System.Drawing;
+using Cognex.VisionPro;
+//using Cognex.VisionPro3D;
+using Cognex.VisionPro.ToolGroup;
+//using Cognex.VisionPro.Caliper;
+using Cognex.VisionPro.PMAlign;
+//using Cognex.VisionPro.CalibFix; 
+using Cognex.VisionPro.Caliper;
+using Cognex.VisionPro.ToolBlock;
+
+public class UserScript : CogToolGroupBaseScript
+{
+  CogPMAlignTool cogPMAM = new CogPMAlignTool();
+  CogFindLineTool cflt1 = new CogFindLineTool();
+  CogFindLineTool cflt2 = new CogFindLineTool();
+  
+  CogCaliperTool caliper1 = new CogCaliperTool();
+  CogCaliperTool caliper2 = new CogCaliperTool();
+  
+  /*
+  CogTransform2DLinear tf = new CogTransform2DLinear();
+ 
+  double dX,dY,dR;
+  */
+   int tuneType = 1;
+  public string Result;             // "OK" 或 "NG" 
+ 
+  public double distance;           // 实际计算出的距离
+  
+  public double DistanceThreshold;  // 距离阈值（像素或实际单位）
+  private CogGraphicLabel myLabel = new CogGraphicLabel();
+  
+  // CogPMAlignMultiTool cogPMAM = new CogPMAlignMultiTool();
+  // The GroupRun function is called when the tool group is run.  The default
+  // implementation provided here is equivalent to the normal behavior of the
+  // tool group.  Modifying this function will allow you to change the behavior
+  // when the tool group is run.
+  public override bool GroupRun(ref string message, ref CogToolResultConstants result)
+  {
+    // To let the execution stop in this script when a debugger is attached, uncomment the following lines.
+     #if DEBUG
+        if (System.Diagnostics.Debugger.IsAttached) System.Diagnostics.Debugger.Break();
+     #endif
+    
+ //   bool bUseTuneLocation = (bool) toolGroup.GetScriptTerminalData("bUseTuneLocation");
+     DistanceThreshold=(double) toolGroup.GetScriptTerminalData("lenTh");
+     tuneType = (int) toolGroup.GetScriptTerminalData("tuneType");
+   
+   
+    Result = "NG";
+    distance = 0.0;
+  
+    
+    for (Int32 toolIdx = 0; toolIdx < toolGroup.Tools.Count; toolIdx++)
+      toolGroup.RunTool(toolGroup.Tools[toolIdx], ref message, ref result);
+    
+     
+    // 1. 获取输入：两个卡尺工具和距离阈值
+    if(tuneType == 1)
+    {
+      caliper1 = toolGroup.Tools["CogCaliperTool1"] as CogCaliperTool;
+      caliper2 = toolGroup.Tools["CogCaliperTool2"] as CogCaliperTool;
+    
+      // 2. 检查工具是否有效
+      if (caliper1 != null && caliper2 != null)
+      {
+        // 确保卡尺已经运行（若在脚本前未运行，可手动运行）
+        // 注意：若您的ToolBlock已自动运行所有工具，则无需再Run
+        // 这里为了安全，若结果为空则运行一次
+        if (caliper1.Results == null) caliper1.Run();
+        if (caliper2.Results == null) caliper2.Run();
+
+        // 获取单边缘位置（第一个边缘）
+        double? pos1 = GetSingleEdgePosition(caliper1);
+        double? pos2 = GetSingleEdgePosition(caliper2);
+
+        if (pos1.HasValue && pos2.HasValue)
+        {
+          distance = Math.Abs(pos1.Value - pos2.Value);
+          if (distance >= DistanceThreshold)
+            Result = "OK";
+          else
+            Result = "NG";
+        }
+      }
+    }
+    else
+    {
+      cflt1=toolGroup.Tools["CogFindLineTool1"] as CogFindLineTool;
+      cflt2=toolGroup.Tools["CogFindLineTool2"] as CogFindLineTool;
+      
+      // 2. 检查工具是否有效
+      if (cflt1 != null && cflt2 != null)
+      {
+        // 确保卡尺已经运行（若在脚本前未运行，可手动运行）
+        // 注意：若您的ToolBlock已自动运行所有工具，则无需再Run
+        // 这里为了安全，若结果为空则运行一次
+        if (cflt1.Results == null) cflt1.Run();
+        if (cflt2.Results == null) cflt2.Run();
+
+        // 获取单边缘位置（第一个边缘）
+        double? pos1 = GetSingleEdgePosition(cflt1);
+        double? pos2 = GetSingleEdgePosition(cflt2);
+
+        if (pos1.HasValue && pos2.HasValue)
+        {
+          distance = Math.Abs(pos1.Value - pos2.Value);
+          if (distance >= DistanceThreshold)
+            Result = "OK";
+          else
+            Result = "NG";
+        }
+      }
+      
+    }
+    
+    // 4. 可选：添加图形标签（显示在图像上，参考您的其他脚本）
+    if (Result == "OK")
+    {
+      myLabel.SetXYText(600, 150, "长度合格: OK");
+      myLabel.Color = CogColorConstants.Green;
+    }
+    else
+    {
+      myLabel.SetXYText(600, 150, "长度不合格: NG");
+      myLabel.Color = CogColorConstants.Red;
+    }
+    myLabel.Font = new Font("楷体", 15);
+    toolGroup.SetScriptTerminalData("Result", Result);
+    toolGroup.SetScriptTerminalData("length", distance);
+    // Returning False indicates we ran the tools in script, and they should not be
+    // run by VisionPro 
+    return false;
+  }
+  
+  // 辅助方法：获取单边缘卡尺的第一个边缘位置
+  private double? GetSingleEdgePosition(CogCaliperTool caliper)
+  {
+    // 确保工具已运行且有结果
+    if (caliper.Results == null || caliper.Results.Count == 0)
+      return null;
+
+    // 获取第一个边缘的位置（通常为Edge0.Position）
+    // Results[0] 代表第一个卡尺区域（如果只配置了一个区域）
+    // Edge0 代表该区域内的第一个边缘（单边缘模式下即目标边缘）
+    try
+    {
+      return caliper.Results[0].Edge0.PositionX;
+    }
+    catch
+    {
+      return null; // 边缘数据无效
+    }
+  }
+  
+  // 辅助方法：获取单边缘卡尺的第一个边缘位置
+  private double? GetSingleEdgePosition(CogFindLineTool caliper)
+  {
+    // 确保工具已运行且有结果
+    if (caliper.Results == null || caliper.Results.Count == 0)
+      return null;
+
+    // 获取第一个边缘的位置（通常为Edge0.Position）
+    // Results[0] 代表第一个卡尺区域（如果只配置了一个区域）
+    // Edge0 代表该区域内的第一个边缘（单边缘模式下即目标边缘）
+    try
+    {
+      return caliper.Results[0].X;
+    }
+    catch
+    {
+      return null; // 边缘数据无效
+    }
+  }
+  #region "When the Current Run Record is Created"
+  public override void ModifyCurrentRunRecord(Cognex.VisionPro.ICogRecord currentRecord)
+  {
+  }
+  #endregion
+
+  #region "When the Last Run Record is Created"
+  // Allows you to add or modify the contents of the last run record when it is
+  // created.  For example, you might add custom graphics to the run record here.
+  public override void ModifyLastRunRecord(Cognex.VisionPro.ICogRecord lastRecord)
+  {
+  }
+  #endregion
+
+  #region "When the Script is Initialized"
+  // Perform any initialization required by your script here
+  public override void Initialize(CogToolGroup host)
+  {
+    // DO NOT REMOVE - Call the base class implementation first - DO NOT REMOVE
+    base.Initialize(host);
+    
+   
+   /* this.toolGroup.DefineScriptTerminal(false, "TX", false);
+    this.toolGroup.DefineScriptTerminal(false, "TY", false);
+    this.toolGroup.DefineScriptTerminal(false, "TR", false);
+    this.toolGroup.DefineScriptTerminal(false, "PMAScore", false);
+    
+    this.toolGroup.DefineScriptTerminal(2.52387, "dXBase", true);
+    this.toolGroup.DefineScriptTerminal(0.0, "dYBase", true);
+    this.toolGroup.DefineScriptTerminal(0.0, "dRBase", true);
+    this.toolGroup.DefineScriptTerminal(false, "bUseTuneLocation", true);
+    
+    this.toolGroup.DefineScriptTerminal(false, "dX", false);
+    this.toolGroup.DefineScriptTerminal(false, "dY", false);
+    this.toolGroup.DefineScriptTerminal(false, "dR", false);*/
+    
+    
+    this.toolGroup.DefineScriptTerminal(1, "tuneType", true);
+    this.toolGroup.DefineScriptTerminal(1, "lenTh", true);
+    
+    this.toolGroup.DefineScriptTerminal(false, "Result", false);
+    this.toolGroup.DefineScriptTerminal(1033, "length", false);
+    
+   
+   
+  }
+  #endregion
+
+}

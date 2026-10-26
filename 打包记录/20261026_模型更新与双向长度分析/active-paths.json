@@ -1,0 +1,22 @@
+{
+  "VPP": "E:\\jieyawenjian\\VB_Det\\bin\\VPP\\LD.vpp",
+  "Model": "E:\\VB_Det_PACK\\inference_model",
+  "modelType": "paddlex",
+  "useGPU": true,
+  "gpuID": 0,
+  "camInd": [
+    0,
+    1,
+    -1,
+    -1,
+    -1
+  ],
+  "rotateTypes": [
+    0,
+    0
+  ],
+  "flipTypes": [
+    0,
+    0
+  ]
+}
